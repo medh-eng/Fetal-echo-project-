@@ -80,7 +80,6 @@ Evolution: a ventricular septal defect can get smaller, with less severe or reso
 - Isolated ventricular septal defect: types, views, colour settings, and how often each closes - needs a source.
 - Atrial septal defects (secundum, sinus venosus) and the normal foramen ovale - needs a source.
 - Genetic work-up after AVSD - unit XA2.
-- Video outline not yet written.
 
 ## References
 

@@ -65,7 +65,6 @@ missing_claims:
   - "Checked by ChatGPT in task J (22 Nov) and now ai-cross-checked, but not yet taught here: each needs an editorial decision on whether to add it: vena contracta width relative to the annulus (AS23-426); left ventricular mechanics in severe tricuspid disease (AS23-433); ductal anatomy and left pulmonary artery stenosis in pulmonary stenosis (AS23-361, new); gradients not indicating severity (AS23-362, new)."
   - "Displacement of the tricuspid septal leaflet as a measure separating Ebstein anomaly from dysplasia, and outcome scores (for example the Celermajer index) - not in the claims held; needs a source."
   - "Fetal pulmonary valvuloplasty for pulmonary atresia with intact septum - unit Z5."
-  - "Video outline not yet written."
 
 drills:
   - id: XB3-Q01
@@ -195,3 +194,33 @@ checklist:
       claims: [AS23-437, AS23-434]
     - text: "Pulmonary atresia with small RV: low-velocity colour for fistulae"
       claims: [AS23-421]
+
+# Video outline: every beat cites only claims already used in the sections above.
+# Shots marked "Archive clip" need an anonymised clip chosen and approved by the editor.
+video:
+  title: 'The right heart: obstruction and regurgitation'
+  target_minutes: 6
+  drafted_by: Claude (Sonnet 5.5, 28 Nov 2026), from this unit's own text and claims
+  audited_by: null
+  beats:
+  - shot: 'Archive clip: four-chamber view with a large right atrium and a small, thick right ventricle'
+    narration: 'Pulmonary stenosis or atresia with intact septum: a large right atrium, a small, hypertrophied right ventricle. Or the four chambers look normal, and colour flow in the ductus is reversed on the three-vessel view.'
+    claims: [AS23-418]
+  - shot: 'Archive clip: reversed colour flow in the ductus'
+    narration: Reversed ductal flow suggests the circulation depends on the duct.
+    claims: [AS23-420]
+  - shot: 'Archive clip: low-velocity colour of the right ventricular wall, to-and-fro flow'
+    narration: 'With atresia or near-atresia and a small right ventricle, look for coronary fistulae: to-and-fro flow in the wall or septum on low-velocity colour.'
+    claims: [AS23-421]
+  - shot: 'Archive clip: Ebstein anomaly, displaced tricuspid valve on four-chamber and short-axis views'
+    narration: 'Ebstein anomaly or tricuspid dysplasia: the first clue is a large right atrium. Valve anatomy on the four-chamber and short-axis views clarifies it.'
+    claims: [AS23-424, AS23-425]
+  - shot: 'Archive clip: continuous-wave Doppler of the tricuspid jet; then the ductus'
+    narration: Doppler the regurgitant jet to exclude primary pulmonary obstruction and gauge right ventricular pressure. In severe disease the ventricle may not open the pulmonary valve, and ductal flow reverses. Record it serially.
+    claims: [AS23-427, AS23-428, AS23-429]
+  - shot: 'Diagram: a heart growing larger across three scans'
+    narration: Severe regurgitation is a volume load the fetus tolerates poorly. Cardiomegaly can progress to heart failure and hydrops. It may worsen with time, so follow it.
+    claims: [AS23-438, AS23-437, AS23-440]
+  - shot: M-mode strip with an atrial ectopic beat marked
+    narration: And check the rhythm. Atrial ectopy and supraventricular tachyarrhythmias are common.
+    claims: [AS23-434]

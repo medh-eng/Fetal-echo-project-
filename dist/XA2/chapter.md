@@ -89,7 +89,6 @@ Ventricular septal defect and tricuspid atresia are often associated with other 
 - Current testing: exome and genome sequencing, rapid aneuploidy tests, and how testing has changed since 2014 - needs a newer source and a clinical geneticist.
 - Availability and cost of each test in India, and the legal framework (PC-PNDT) for prenatal genetic testing - needs an Indian source and the editor's input.
 - Recurrence risks for siblings and offspring - needs a source.
-- Video outline not yet written.
 
 ## References
 

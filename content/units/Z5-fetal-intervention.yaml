@@ -76,7 +76,6 @@ missing_claims:
   - "Outcomes since 2014 (survival, biventricular circulation, maternal complications) from current registries - needs a newer source (tasks/results/task-s1.md, topic 10)."
   - "Where fetal cardiac intervention is available to Indian patients, and referral routes - the editor's input."
   - "Transplacental drug therapy for arrhythmia and heart failure - unit Z4."
-  - "Video outline not yet written."
 
 drills:
   - id: Z5-Q01
@@ -169,3 +168,36 @@ checklist:
       claims: [AH14-207]
     - text: "Delivery at a specialised centre and follow-up every 4 weeks planned"
       claims: [AH14-208, AS23-614]
+
+# Video outline: every beat cites only claims already used in the sections above.
+# Shots marked "Archive clip" need an anonymised clip chosen and approved by the editor.
+video:
+  title: 'Fetal cardiac intervention: the idea and its limits'
+  target_minutes: 5
+  drafted_by: Claude (Sonnet 5.5, 28 Nov 2026), from this unit's own text and claims
+  audited_by: null
+  beats:
+  - shot: 'Diagram: a lesion worsening along a pregnancy timeline, with a shaded window'
+    narration: Some lesions progress before birth, and there may be a limited window when their effects can still be reversed.
+    claims: [AH14-201]
+  - shot: 'Text card: ''Technical success is not clinical success'''
+    narration: Technical success does not always mean clinical success after birth. In 2014 there were no randomised trials of fetal cardiac therapy.
+    claims: [AH14-202, AH14-131]
+  - shot: 'Archive clips: retrograde arch flow; short single mitral inflow'
+    narration: Aortic stenosis evolving into hypoplastic left heart shows retrograde arch flow, severe left ventricular dysfunction, a short single mitral inflow, and left-to-right flow at the foramen ovale.
+    claims: [AH14-204]
+  - shot: Checklist graphic of the three candidate criteria
+    narration: Candidates need stenosis, not atresia, with forward flow; little or no obstruction below the valve; and strong evidence of an evolving hypoplastic left heart.
+    claims: [AH14-205]
+  - shot: Text card labelled 'One series, AHA 2014'
+    narration: In one series of 70 fetuses, valvuloplasty was technically successful in 52, or 74%. That is one historical series, not a current success rate.
+    claims: [AH14-206]
+  - shot: 'Archive clip: pulmonary vein Doppler with marked reversal'
+    narration: In hypoplastic left heart with a restrictive septum, more venous flow reversal and less response to maternal hyperoxygenation mark important restriction. In 2014 the best procedure and timing were unresolved.
+    claims: [AH14-210, AH14-211]
+  - shot: Presenter to camera
+    narration: In pulmonary atresia with intact septum, intervention is controversial, for a small subset only.
+    claims: [AH14-213]
+  - shot: Presenter to camera
+    narration: Families considering valvuloplasty need extensive counselling on the risks to mother and fetus, the expected course with standard care, and the lack of long-term data.
+    claims: [AH14-207]

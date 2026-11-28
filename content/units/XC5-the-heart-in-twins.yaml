@@ -114,3 +114,24 @@ checklist:
       claims: [AH14-217]
     - text: "After laser: consider a repeat study 24 to 48 hours later in surviving twins (AHA 2014 suggestion; confirm against the current fetal therapy protocol)"
       claims: [AH14-220]
+
+# Video outline: every beat cites only claims already used in the sections above.
+# Shots marked "Archive clip" need an anonymised clip chosen and approved by the editor.
+video:
+  title: 'Twin-twin transfusion: the heart'
+  target_minutes: 4
+  drafted_by: Claude (Sonnet 5.5, 28 Nov 2026), from this unit's own text and claims
+  audited_by: null
+  beats:
+  - shot: Text card labelled 'AHA 2014, historical estimates'
+    narration: AHA 2014 reported twin-twin transfusion in about 10% to 20% of monochorionic twin pregnancies, and untreated mortality approaching 90% to 100%. These are historical figures, not today's counselling figures.
+    claims: [AH14-215]
+  - shot: 'Archive clip: recipient twin heart, enlarged with regurgitation'
+    narration: The recipient's heart often shows dysfunction, enlarged chambers, hypertrophy and valve regurgitation. Right outflow problems can develop and may persist after laser.
+    claims: [AH14-216]
+  - shot: 'Text card: Quintero stages beside the proposed cardiac scores'
+    narration: Quintero staging, the system most used, has no cardiac findings. Cardiac scores have been proposed, but whether cardiac findings predict outcome is controversial.
+    claims: [AH14-217, AH14-219]
+  - shot: Presenter to camera
+    narration: So fetal echocardiography belongs in the assessment. AHA 2014 suggested considering a study 24 to 48 hours after laser. Confirm that against the current fetal therapy protocol.
+    claims: [AH14-218, AH14-220]

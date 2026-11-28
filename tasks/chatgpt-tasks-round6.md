@@ -50,3 +50,21 @@ Output: a table of findings with verdicts, then "Nothing left to fix: ...". Use 
 ```
 
 Save as `tasks/results/task-o.md`. Claude then sets `audited_by` on units with nothing left to fix. Signing stays with Dr Kunda.
+
+## Task P. Audit seventeen video outlines (28 Nov 2026)
+
+About 40 minutes. Needs a model that is **not Claude**. Attach only `tasks/handoff/task-p-bundle.md` (made by `python tools/make_handoff_p.py`; it holds each outline and every claim it cites, with statement, status and locator).
+
+```
+Claude wrote video outlines (shot list and narration) for 17 units: XA2, XA6, XB1, XB2, XB3, XB4, XB5, XB8, XB9, XC1, XC5, XC7, XC8, Z1, Z2, Z3, Z5.
+Each beat must say nothing that its cited claims do not support. Narration is spoken and short, so check hardest for lost qualifiers.
+For every beat, check:
+1. Added fact, number, direction or strength not in the cited claims (a build script already checks numbers; check meaning).
+2. A lost qualifier: "may", "reported", "suggested", "historical", "AHA 2014", "one series", "not a rule-out", "the teams decide".
+3. A recommendation that sounds stronger spoken than written (for example "should consider" becoming "do").
+4. XC7: nothing about stopping or changing a medicine; the disputed AH14-005 item absent; the diabetes overlap stated, not resolved.
+5. Any shot that could show fetal sex, a patient, or identifying detail.
+Output: a table (unit, beat, finding, suggested fix), then per unit "Nothing left to fix" or the list. Use nothing from memory.
+```
+
+Save as `tasks/results/task-p.md`. Claude then applies the fixes and sets `video.audited_by`. Dr Kunda approves the outline and picks the clips before anything is recorded.

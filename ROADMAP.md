@@ -2,7 +2,7 @@
 
 A book, app, videos and study material for fetal echocardiography from one verified body of knowledge. Status: draft; nothing is released for clinical use.
 
-Progress checklist for the Repo Command Center app (`- [x]` done, `- [ ]` remaining). Updated 2026-11-25 from the repo's docs and the project progress notes (13 to 24 Nov); edit freely, and keep it current when work moves. Owner tags: **C** Claude, **K** Dr Kunda (single editor), **P** project owner (Pon), **X** ChatGPT or Gemini (a model that is not Claude).
+Progress checklist for the Repo Command Center app (`- [x]` done, `- [ ]` remaining). Updated 2026-11-28 from the repo's docs and the project progress notes (13 to 24 Nov); edit freely, and keep it current when work moves. Owner tags: **C** Claude, **K** Dr Kunda (single editor), **P** project owner (Pon), **X** ChatGPT or Gemini (a model that is not Claude).
 
 Where things stand: 638 claims (201 expert-verified, 381 cross-checked, 56 awaiting cross-check); 33 of 51 syllabus units drafted, 6 signed (D0, D1, D5, D7, D8, D13).
 
@@ -14,6 +14,7 @@ Where things stand: 638 claims (201 expert-verified, 381 cross-checked, 56 await
 - [x] ChatGPT cross-checks and audits (tasks A to K and L) applied; task L fixes to XC7, XC5, XC8, XB9 applied 25 Nov
 - [x] Editor's review pack of 19 Nov approved by K (21 Nov): 6 units signed, 142 claims verified
 - [x] Decisions recorded: consent covers teaching use in a paid product (Q4); K is the single editor, no cardiology co-editor gate (Q5)
+- [x] Video outlines for all 33 drafted units (the 17 Diagnose, Decide and function units added 28 Nov; build now fails if a spoken number is in no cited claim)
 - [x] Case catalogue tool and anonymiser built and tested on a made-up clip; clinic checks form and pilot protocol drafted
 - [x] First three archive image folders reviewed by C (23 and 24 Nov); 23 candidate book images chosen with reasons (`BOOK_IMAGES\INDEX.md` on the owner's PC)
 
@@ -23,7 +24,7 @@ Where things stand: 638 claims (201 expert-verified, 381 cross-checked, 56 await
 - [ ] After tasks M and N: apply findings; use the AIUM claims to strengthen XA5, F1 and the D units on views and documentation (C, after X)
 - [ ] Apply the task H result to the 14 held-back claims once decided, then draft the units they unblock (C, after P and X)
 - [ ] Draft D12 and D14 and the 18 undrafted syllabus units; each needs sources chosen first (C, after K and P)
-- [ ] Video outlines for the 16 Diagnose and Decide units (none written)
+- [ ] Apply task P (audit of the 17 new video outlines) and set `video.audited_by` (C, after X)
 - [ ] Clip drills for D1 and the case atlas from the first cases (C drafts; K approves answers)
 - [ ] Add a unit or section for the missing normal views once K records them
 - [ ] Accounts, subscription payment, certificate, supervisor view (C)
@@ -35,7 +36,7 @@ Where things stand: 638 claims (201 expert-verified, 381 cross-checked, 56 await
 - [ ] XC7 decisions: diabetes overlap (first-trimester Class I vs gestational HbA1c below 6% Class III); the printed "vitamin K agonists" item; AHA 2014 vs AIUM 2020 on indications
 - [ ] Answer the open image questions: what "HR 95" on the STIC image refers to; what files 10_5, 10_38, 10_9 and 10_1 show; the 108 bpm image in c021102-16; the meaning of "hammock view"
 - [ ] Mark up the five sweep drawings (`dist/editor/sweep-schematics.html`)
-- [ ] Three D1 videos (about half a day to record)
+- [ ] Three D1 videos (about half a day to record); later, approve each video outline and pick its archive clips
 - [ ] Choose sources for undrafted units (`tasks/results/task-s1.md`)
 
 ## Remaining: waiting on the project owner (P)
@@ -51,6 +52,7 @@ Where things stand: 638 claims (201 expert-verified, 381 cross-checked, 56 await
 - [ ] Task O: re-audit XC7, XC5, XC8, XB9 after the fixes (`tasks/chatgpt-tasks-round6.md`)
 - [ ] Task M: re-check AS23-412 against the printed Table 13, p. 708
 - [ ] Task N: cross-check the 41 AIUM claims
+- [ ] Task P: audit the 17 video outlines of 28 Nov (`tasks/handoff/task-p-bundle.md`)
 - [ ] Task H: only if P decides a non-Claude check is needed
 - [ ] Second-model check of the 112 arrhythmia claims once the AHA 2024 paper is supplied
 

@@ -54,7 +54,6 @@ Families considering fetal aortic valvuloplasty should receive extensive counsel
 - How to break bad news; the editor's own approach and wording from her practice - the editor's teaching, recorded as claims.
 - Counselling in Indian languages and with family members present - the editor's input.
 - Palliative care and bereavement - unit Z8.
-- Video outline not yet written.
 
 ## References
 

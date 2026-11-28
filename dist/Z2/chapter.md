@@ -89,7 +89,6 @@ Once heart disease is diagnosed, maternal, fetal and neonatal providers must wor
 - AS23-039 (follow-up interval decided by the fetal cardiology and obstetric teams) is not yet cross-checked; the same point is made here through AS23-605.
 - Follow-up plans for lesions not named in Table 15 (for example isolated ventricular septal defect, coarctation suspected on arch discrepancy) - need a source and the co-editor.
 - How surveillance should be adapted where the patient lives far from a fetal cardiology centre (Indian practice) - the editor's input.
-- Video outline not yet written.
 
 ## References
 

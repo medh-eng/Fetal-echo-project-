@@ -90,7 +90,6 @@ missing_claims:
   - "Fetal intervention for aortic stenosis with evolving HLHS: candidacy and outcomes are in unit Z5."
   - "Normal values and Z-scores for the measurements named here - unit XA6 and a Z-score source."
   - "Delivery planning for ductal-dependent left heart lesions - unit Z3."
-  - "Video outline not yet written."
 
 drills:
   - id: XB2-Q01
@@ -229,3 +228,36 @@ checklist:
       claims: [AS23-416, AS23-447]
     - text: "HLHS: pulmonary venous forward-to-reverse VTI ratio, last one near term"
       claims: [AS23-220]
+
+# Video outline: every beat cites only claims already used in the sections above.
+# Shots marked "Archive clip" need an anonymised clip chosen and approved by the editor.
+video:
+  title: 'Left heart obstruction: the signs that it is critical'
+  target_minutes: 7
+  drafted_by: Claude (Sonnet 5.5, 28 Nov 2026), from this unit's own text and claims
+  audited_by: null
+  beats:
+  - shot: 'Archive clip: asymmetric four-chamber view, then an abnormal three-vessel view'
+    narration: Suspect left-sided obstruction when the four chambers are asymmetric or the three-vessel view is abnormal.
+    claims: [AS23-356]
+  - shot: 'Archive clip: colour Doppler of the transverse arch with reversed flow'
+    narration: The key sign is reversed flow in the arch. It heralds critical obstruction at any gestation. If it is absent at first, look again through the pregnancy.
+    claims: [AS23-405, AS23-413]
+  - shot: 'Archive clip: left ventricle with bright endocardium; length and diameter measured'
+    narration: 'Assess the left ventricle: its size, whether it forms the apex, hypertrophy, fibroelastosis and function. With severe dysfunction, aortic Doppler may not show how severe the stenosis is.'
+    claims: [AS23-407, AS23-413]
+  - shot: 'Archive clip: hypoplastic left heart on the four-chamber view; then the ascending aorta'
+    narration: 'Hypoplastic left heart: a small left ventricle with mitral and aortic stenosis or atresia. Check aortic valve patency, the size of the ascending aorta, and the direction of arch flow.'
+    claims: [AS23-231, AS23-232]
+  - shot: 'Archive clip: pulsed-wave Doppler of a pulmonary vein, forward and reverse waves labelled'
+    narration: For left atrial pressure, measure the pulmonary venous forward-to-reverse ratio at every study, the last near term. A ratio below 3 predicts inadequate left atrial egress.
+    claims: [AS23-221, AS23-220, AS23-222]
+  - shot: 'Archive clip: colour Doppler of mitral regurgitation'
+    narration: Any mitral regurgitation in the fetus is abnormal. When you see it, consider left outflow obstruction.
+    claims: [AS23-265]
+  - shot: 'Archive clip: three-vessel-and-trachea view with a small transverse aorta beside the ductal arch'
+    narration: 'Coarctation: a right ventricle bigger than the left, a small arch and isthmus, a transverse aorta smaller than the ductal arch. Prenatal diagnosis has substantial false positives and false negatives.'
+    claims: [AS23-443, AS23-446, AS23-444]
+  - shot: 'Text card: ''Every study: ductal, arch and atrial flow direction'''
+    narration: From the time stenosis is suspected, follow serially, and document flow direction in the ductus, the arch and the atrial septum at every study.
+    claims: [AS23-408, AS23-409, AS23-410]

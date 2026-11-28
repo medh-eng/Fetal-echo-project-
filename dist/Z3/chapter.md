@@ -94,7 +94,6 @@ Cardiotocography is unlikely to be useful in fetal bradycardia or complete heart
 - Indian adaptation: where level 3 and 4 care is available, transport distances, and how the levels map to Indian hospitals - the editor's input and an Indian source.
 - Prostaglandin dosing and newborn drug doses - held back until the cardiology co-editor signs (Claude task rule 3).
 - Newer guidance than AHA 2014 on delivery planning, where it exists - source search.
-- Video outline not yet written.
 
 ## References
 

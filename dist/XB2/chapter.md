@@ -90,7 +90,6 @@ Pitfall: prenatal diagnosis of coarctation has substantial false-positive and fa
 - Fetal intervention for aortic stenosis with evolving HLHS: candidacy and outcomes are in unit Z5.
 - Normal values and Z-scores for the measurements named here - unit XA6 and a Z-score source.
 - Delivery planning for ductal-dependent left heart lesions - unit Z3.
-- Video outline not yet written.
 
 ## References
 

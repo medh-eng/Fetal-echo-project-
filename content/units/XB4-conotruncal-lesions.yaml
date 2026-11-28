@@ -118,7 +118,6 @@ missing_claims:
   - "Cardiac axis: Table 13 gives below 30° or above 60° (AS23-352), while Table 3 gives a different normal range - flagged for the editor on 17 Nov; the co-editor to decide which the course teaches."
   - "Pulmonary atresia with ventricular septal defect: definition, views and collateral assessment - not in the claims held beyond its place in the differential."
   - "Delivery planning by lesion (place, timing, what is needed at birth) - unit Z3."
-  - "Video outline not yet written."
 
 drills:
   - id: XB4-Q01
@@ -270,3 +269,36 @@ checklist:
       claims: [AS23-330]
     - text: "Corrected transposition: atrioventricular intervals and rhythm recorded; serial studies offered"
       claims: [AS23-354, AS23-339]
+
+# Video outline: every beat cites only claims already used in the sections above.
+# Shots marked "Archive clip" need an anonymised clip chosen and approved by the editor.
+video:
+  title: 'Conotruncal lesions: when the four chambers look normal'
+  target_minutes: 8
+  drafted_by: Claude (Sonnet 5.5, 28 Nov 2026), from this unit's own text and claims
+  audited_by: null
+  beats:
+  - shot: 'Split screen: normal four-chamber view / abnormal outflow view of the same case'
+    narration: Outflow lesions often leave the four-chamber view almost normal. Find them on the outflow, three-vessel and three-vessel-and-trachea views.
+    claims: [AS23-300]
+  - shot: 'Diagram: cardiac axis with 30 and 60 degree lines'
+    narration: 'With normal four chambers, three clues: an axis below 30 or above 60 degrees, a left outflow view that is abnormal or cannot be obtained, and an abnormal three-vessel view.'
+    claims: [AS23-352]
+  - shot: 'Archive clip: ventricular septal defect with an overriding vessel'
+    narration: 'A septal defect with an overriding vessel has four possibilities: tetralogy, pulmonary atresia with septal defect, double-outlet right ventricle and common arterial trunk.'
+    claims: [AS23-304]
+  - shot: 'Archive clip: tetralogy, branch pulmonary arteries traced at their origins'
+    narration: In tetralogy, find and measure the branch pulmonary arteries at their origins, and the pulmonary annulus serially. Ductal flow direction at 28 weeks predicts the need for neonatal intervention.
+    claims: [AS23-311, AS23-315, AS23-316]
+  - shot: 'Archive clip: parallel great arteries, the posterior vessel dividing'
+    narration: A posterior pulmonary artery from the left ventricle is seen in both D-transposition and corrected transposition.
+    claims: [AS23-328]
+  - shot: 'Archive clip: sagittal view of the foramen ovale'
+    narration: In every fetus with D-transposition, assess the foramen ovale late in gestation, and plan delivery where the atrial communication can be enlarged.
+    claims: [AS23-330, AS23-329]
+  - shot: 'Archive clip: corrected transposition with tricuspid regurgitation; then an M-mode strip'
+    narration: In corrected transposition, watch the tricuspid valve and the rhythm. Heart block can arise before birth. Offer serial studies.
+    claims: [AS23-354, AS23-338, AS23-339]
+  - shot: 'Archive clip: common arterial trunk with truncal regurgitation; then the arch and thymus'
+    narration: In common arterial trunk, valve regurgitation can affect survival in utero. With a right arch, the risk of 22q11 deletion is above 50%, so image the arch and the thymus.
+    claims: [AS23-347, AS23-350, AS23-313]

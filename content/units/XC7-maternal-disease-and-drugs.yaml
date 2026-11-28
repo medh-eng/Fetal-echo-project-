@@ -139,3 +139,30 @@ checklist:
       claims: [AH14-001, AH14-003, AH14-004, AH14-005]
     - text: "Infection: first-trimester rubella, or suspected fetal myocarditis"
       claims: [AH14-001, AH14-005]
+
+# Video outline: every beat cites only claims already used in the sections above.
+# Shots marked "Archive clip" need an anonymised clip chosen and approved by the editor.
+video:
+  title: 'Mother''s health and medicines: who to refer'
+  target_minutes: 4
+  drafted_by: Claude (Sonnet 5.5, 28 Nov 2026), from this unit's own text and claims
+  audited_by: null
+  beats:
+  - shot: Presenter to camera
+    narration: This video follows the AHA 2014 US recommendations on who to refer. It does not tell you whether to stop or change any medicine.
+    claims: []
+  - shot: 'Text card: ''Referral indicated (Class I)'', items appearing one by one'
+    narration: Referral is indicated for pregestational or first-trimester diabetes, uncontrolled phenylketonuria, SSA or SSB antibodies with a previously affected child, retinoic acid, anti-inflammatory drugs in the third trimester, first-trimester rubella, and infection with suspected myocarditis.
+    claims: [AH14-001]
+  - shot: 'Text card: ''Reasonable (Class IIa)'''
+    narration: Referral is reasonable for SSA or SSB antibodies without an affected child, ACE inhibitors, and pregnancy by assisted reproduction.
+    claims: [AH14-003]
+  - shot: 'Text card: ''May be considered (Class IIb)'''
+    narration: It may be considered for anticonvulsants, lithium, vitamin A, paroxetine alone among the SSRIs, and anti-inflammatory drugs in the first or second trimester.
+    claims: [AH14-004]
+  - shot: 'Text card: ''Not indicated (Class III)'''
+    narration: It is not indicated for gestational diabetes with HbA1c below 6%, SSRIs other than paroxetine, or infection other than rubella with seroconversion only.
+    claims: [AH14-005]
+  - shot: 'Text card: the two diabetes rows side by side'
+    narration: 'Note the overlap: diabetes found in the first trimester is Class I, while gestational diabetes with HbA1c below 6% is Class III. The statement does not say how to read a case that fits both.'
+    claims: [AH14-001, AH14-005]

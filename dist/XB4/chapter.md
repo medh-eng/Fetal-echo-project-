@@ -118,7 +118,6 @@ Evolution and follow-up: rhythm problems, including congenital heart block, can 
 - Cardiac axis: Table 13 gives below 30° or above 60° (AS23-352), while Table 3 gives a different normal range - flagged for the editor on 17 Nov; the co-editor to decide which the course teaches.
 - Pulmonary atresia with ventricular septal defect: definition, views and collateral assessment - not in the claims held beyond its place in the differential.
 - Delivery planning by lesion (place, timing, what is needed at birth) - unit Z3.
-- Video outline not yet written.
 
 ## References
 

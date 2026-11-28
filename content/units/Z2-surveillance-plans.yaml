@@ -91,7 +91,6 @@ missing_claims:
   - "AS23-039 (follow-up interval decided by the fetal cardiology and obstetric teams) is not yet cross-checked; the same point is made here through AS23-605."
   - "Follow-up plans for lesions not named in Table 15 (for example isolated ventricular septal defect, coarctation suspected on arch discrepancy) - need a source and the co-editor."
   - "How surveillance should be adapted where the patient lives far from a fetal cardiology centre (Indian practice) - the editor's input."
-  - "Video outline not yet written."
 
 drills:
   - id: Z2-Q01
@@ -217,3 +216,33 @@ checklist:
       claims: [AS23-036]
     - text: "Delivery-planning discussion started with maternal, fetal and neonatal providers"
       claims: [AS23-600]
+
+# Video outline: every beat cites only claims already used in the sections above.
+# Shots marked "Archive clip" need an anonymised clip chosen and approved by the editor.
+video:
+  title: Planning the next scan
+  target_minutes: 5
+  drafted_by: Claude (Sonnet 5.5, 28 Nov 2026), from this unit's own text and claims
+  audited_by: null
+  beats:
+  - shot: Timeline graphic from the first study to term
+    narration: Some heart disease evolves before birth. An abnormal heart is usually reassessed every 2-8 weeks until about 34-36 weeks, the interval guided by the lesion and the concern.
+    claims: [AS23-035]
+  - shot: Timeline graphic, the near-term scan highlighted
+    narration: Near term, aim at the findings that could change care immediately after birth.
+    claims: [AS23-036]
+  - shot: Presenter to camera
+    narration: A normal mid-trimester study generally needs no follow-up. If a progressive lesion is still a concern, repeat at intervals of up to 2-4 weeks.
+    claims: [AS23-037, AS23-038]
+  - shot: The guideline's risk groups shown as headings only
+    narration: The guideline groups lesions by risk. Its intervals are suggestions; the cardiology and obstetric providers decide.
+    claims: [AS23-605]
+  - shot: 'Archive clips: arch colour flow, then atrial septum colour flow'
+    narration: With valve stenosis, record flow direction in the ductus, the arch and the atrial septum at every study.
+    claims: [AS23-409, AS23-410]
+  - shot: 'Three text cards in turn: HLHS, D-transposition, tetralogy'
+    narration: 'Hypoplastic left heart: the pulmonary venous ratio at every study, the last near term. D-transposition: the foramen ovale late in gestation. Tetralogy: ductal flow direction at 28 weeks.'
+    claims: [AS23-220, AS23-330, AS23-316]
+  - shot: Presenter to camera
+    narration: Then maternal, fetal and neonatal teams plan together. A coordinated perinatal plan has the greatest potential to influence outcome.
+    claims: [AS23-600, AS23-604]

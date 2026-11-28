@@ -103,3 +103,21 @@ checklist:
       claims: [AH14-115]
     - text: "Repeat assessment considered, since some anomalies appear later"
       claims: [AH14-116]
+
+# Video outline: every beat cites only claims already used in the sections above.
+# Shots marked "Archive clip" need an anonymised clip chosen and approved by the editor.
+video:
+  title: The heart and the rest of the fetus
+  target_minutes: 3
+  drafted_by: Claude (Sonnet 5.5, 28 Nov 2026), from this unit's own text and claims
+  audited_by: null
+  beats:
+  - shot: Text card labelled 'Series summarised in AHA 2014'
+    narration: Extracardiac anomalies occur in up to 20% of infants with heart disease, and figures as high as 50% to 70% are reported in fetuses. These are upper-end series figures, not a rate for any one fetus.
+    claims: [AH14-114]
+  - shot: 'Two columns: ''often with other anomalies'' / ''more often isolated'''
+    narration: Septal defects and tricuspid atresia often come with other anomalies. D-transposition and pulmonary atresia with intact septum are more often isolated, but that does not exclude other anomalies.
+    claims: [AH14-115]
+  - shot: 'Archive clip: slow sweep from head to feet of a normal fetus (no view that could show fetal sex)'
+    narration: So every fetus with heart disease needs a detailed survey of all fetal anatomy by an expert operator, and a repeat look may be needed, because some anomalies only show later.
+    claims: [AH14-116]

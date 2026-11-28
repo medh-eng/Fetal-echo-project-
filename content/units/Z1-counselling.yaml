@@ -56,7 +56,6 @@ missing_claims:
   - "How to break bad news; the editor's own approach and wording from her practice - the editor's teaching, recorded as claims."
   - "Counselling in Indian languages and with family members present - the editor's input."
   - "Palliative care and bereavement - unit Z8."
-  - "Video outline not yet written."
 
 drills:
   - id: Z1-Q01
@@ -138,3 +137,33 @@ checklist:
       claims: [AH14-128]
     - text: "No personal bias; the parents' decision supported"
       claims: [AH14-129]
+
+# Video outline: every beat cites only claims already used in the sections above.
+# Shots marked "Archive clip" need an anonymised clip chosen and approved by the editor.
+video:
+  title: Counselling after a heart diagnosis
+  target_minutes: 5
+  drafted_by: Claude (Sonnet 5.5, 28 Nov 2026), from this unit's own text and claims
+  audited_by: null
+  beats:
+  - shot: Presenter to camera (no patient, no role play)
+    narration: A referral for fetal echocardiography raises maternal anxiety, and more so when heart disease is found. Distress is greater after a prenatal diagnosis than after a postnatal one.
+    claims: [AH14-130]
+  - shot: 'Text card: ''Limits of the scan'''
+    narration: 'Explain the limits of the examination: maternal habitus, fetal position and gestational age.'
+    claims: [AH14-123]
+  - shot: 'Text card: ''Natural history, prognosis, genes'''
+    narration: Cover the natural history, the prognosis and the genetic associations, and help relieve parental guilt.
+    claims: [AH14-124]
+  - shot: 'Text card: ''Current, with caveats'''
+    narration: On long-term outcome, give current information, and say plainly what is not known.
+    claims: [AH14-125]
+  - shot: Presenter to camera
+    narration: Genetic results can inform recurrence risk and decisions. Before microarray, explain that it may find variants of unknown significance.
+    claims: [AH14-104, AH14-105]
+  - shot: Presenter to camera
+    narration: Discuss the option of termination, including the time limits set by the law that applies.
+    claims: [AH14-128]
+  - shot: Presenter to camera
+    narration: Avoid personal bias, and support whatever decision the parents make.
+    claims: [AH14-129]

@@ -2220,7 +2220,6 @@ Ventricular septal defect and tricuspid atresia are often associated with other 
 - Current testing: exome and genome sequencing, rapid aneuploidy tests, and how testing has changed since 2014 - needs a newer source and a clinical geneticist.
 - Availability and cost of each test in India, and the legal framework (PC-PNDT) for prenatal genetic testing - needs an Indian source and the editor's input.
 - Recurrence risks for siblings and offspring - needs a source.
-- Video outline not yet written.
 
 ## References
 
@@ -2522,7 +2521,6 @@ Several published Z-score equations exist. Some use biparietal diameter and femu
 - Required annulus measurements and their timing (AS23-068, AS23-069) are not yet cross-checked (task H was not applied); and the guideline is inconsistent on semilunar annulus timing (flagged 17 Nov). The co-editor to decide what the course teaches.
 - Whether reports must name the Z-score equation used - a sensible practice but not a claim held; the co-editor to decide. (The equation-dependent valve index threshold, AS23-255, is awaiting re-check.)
 - How to measure each structure step by step, with images - needs a source and the editor's own clips.
-- Video outline not yet written.
 
 ## References
 
@@ -2633,7 +2631,6 @@ Evolution: a ventricular septal defect can get smaller, with less severe or reso
 - Isolated ventricular septal defect: types, views, colour settings, and how often each closes - needs a source.
 - Atrial septal defects (secundum, sinus venosus) and the normal foramen ovale - needs a source.
 - Genetic work-up after AVSD - unit XA2.
-- Video outline not yet written.
 
 ## References
 
@@ -2765,7 +2762,6 @@ Pitfall: prenatal diagnosis of coarctation has substantial false-positive and fa
 - Fetal intervention for aortic stenosis with evolving HLHS: candidacy and outcomes are in unit Z5.
 - Normal values and Z-scores for the measurements named here - unit XA6 and a Z-score source.
 - Delivery planning for ductal-dependent left heart lesions - unit Z3.
-- Video outline not yet written.
 
 ## References
 
@@ -2879,7 +2875,6 @@ Regurgitation may worsen as pregnancy advances, so follow it serially. [27]
 - Checked by ChatGPT in task J (22 Nov) and now ai-cross-checked, but not yet taught here: each needs an editorial decision on whether to add it: vena contracta width relative to the annulus (AS23-426); left ventricular mechanics in severe tricuspid disease (AS23-433); ductal anatomy and left pulmonary artery stenosis in pulmonary stenosis (AS23-361, new); gradients not indicating severity (AS23-362, new).
 - Displacement of the tricuspid septal leaflet as a measure separating Ebstein anomaly from dysplasia, and outcome scores (for example the Celermajer index) - not in the claims held; needs a source.
 - Fetal pulmonary valvuloplasty for pulmonary atresia with intact septum - unit Z5.
-- Video outline not yet written.
 
 ## References
 
@@ -3034,7 +3029,6 @@ Evolution and follow-up: rhythm problems, including congenital heart block, can 
 - Cardiac axis: Table 13 gives below 30° or above 60° (AS23-352), while Table 3 gives a different normal range - flagged for the editor on 17 Nov; the co-editor to decide which the course teaches.
 - Pulmonary atresia with ventricular septal defect: definition, views and collateral assessment - not in the claims held beyond its place in the differential.
 - Delivery planning by lesion (place, timing, what is needed at birth) - unit Z3.
-- Video outline not yet written.
 
 ## References
 
@@ -3165,7 +3159,6 @@ A left superior vena cava draining to the coronary sinus is listed as a common v
 - Right aortic arch: mirror-image against aberrant left subclavian branching, the L shape, and the association with 22q11 deletion and with intracardiac disease - needs a source (the checker's suggested Figure 30F claim was not found in the caption).
 - How to report an isolated right arch or aberrant subclavian artery, and whether genetic testing is offered - needs a source and the co-editor.
 - Systemic and pulmonary venous anomalies are planned for unit XB6; ASE has little on veins.
-- Video outline not yet written.
 
 ## References
 
@@ -3267,7 +3260,6 @@ Regurgitation of the common atrioventricular valve may progress and can affect p
 - Checked by ChatGPT in task J (22 Nov) and now ai-cross-checked, but not yet taught here: each needs an editorial decision on whether to add it: flow direction and restriction at the atrial septum, ductus and isthmus (AS23-217); adequacy of the atrial septal defect when the left valve is hypoplastic in double-inlet left ventricle (AS23-358).
 - Heterotaxy and isomerism: recognition and associated lesions - unit XB7; ASE has little on it and a source is needed.
 - Outcomes of the staged single-ventricle pathway, and what to tell parents - needs a source; unit Z7.
-- Video outline not yet written.
 
 ## References
 
@@ -3680,7 +3672,6 @@ Families considering fetal aortic valvuloplasty should receive extensive counsel
 - How to break bad news; the editor's own approach and wording from her practice - the editor's teaching, recorded as claims.
 - Counselling in Indian languages and with family members present - the editor's input.
 - Palliative care and bereavement - unit Z8.
-- Video outline not yet written.
 
 ## References
 
@@ -3789,7 +3780,6 @@ Once heart disease is diagnosed, maternal, fetal and neonatal providers must wor
 - AS23-039 (follow-up interval decided by the fetal cardiology and obstetric teams) is not yet cross-checked; the same point is made here through AS23-605.
 - Follow-up plans for lesions not named in Table 15 (for example isolated ventricular septal defect, coarctation suspected on arch discrepancy) - need a source and the co-editor.
 - How surveillance should be adapted where the patient lives far from a fetal cardiology centre (Indian practice) - the editor's input.
-- Video outline not yet written.
 
 ## References
 
@@ -3925,7 +3915,6 @@ Cardiotocography is unlikely to be useful in fetal bradycardia or complete heart
 - Indian adaptation: where level 3 and 4 care is available, transport distances, and how the levels map to Indian hospitals - the editor's input and an Indian source.
 - Prostaglandin dosing and newborn drug doses - held back until the cardiology co-editor signs (Claude task rule 3).
 - Newer guidance than AHA 2014 on delivery planning, where it exists - source search.
-- Video outline not yet written.
 
 ## References
 
@@ -4044,7 +4033,6 @@ Families considering aortic valvuloplasty should receive extensive counselling o
 - Outcomes since 2014 (survival, biventricular circulation, maternal complications) from current registries - needs a newer source (tasks/results/task-s1.md, topic 10).
 - Where fetal cardiac intervention is available to Indian patients, and referral routes - the editor's input.
 - Transplacental drug therapy for arrhythmia and heart failure - unit Z4.
-- Video outline not yet written.
 
 ## References
 

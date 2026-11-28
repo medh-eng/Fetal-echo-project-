@@ -97,7 +97,6 @@ missing_claims:
   - "Indian adaptation: where level 3 and 4 care is available, transport distances, and how the levels map to Indian hospitals - the editor's input and an Indian source."
   - "Prostaglandin dosing and newborn drug doses - held back until the cardiology co-editor signs (Claude task rule 3)."
   - "Newer guidance than AHA 2014 on delivery planning, where it exists - source search."
-  - "Video outline not yet written."
 
 drills:
   - id: Z3-Q01
@@ -223,3 +222,36 @@ checklist:
       claims: [AH14-304]
     - text: "Lesion-specific predictors checked and first-hour needs listed (septostomy, ECMO, pacing, cardioversion, ventilation)"
       claims: [AH14-312, AH14-325, AH14-323, AH14-324, AH14-327, AH14-329]
+
+# Video outline: every beat cites only claims already used in the sections above.
+# Shots marked "Archive clip" need an anonymised clip chosen and approved by the editor.
+video:
+  title: Planning the delivery
+  target_minutes: 7
+  drafted_by: Claude (Sonnet 5.5, 28 Nov 2026), from this unit's own text and claims
+  audited_by: null
+  beats:
+  - shot: Presenter to camera
+    narration: Prenatal diagnosis of critical heart disease affects illness in the newborn, and survival to a lesser extent. A coordinated perinatal plan has the greatest potential to influence outcome.
+    claims: [AH14-300, AS23-604]
+  - shot: 'Text card labelled ''AHA 2014: a historical US framework'''
+    narration: AHA 2014 set out levels of care. It is a historical US framework, to be reviewed against newer evidence and Indian services. Many newborns with heart disease need no specialised delivery room care.
+    claims: [AH14-307, AH14-317]
+  - shot: 'Text card: ''Where'''
+    narration: 'Ductal-dependent lesions need prostaglandin soon after birth: deliver where there is a neonatologist and access to paediatric cardiology.'
+    claims: [AH14-310]
+  - shot: 'Text card: ''When'''
+    narration: Elective induction before 39 weeks is not recommended, unless there are obstetric, logistic or fetal well-being reasons.
+    claims: [AH14-304]
+  - shot: 'Text card: ''Specialised delivery room care recommended (Class I)'''
+    narration: Specialised delivery room care is recommended for D-transposition, and for sustained or uncontrolled tachyarrhythmia with heart failure or hydrops.
+    claims: [AH14-024]
+  - shot: 'Archive clip: atrial septum in D-transposition'
+    narration: In D-transposition, reported signs of a restrictive atrial septum call for planned urgent balloon atrial septostomy, on site if possible, and prostaglandin.
+    claims: [AH14-325, AH14-313]
+  - shot: 'Archive clip: pulmonary vein Doppler in hypoplastic left heart'
+    narration: In hypoplastic left heart with a restrictive septum, a forward-to-reverse ratio below 3, or no response to maternal hyperoxygenation, should lead to a plan for urgent left atrial decompression.
+    claims: [AH14-312]
+  - shot: Presenter to camera
+    narration: Class III for most ductal-dependent lesions is about a specialist team in the delivery room. It does not mean no plan.
+    claims: [AH14-027, AH14-319]

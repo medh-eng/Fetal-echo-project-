@@ -24,6 +24,7 @@ import yaml
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 ROOT = Path(__file__).resolve().parent.parent
 STATUSES = ["ai-extracted", "ai-cross-checked", "expert-verified"]
+NUM = re.compile(r"\d+(?:[.,]\d+)?")
 
 
 def load(path):
@@ -86,6 +87,14 @@ def validate(release=False):
                 errors.append(f"{path.name}:{d.get('id')}: answer index out of range")
         for i, b in enumerate(u.get("video", {}).get("beats", []), 1):
             check_refs(b.get("claims"), f"{path.name}:video beat {i}", framing=True)
+            # Every number spoken must appear in a claim the beat cites (years are source labels).
+            said = [n for n in NUM.findall(b.get("narration", ""))
+                    if not re.fullmatch(r"(19|20)\d\d", n)]
+            held = set(NUM.findall(" ".join(claims[c]["statement"]
+                                            for c in b.get("claims") or [] if c in claims)))
+            for n in said:
+                if n not in held:
+                    errors.append(f"{path.name}:video beat {i}: number '{n}' is in no cited claim")
         for i, c in enumerate(u.get("checklist", {}).get("items", []), 1):
             check_refs(c.get("claims"), f"{path.name}:checklist item {i}")
 

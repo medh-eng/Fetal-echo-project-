@@ -91,7 +91,6 @@ missing_claims:
   - "Current testing: exome and genome sequencing, rapid aneuploidy tests, and how testing has changed since 2014 - needs a newer source and a clinical geneticist."
   - "Availability and cost of each test in India, and the legal framework (PC-PNDT) for prenatal genetic testing - needs an Indian source and the editor's input."
   - "Recurrence risks for siblings and offspring - needs a source."
-  - "Video outline not yet written."
 
 drills:
   - id: XA2-Q01
@@ -195,3 +194,33 @@ checklist:
       claims: [AH14-116]
     - text: "Cardiac tumour: tuberous sclerosis testing"
       claims: [AH14-111]
+
+# Video outline: every beat cites only claims already used in the sections above.
+# Shots marked "Archive clip" need an anonymised clip chosen and approved by the editor.
+video:
+  title: 'An abnormal heart: look at the genes, then the whole fetus'
+  target_minutes: 6
+  drafted_by: Claude (Sonnet 5.5, 28 Nov 2026), from this unit's own text and claims
+  audited_by: null
+  beats:
+  - shot: 'Presenter to camera, then text card: ''15% of infants with heart disease (AHA 2014)'''
+    narration: In the AHA 2014 figures, about 15% of infants with heart disease have a recognisable chromosomal abnormality, mostly trisomies 21, 13 and 18, and monosomy X.
+    claims: [AH14-100]
+  - shot: 'Diagram: two bars, infants and fetuses, labelled ''AHA 2014, series of that period'''
+    narration: 'In the fetus the figures are higher: 30% to 40% in most series, probably because affected fetuses die more often before birth. Even an isolated heart lesion carried a risk of at least 15% to 30%.'
+    claims: [AH14-101, AH14-102]
+  - shot: 'Archive clip (to be chosen, anonymised): four-chamber view of an atrioventricular septal defect'
+    narration: Septal defects head the list. Among fetuses with atrioventricular septal defect and normal situs, 50% to 70% have trisomy 21.
+    claims: [AH14-108, AH14-109]
+  - shot: 'Archive clip: three-vessel-and-trachea view with a right aortic arch; then the thymus outlined'
+    narration: Conotruncal lesions and a right aortic arch point towards 22q11 deletion. Image the arch and the thymus. In common arterial trunk with a right arch, the risk is above 50%.
+    claims: [AH14-110, AS23-313, AS23-350]
+  - shot: 'Text card: ''Rarely aneuploid is not never'''
+    narration: Heterotaxy, D-transposition, corrected transposition and pulmonary atresia with intact septum are rarely aneuploid, but parents should still be offered testing. A table entry of none reported is not a rule-out.
+    claims: [AH14-107, AH14-112]
+  - shot: Presenter to camera
+    narration: So recommend genetic testing and counselling for every fetus with a heart malformation. Before microarray, explain that it may find variants of unknown significance, and that it cannot detect balanced rearrangements.
+    claims: [AH14-103, AH14-105, AH14-106]
+  - shot: 'Archive clip: slow sweep from head to feet of a normal fetus (no view that could show fetal sex)'
+    narration: Then survey the whole fetus, by an expert operator. Some anomalies only show later, so a repeat look may be needed.
+    claims: [AH14-116]

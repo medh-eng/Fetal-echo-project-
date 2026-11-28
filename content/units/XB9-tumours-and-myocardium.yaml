@@ -109,3 +109,27 @@ checklist:
       claims: [AH14-111]
     - text: "Cause of dysfunction or failure considered: myocardium, volume load, obstruction, arrhythmia, compression"
       claims: [AS23-523, AS23-524]
+
+# Video outline: every beat cites only claims already used in the sections above.
+# Shots marked "Archive clip" need an anonymised clip chosen and approved by the editor.
+video:
+  title: Tumours, a weak ventricle and heart failure
+  target_minutes: 4
+  drafted_by: Claude (Sonnet 5.5, 28 Nov 2026), from this unit's own text and claims
+  audited_by: null
+  beats:
+  - shot: 'Archive clip: an echogenic mass in a ventricle'
+    narration: A cardiac tumour matters through what it does to filling, function and rhythm.
+    claims: [AS23-521]
+  - shot: 'Text card: ''A usual pattern, not a promise'''
+    narration: Rhabdomyomas usually grow in the mid-trimester and regress after 32 weeks. That is a usual pattern, not a promise for one fetus.
+    claims: [AS23-522]
+  - shot: Text card labelled 'AHA 2014'
+    narration: AHA 2014 advises genetic testing when a tumour is found in mid or late gestation, and reported tuberous sclerosis in over 60%. That is a 2014 figure, not a probability for every tumour.
+    claims: [AH14-111]
+  - shot: 'Diagram: four routes to a weak ventricle'
+    narration: A weak ventricle can come from myocardial disease, structural disease with volume load, obstruction of both outflows, or arrhythmia.
+    claims: [AS23-523]
+  - shot: 'Diagram: the same routes leading on to heart failure, with compression added'
+    narration: Heart failure follows when the ventricle cannot redistribute preload, with volume or pressure overload, arrhythmia, or compression of the heart.
+    claims: [AS23-524]

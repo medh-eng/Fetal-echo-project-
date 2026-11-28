@@ -74,7 +74,6 @@ missing_claims:
   - "Checked by ChatGPT in task J (22 Nov) and now ai-cross-checked, but not yet taught here: each needs an editorial decision on whether to add it: flow direction and restriction at the atrial septum, ductus and isthmus (AS23-217); adequacy of the atrial septal defect when the left valve is hypoplastic in double-inlet left ventricle (AS23-358)."
   - "Heterotaxy and isomerism: recognition and associated lesions - unit XB7; ASE has little on it and a source is needed."
   - "Outcomes of the staged single-ventricle pathway, and what to tell parents - needs a source; unit Z7."
-  - "Video outline not yet written."
 
 drills:
   - id: XB8-Q01
@@ -178,3 +177,33 @@ checklist:
       claims: [AS23-213]
     - text: "Function (qualitative) and rate and rhythm"
       claims: [AS23-215, AS23-205]
+
+# Video outline: every beat cites only claims already used in the sections above.
+# Shots marked "Archive clip" need an anonymised clip chosen and approved by the editor.
+video:
+  title: 'One ventricle: the complete examination'
+  target_minutes: 6
+  drafted_by: Claude (Sonnet 5.5, 28 Nov 2026), from this unit's own text and claims
+  audited_by: null
+  beats:
+  - shot: 'Archive clip: axial chest view without two symmetric ventricles'
+    narration: Single ventricle is usually caught at screening, because the four-chamber view clearly lacks two symmetric ventricles.
+    claims: [AS23-200, AS23-225]
+  - shot: Text card with the two incidence figures
+    narration: Hypoplastic left heart is the most common form, at 0.26 per 1,000 live births. Hypoplastic right heart occurs in 0.22 per 1,000.
+    claims: [AS23-203, AS23-204]
+  - shot: 'Diagram: three staged operations ending in a Fontan connection'
+    narration: Treatment is a series of palliative operations ending in a Fontan connection. Before any prognosis, do a complete, segmental echocardiogram.
+    claims: [AS23-202, AS23-216, AS23-206]
+  - shot: 'Archive clips: bilateral superior venae cavae; pulmonary veins in colour'
+    narration: 'Look at the veins: an interrupted inferior vena cava, bilateral superior venae cavae, and the pulmonary venous connections, which change the surgery and the outcome.'
+    claims: [AS23-207, AS23-208]
+  - shot: 'Archive clip: colour Doppler of atrioventricular valve regurgitation'
+    narration: Measure the valves and look for regurgitation. Significant regurgitation can affect fetal well-being and the outcome of surgery.
+    claims: [AS23-209, AS23-219, AS23-210]
+  - shot: 'Archive clip: retrograde flow in the arch'
+    narration: Retrograde flow in the aortic or ductal arch is perhaps the most powerful sign that prostaglandin will be needed after birth.
+    claims: [AS23-213]
+  - shot: M-mode strip of a slow ventricular rate
+    narration: Bradyarrhythmia with left atrial isomerism and discordant connections carries a poor prognosis and a high risk of death in utero.
+    claims: [AS23-214]

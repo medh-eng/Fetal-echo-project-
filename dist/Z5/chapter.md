@@ -74,7 +74,6 @@ Families considering aortic valvuloplasty should receive extensive counselling o
 - Outcomes since 2014 (survival, biventricular circulation, maternal complications) from current registries - needs a newer source (tasks/results/task-s1.md, topic 10).
 - Where fetal cardiac intervention is available to Indian patients, and referral routes - the editor's input.
 - Transplacental drug therapy for arrhythmia and heart failure - unit Z4.
-- Video outline not yet written.
 
 ## References
 
