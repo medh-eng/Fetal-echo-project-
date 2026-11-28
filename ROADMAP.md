@@ -49,10 +49,10 @@ Where things stand: 638 claims (201 expert-verified, 381 cross-checked, 56 await
 - [ ] Health-law consultation, ethics application, terms of use and privacy notice
 
 ## Remaining: waiting on a model that is not Claude (X)
-- [ ] Task O: re-audit XC7, XC5, XC8, XB9 after the fixes (`tasks/chatgpt-tasks-round6.md`)
-- [ ] Task M: re-check AS23-412 against the printed Table 13, p. 708
-- [ ] Task N: cross-check the 41 AIUM claims
-- [ ] Task P: audit the 17 video outlines of 28 Nov (`tasks/handoff/task-p-bundle.md`)
+- [x] Task O: re-audit XC7, XC5, XC8, XB9 after the fixes (`tasks/chatgpt-tasks-round6.md`) — [review](tasks/results/task-o.md)
+- [x] Task M: re-check AS23-412 against the printed Table 13, p. 708 — [review](tasks/results/task-m.csv)
+- [x] Task N: cross-check the 41 AIUM claims — [review](tasks/results/task-n.csv)
+- [x] Task P: audit the 17 video outlines of 28 Nov (`tasks/handoff/task-p-bundle.md`) — [review](tasks/results/task-p.md)
 - [ ] Task H: only if P decides a non-Claude check is needed
 - [ ] Second-model check of the 112 arrhythmia claims once the AHA 2024 paper is supplied
 
