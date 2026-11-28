@@ -1,0 +1,87 @@
+{
+  "unit": "XB9",
+  "title": "Cardiac tumours, ventricular dysfunction and heart failure",
+  "status": "ai-cross-checked",
+  "items": [
+    {
+      "id": "XB9-Q01",
+      "question": "What decides the effect of a cardiac tumour on the fetus?",
+      "options": [
+        "Its type, and how it affects filling, function and rhythm",
+        "Its size alone",
+        "The mother's age",
+        "Whether it is seen on the four-chamber view"
+      ],
+      "answer": 0,
+      "explanation": "The effect depends on the tumour type and on how it affects filling, function and rhythm.",
+      "claims": [
+        "AS23-521"
+      ],
+      "status": "ai-cross-checked"
+    },
+    {
+      "id": "XB9-Q02",
+      "question": "How do rhabdomyomas behave in pregnancy?",
+      "options": [
+        "They usually evolve in the mid-trimester and regress after 32 weeks, as ASE 2023 describes",
+        "They appear after 32 weeks",
+        "They always grow until birth",
+        "They never change"
+      ],
+      "answer": 0,
+      "explanation": "ASE 2023 describes rhabdomyomas as evolving in the mid-trimester and regressing after 32 weeks. This is the usual pattern, not a guarantee for an individual fetus.",
+      "claims": [
+        "AS23-522"
+      ],
+      "status": "ai-cross-checked"
+    },
+    {
+      "id": "XB9-Q03",
+      "question": "A cardiac tumour is found in mid-gestation. What should follow?",
+      "options": [
+        "Genetic testing, because AHA 2014 reported tuberous sclerosis in over 60% of such fetuses",
+        "No further tests",
+        "Delivery as soon as possible",
+        "Repeat the scan only after birth"
+      ],
+      "answer": 0,
+      "explanation": "AHA 2014 states that a tumour found in mid or late gestation should prompt genetic testing, and reports a 2014 figure of over 60% with tuberous sclerosis. Counselling needs more recent genetic advice.",
+      "claims": [
+        "AH14-111"
+      ],
+      "status": "ai-cross-checked"
+    },
+    {
+      "id": "XB9-Q04",
+      "question": "Which of these can cause fetal ventricular dysfunction?",
+      "options": [
+        "Arrhythmia",
+        "A normal-sized foramen ovale",
+        "A right aortic arch alone",
+        "A single umbilical artery alone"
+      ],
+      "answer": 0,
+      "explanation": "Causes listed are primary myocardial disease, structural heart disease with volume load, outflow obstruction on both sides, and arrhythmias.",
+      "claims": [
+        "AS23-523"
+      ],
+      "status": "ai-cross-checked"
+    },
+    {
+      "id": "XB9-Q05",
+      "question": "Which of these can cause fetal heart failure?",
+      "options": [
+        "Compression of the heart",
+        "Mild tricuspid regurgitation in a healthy heart",
+        "A normal ductus arteriosus",
+        "A normal cardiac axis"
+      ],
+      "answer": 0,
+      "explanation": "Causes listed include ventricular dysfunction with inadequate preload redistribution, volume or pressure overload, arrhythmia, and compression of the heart.",
+      "claims": [
+        "AS23-524"
+      ],
+      "status": "ai-cross-checked"
+    }
+  ]
+}

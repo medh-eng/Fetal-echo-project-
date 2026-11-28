@@ -10,13 +10,13 @@ tier: Diagnose
 version: 0.1
 summary: "Which cardiac measurements a complete study requires, which are optional, how they are timed, and why they are expressed as Z-scores."
 drafted_by: "Claude (Opus 5.5, 21 Nov 2026)"
-audited_by: null
+audited_by: "ChatGPT (GPT-6, 22 Nov 2026), findings applied by Claude (Sonnet 5.5)"
 signed_by: null
 
 objectives:
   - "List the measurements a complete fetal echocardiogram requires."
   - "Name the optional measurements and the phase of the cycle each is taken in."
-  - "Explain what a Z-score is and why the equation used must be stated."
+  - "Explain what a Z-score is and why the choice of published Z-score equation matters."
   - "Say when measurements beyond the standard list are needed."
 
 sections:
@@ -69,7 +69,6 @@ missing_claims:
   - "Required annulus measurements and their timing (AS23-068, AS23-069) are not yet cross-checked (task H was not applied); and the guideline is inconsistent on semilunar annulus timing (flagged 17 Nov). The co-editor to decide what the course teaches."
   - "Whether reports must name the Z-score equation used - a sensible practice but not a claim held; the co-editor to decide. (The equation-dependent valve index threshold, AS23-255, is awaiting re-check.)"
   - "How to measure each structure step by step, with images - needs a source and the editor's own clips."
-  - "Video outline not yet written."
 
 drills:
   - id: XA6-Q01
@@ -162,3 +161,33 @@ checklist:
       claims: [AS23-155]
     - text: "Lesion-specific measurements added"
       claims: [AS23-151]
+
+# Video outline: every beat cites only claims already used in the sections above.
+# Shots marked "Archive clip" need an anonymised clip chosen and approved by the editor.
+video:
+  title: Measure, then compare
+  target_minutes: 5
+  drafted_by: Claude (Sonnet 5.5, 28 Nov 2026), from this unit's own text and claims
+  audited_by: null
+  beats:
+  - shot: 'Archive clip: four-chamber view with heart rate shown on screen'
+    narration: Every fetal echocardiogram documents the heart rate and rhythm, alongside the valve annulus measurements.
+    claims: [AS23-150]
+  - shot: 'Still: transverse chest, cardiac and thoracic areas traced'
+    narration: A complete study needs a measured cardiothoracic area ratio. The guideline lists it as prognostic in twin-twin transfusion, anaemia and several chest and tumour conditions.
+    claims: [AS23-044, AS23-167]
+  - shot: 'Still: four-chamber view with the cardiac axis line drawn'
+    narration: Assess the cardiac axis in two dimensions. Measuring the angle is optional.
+    claims: [AS23-043]
+  - shot: 'Still: aortic annulus with calipers at the hinge points'
+    narration: The aortic and pulmonary annuli are listed as measured at end-diastole or early systole.
+    claims: [AS23-168]
+  - shot: 'Diagram: a bell curve with the mean and standard deviations marked'
+    narration: 'Compare every measurement with normal values. Usually it becomes a Z-score: how many standard deviations from the mean, adjusted for gestational age.'
+    claims: [AS23-155, AS23-152]
+  - shot: 'Text card: ''Several equations, each with limits'''
+    narration: Several Z-score equations are published. Some use biparietal diameter and femur length instead of gestational age. The guideline sets out the strengths and weaknesses of each.
+    claims: [AS23-153, AS23-154]
+  - shot: Presenter to camera
+    narration: When a lesion is found, measure more. Optional measurements are not limited to the standard list; the lesion units give what each defect needs.
+    claims: [AS23-151, AS23-156]
