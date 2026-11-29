@@ -9,7 +9,7 @@ version: 0.3
 public: true
 summary: "Which modes are used to examine the fetal heart, what each one answers, and which are essential, optional or still research."
 drafted_by: "Claude (13 Nov 2026)"
-audited_by: "ChatGPT (Codex), 16 Nov 2026, against the ledger only; findings applied by Claude (Fable)."
+audited_by: "ChatGPT (Codex), 16 Nov 2026, against the ledger only; findings applied by Claude (Fable). The AIUM 2020 section and its drills, added 29 Nov 2026, are not yet audited (task Q)."
 signed_by: null
 
 objectives:
@@ -131,10 +131,28 @@ sections:
       - text: "A screening scan rests on grey-scale views, with colour encouraged. A fetal echocardiogram uses two-dimensional imaging, colour Doppler and spectral Doppler as standard. When the rhythm is abnormal, its mechanism is documented with M-mode, pulsed-wave Doppler or tissue Doppler."
         claims: [IS23-018, IS23-073, AS23-001, AS23-016]
 
+  - heading: "A second statement: AIUM 2020 on equipment and settings"
+    blocks:
+      - kind: framing
+        text: "Everything above follows ASE 2023 and the ISUOG screening guideline. AIUM 2020 is a US practice parameter for the same examination; this section sets out what it says on equipment and settings, labelled by source."
+        claims: []
+      - text: "AIUM 2020: the system should provide M-mode, pulsed Doppler, and power or colour Doppler. Sector, curvilinear and endovaginal probes are used. Three- and four-dimensional imaging and continuous-wave Doppler are optional, where clinically relevant."
+        claims: [AI20-060]
+      - text: "AIUM 2020: use the highest clinically appropriate frequency within ALARA; resolution trades against penetration. From the abdomen, 1 to 9 MHz are usable depending on maternal habitus; endovaginal scans should use 5 MHz or higher."
+        claims: [AI20-061]
+      - text: "AIUM 2020: favour a high frame rate - a narrow field, small depth, a single focus and a narrow colour box - within ALARA, and magnify so that the heart fills about one third of the sector."
+        claims: [AI20-023]
+      - text: "AIUM 2020 calls three- and four-dimensional imaging, tissue Doppler and continuous-wave Doppler adjunctive. Tricuspid annular plane systolic excursion and the sphericity index have been reported, but their clinical role should be considered investigational."
+        claims: [AI20-049]
+      - text: "AIUM 2020: maternal obesity, fetal position and advanced gestation can limit the examination, especially in the third trimester. Probe placement, adequate pressure and a change in the mother's position may improve the image."
+        claims: [AI20-021, AI20-022]
+
 missing_claims:
   - "How each mode forms its image (basic physics, aliasing, Nyquist limit explained) - needs a physics source; planned for unit XA4."
   - "Colour M-mode: the harvest of 16 Nov found no separate recommendation for it in the ASE guideline."
-  - "ISUOG fetal echocardiography guideline on modes - not yet harvested. AIUM 2020 on modes and equipment was harvested on 23 Nov (AI20-049, AI20-060 to AI20-062) and awaits cross-check; compare with ASE before release."
+  - "ISUOG fetal echocardiography guideline on modes - not yet harvested."
+  - "AIUM 2020 on thermal indices (AI20-062): reworded 29 Nov after the task N dispute; to be added once re-checked (task Q)."
+  - "ASE 2023 vs AIUM 2020 probe frequencies differ in range; the editor decides whether the course states one or shows both."
   - "High-definition (HD) flow and other machine-specific modes on the Voluson - needs a source and the editor's input."
 
 drills:
@@ -302,6 +320,28 @@ drills:
     answer: 0
     explanation: "Curvilinear probes are preferred; linear and sector probes may also be used."
     claims: [AS23-004]
+
+  - id: F1-Q16
+    question: "According to AIUM 2020, about how much of the sector display should the heart fill?"
+    options:
+      - "About one third"
+      - "All of it"
+      - "About one tenth"
+      - "It does not matter"
+    answer: 0
+    explanation: "AIUM 2020 advises magnifying so the heart fills about one third of the sector, with settings that favour a high frame rate."
+    claims: [AI20-023]
+
+  - id: F1-Q17
+    question: "How does AIUM 2020 describe tricuspid annular plane systolic excursion and the sphericity index?"
+    options:
+      - "Reported, but their clinical role should be considered investigational"
+      - "Required in every study"
+      - "Replacements for qualitative function assessment"
+      - "Not mentioned"
+    answer: 0
+    explanation: "AIUM 2020 says both have been reported but their role in clinical care should be considered investigational."
+    claims: [AI20-049]
 
 checklist:
   title: "Modes checklist for a fetal echocardiogram"

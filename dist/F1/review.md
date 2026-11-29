@@ -3,10 +3,16 @@
 For the editor-in-chief. Check each claim against the source at the place given.
 Mark: OK / change (write the correction) / remove.
 
-36 claims used in this unit.
+42 claims used in this unit.
 
 | Claim | Statement | Where in source | Status | Editor |
 |---|---|---|---|---|
+| AI20-021 | Maternal obesity, fetal position and advanced gestation can limit a detailed examination through poor penetration and posterior acoustic shadowing, especially in the third trimester. | AIUM-2020-FETALECHO: p. E7, Technical Considerations | ai-cross-checked | |
+| AI20-022 | Image quality and fetal position may be improved by optimising transducer placement on the maternal abdomen, applying adequate transducer pressure and changing the mother's position. | AIUM-2020-FETALECHO: p. E7, Technical Considerations | ai-cross-checked | |
+| AI20-023 | System settings should favour a high frame rate (for example a narrow field of view, small imaging depth, single focus and a narrow colour Doppler region of interest) within the ALARA principle. Magnification should be adjusted so that the heart fills about one third of the sector display. | AIUM-2020-FETALECHO: pp. E7-E8, Technical Considerations | ai-cross-checked | |
+| AI20-049 | Three- and four-dimensional ultrasound, tissue Doppler and continuous-wave Doppler are adjunctive. Tricuspid annular plane systolic excursion and the sphericity index have been reported, but their role in clinical care should be considered investigational. | AIUM-2020-FETALECHO: p. E12, Complementary Imaging Strategies | ai-cross-checked | |
+| AI20-060 | The ultrasound system should provide M-mode, pulsed Doppler and power or colour Doppler. Sector, curvilinear and endovaginal transducers are used; three- and four-dimensional technology and continuous-wave Doppler are optional if clinically relevant. | AIUM-2020-FETALECHO: p. E13, Equipment Specifications | ai-cross-checked | |
+| AI20-061 | The transducer should operate at the highest clinically appropriate frequency within ALARA. Resolution trades off against penetration: from the anterior abdominal wall frequencies of 1 to 9 MHz are usable depending on maternal habitus, and endovaginal scans should use 5 MHz or higher. | AIUM-2020-FETALECHO: p. E13, Equipment Specifications | ai-cross-checked | |
 | AS23-001 | Two-dimensional, spectral Doppler and colour Doppler modalities should all be used in a fetal echocardiogram, with imaging settings optimised specifically for the fetal heart. | ASE-2023-FETALECHO: Section III Key Points, p. 697; III.A Equipment, p. 683 | expert-verified | |
 | AS23-002 | The ultrasound system used for fetal echocardiography needs, as a minimum, two-dimensional (B-mode), M-mode, colour flow and pulsed-wave Doppler capability. | ASE-2023-FETALECHO: III.A Equipment, p. 683 | expert-verified | |
 | AS23-003 | Where the system has it, continuous-wave Doppler can be used to characterise high flow velocities. | ASE-2023-FETALECHO: III.A Equipment, p. 683 | expert-verified | |

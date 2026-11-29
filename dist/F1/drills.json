@@ -245,6 +245,38 @@
         "AS23-004"
       ],
       "status": "expert-verified"
+    },
+    {
+      "id": "F1-Q16",
+      "question": "According to AIUM 2020, about how much of the sector display should the heart fill?",
+      "options": [
+        "About one third",
+        "All of it",
+        "About one tenth",
+        "It does not matter"
+      ],
+      "answer": 0,
+      "explanation": "AIUM 2020 advises magnifying so the heart fills about one third of the sector, with settings that favour a high frame rate.",
+      "claims": [
+        "AI20-023"
+      ],
+      "status": "ai-cross-checked"
+    },
+    {
+      "id": "F1-Q17",
+      "question": "How does AIUM 2020 describe tricuspid annular plane systolic excursion and the sphericity index?",
+      "options": [
+        "Reported, but their clinical role should be considered investigational",
+        "Required in every study",
+        "Replacements for qualitative function assessment",
+        "Not mentioned"
+      ],
+      "answer": 0,
+      "explanation": "AIUM 2020 says both have been reported but their role in clinical care should be considered investigational.",
+      "claims": [
+        "AI20-049"
+      ],
+      "status": "ai-cross-checked"
     }
   ]
 }

@@ -180,20 +180,20 @@ video:
   title: 'Function: the first look'
   target_minutes: 4
   drafted_by: Claude (Sonnet 5.5, 28 Nov 2026), from this unit's own text and claims
-  audited_by: null
+  audited_by: ChatGPT (GPT-6, 28 Nov 2026, task P), findings applied by Claude (Sonnet 5.5, 29 Nov 2026)
   beats:
   - shot: Presenter to camera
     narration: Every fetal echocardiogram includes a qualitative look at systolic and diastolic function. Quantify it when there is concern.
     claims: [AS23-087, AS23-088]
-  - shot: 'Archive clip: sweep through chest and abdomen looking for fluid'
-    narration: 'First, look for fluid: around the heart, in the chest and in the abdomen. A thin rim of pericardial fluid, 2 mm or less at end-systole, is common and normal.'
+  - shot: 'Separate cropped views: heart, chest, upper abdomen (ending above the pelvis)'
+    narration: First, look for fluid around the heart, in the pleural spaces and in the abdomen. In the second and third trimesters, a small rim of pericardial fluid, 2 mm or less at end-systole, is common and normal.
     claims: [AS23-118, IS23-027]
   - shot: 'Archive clip: colour Doppler with atrioventricular valve regurgitation'
     narration: Regurgitation through an atrioventricular valve may point to systolic dysfunction.
     claims: [AS23-090]
-  - shot: 'Pulsed-wave inflow: two waves, then a single fused wave'
-    narration: As diastolic function worsens, filling time shortens, until only a single inflow wave is left.
+  - shot: 'Pulsed-wave inflow: two waves, then a single inflow wave (no mechanism labelled)'
+    narration: As diastolic function worsens, the part of the cycle spent filling may shorten, until only a single inflow wave is seen.
     claims: [AS23-091]
   - shot: 'Archive clips: umbilical artery and middle cerebral artery Doppler'
-    narration: In a compromised fetus, add umbilical and middle cerebral artery Doppler, at the obstetric or the cardiac study.
+    narration: A comprehensive assessment of a compromised fetus includes pulsed-wave Doppler of the umbilical and middle cerebral arteries, at the obstetric or the cardiac study.
     claims: [AS23-095]

@@ -144,10 +144,10 @@ video:
   title: Counselling after a heart diagnosis
   target_minutes: 5
   drafted_by: Claude (Sonnet 5.5, 28 Nov 2026), from this unit's own text and claims
-  audited_by: null
+  audited_by: ChatGPT (GPT-6, 28 Nov 2026, task P), findings applied by Claude (Sonnet 5.5, 29 Nov 2026)
   beats:
   - shot: Presenter to camera (no patient, no role play)
-    narration: A referral for fetal echocardiography raises maternal anxiety, and more so when heart disease is found. Distress is greater after a prenatal diagnosis than after a postnatal one.
+    narration: Referral for fetal echocardiography is associated with higher maternal anxiety, which rises further when heart disease is found. Distress is greater after a prenatal diagnosis than after a postnatal one.
     claims: [AH14-130]
   - shot: 'Text card: ''Limits of the scan'''
     narration: 'Explain the limits of the examination: maternal habitus, fetal position and gestational age.'

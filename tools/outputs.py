@@ -30,9 +30,12 @@ def model(u, claims, sources, unit_status, banner, cite):
 
     sections = []
     for s in u.get("sections", []):
-        sections.append({"heading": s["heading"], "blocks": [
-            {"text": b["text"], "refs": refs(b.get("claims")), "table": b.get("table")}
-            for b in s.get("blocks", [])]})
+        blocks = [{"text": b["text"], "refs": refs(b.get("claims")), "table": b.get("table")}
+                  for b in s.get("blocks", [])]
+        figs = [{"id": f["id"], "file": f["file"], "caption": f["caption"], "refs": refs(f.get("claims")),
+                 "signed": bool(f.get("signed_by"))}
+                for f in u.get("_figures", []) if f["after_section"] == s["heading"]]
+        sections.append({"heading": s["heading"], "figures": figs, "blocks": blocks})
     checklist = None
     if u.get("checklist"):
         checklist = {"title": u["checklist"]["title"], "items": [
@@ -96,6 +99,12 @@ def md_unit(m):
                 t = b["table"]
                 lines += ["| " + " | ".join(t["columns"]) + " |", "|" + "---|" * len(t["columns"])]
                 lines += ["| " + " | ".join(r) + " |" for r in t["rows"]] + [""]
+        for f in s.get("figures", []):
+            ref = f" [{', '.join(map(str, f['refs']))}]" if f["refs"] else ""
+            if f["signed"] and (ROOT / f["file"]).exists():
+                lines += [f"![{f['caption']}{ref}](figures/{Path(f['file']).name})", ""]
+            else:
+                lines += [f"> Figure pending editor sign-off ({f['id']}): {f['caption']}{ref}", ""]
     if m["checklist"]:
         lines += [f"## {m['checklist']['title']}", ""]
         lines += [f"- [ ] {i['text']}" + (f" [{', '.join(map(str, i['refs']))}]" if i["refs"] else "")
@@ -117,9 +126,20 @@ def build_book(models):
     head += [f"- {m['id']} {m['title']} ({'verified' if m['status'] == 'expert-verified' else 'draft'})" for m in models]
     body = "\n\n\\newpage\n\n".join(md_unit(m).replace("\n# ", "\n# ", 1) for m in models)
     (out / "book.md").write_text("\n".join(head) + "\n\n" + body, encoding="utf-8")
+    # Signed figures whose files are present are copied next to the book.
+    # dist/book/figures/ is gitignored: patient media never enters the repo.
+    figdir = out / "figures"
+    shutil.rmtree(figdir, ignore_errors=True)
+    for m in models:
+        for s in m["sections"]:
+            for f in s.get("figures", []):
+                src = ROOT / f["file"]
+                if f["signed"] and src.exists():
+                    figdir.mkdir(exist_ok=True)
+                    shutil.copy2(src, figdir / src.name)
     if shutil.which("pandoc"):
         css = out / "book.css"
-        css.write_text("body{font:16px/1.55 Georgia,serif;max-width:46em;margin:2em auto;padding:0 1em;color:#1c2430}"
+        css.write_text("img{max-width:100%}body{font:16px/1.55 Georgia,serif;max-width:46em;margin:2em auto;padding:0 1em;color:#1c2430}"
                        "blockquote{background:#fff3cd;border:1px solid #e0c97a;margin:1em 0;padding:.5em 1em}"
                        "table{border-collapse:collapse}th,td{border:1px solid #ccc;padding:4px 8px;text-align:left;vertical-align:top}"
                        "h1{page-break-before:always}h1:first-of-type{page-break-before:avoid}", encoding="utf-8")

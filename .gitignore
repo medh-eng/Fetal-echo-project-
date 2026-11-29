@@ -14,3 +14,6 @@ key-keep-at-clinic/
 catalogue*.json
 catalogue*.csv
 *.check.png
+
+# Book figures copied at build time from media/ (patient media, never committed)
+dist/book/figures/

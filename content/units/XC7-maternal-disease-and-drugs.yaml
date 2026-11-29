@@ -54,11 +54,9 @@ sections:
             - ["Other infection, seroconversion only", "Not indicated (Class III)", "C"]
 
 missing_claims:
-  - "EDITOR DECISION (diabetes overlap): AH14-001 makes diabetes diagnosed in the first trimester Class I; AH14-005 makes gestational diabetes with HbA1c below 6% Class III. A case diagnosed early with a low HbA1c fits both, and the statement does not say which governs. Dr Kunda to decide how the unit should teach this, or whether to hold the drill and table row."
-  - "EDITOR DECISION (vitamin K wording): recommendation 5 prints 'vitamin K agonists' as Class III, but the statement's own Table 2 lists vitamin K antagonists. The item is withheld from the learner-facing text and no drug category is substituted. The printed page and table must be checked by the editor, and newer guidance looked for, before any version of this item is shown."
+  - "Editor decisions open (see the editor pack): how to teach the diabetes overlap; one Class III item withheld from this unit; how to compare AHA 2014 with AIUM 2020 indications."
   - "Everything outside referral: the size of the risk from each exposure, advice on stopping or changing a medicine, and any dose. Needs a source and a clinician who prescribes."
   - "Anything newer than 2014, including current practice in India - needs a newer source and the editor's input."
-  - "AIUM 2020 lists indications that differ from AHA 2014 (for example in vitro fertilisation, warfarin, diabetes timing and several drugs): AI20-013 to AI20-018 were harvested on 23 Nov and await cross-check. The two sources must be compared, and Dr Kunda must choose, before this unit is released."
   - "Other referral indications in the same recommendations (family history, nuchal translucency, twins, abnormal rhythm, cord and placental abnormalities) - belong in a unit on indications."
 
 drills:
@@ -131,7 +129,7 @@ drills:
 checklist:
   title: "Maternal history for referral"
   items:
-    - text: "Diabetes: before pregnancy, or found in the first trimester (Class I); gestational with its HbA1c (a low HbA1c is listed as Class III, but a first-trimester diagnosis is separately Class I; take both into account and ask the editor how to read a case that fits both)"
+    - text: "Diabetes: pregestational, or diagnosed in the first trimester (Class I); gestational diabetes with HbA1c below 6% (Class III). The statement does not say how to read a case that fits both"
       claims: [AH14-001, AH14-005]
     - text: "SSA/SSB autoantibodies, and whether a previous child was affected"
       claims: [AH14-001, AH14-003]
@@ -146,23 +144,23 @@ video:
   title: 'Mother''s health and medicines: who to refer'
   target_minutes: 4
   drafted_by: Claude (Sonnet 5.5, 28 Nov 2026), from this unit's own text and claims
-  audited_by: null
+  audited_by: ChatGPT (GPT-6, 28 Nov 2026, task P), findings applied by Claude (Sonnet 5.5, 29 Nov 2026)
   beats:
   - shot: Presenter to camera
     narration: This video follows the AHA 2014 US recommendations on who to refer. It does not tell you whether to stop or change any medicine.
     claims: []
   - shot: 'Text card: ''Referral indicated (Class I)'', items appearing one by one'
-    narration: Referral is indicated for pregestational or first-trimester diabetes, uncontrolled phenylketonuria, SSA or SSB antibodies with a previously affected child, retinoic acid, anti-inflammatory drugs in the third trimester, first-trimester rubella, and infection with suspected myocarditis.
+    narration: Referral is indicated for pregestational diabetes or diabetes diagnosed in the first trimester, uncontrolled phenylketonuria, SSA or SSB antibodies with a previously affected child, retinoic acid, non-steroidal anti-inflammatory drugs (NSAIDs) in the third trimester, first-trimester rubella, and infection with suspected fetal myocarditis.
     claims: [AH14-001]
   - shot: 'Text card: ''Reasonable (Class IIa)'''
     narration: Referral is reasonable for SSA or SSB antibodies without an affected child, ACE inhibitors, and pregnancy by assisted reproduction.
     claims: [AH14-003]
   - shot: 'Text card: ''May be considered (Class IIb)'''
-    narration: It may be considered for anticonvulsants, lithium, vitamin A, paroxetine alone among the SSRIs, and anti-inflammatory drugs in the first or second trimester.
+    narration: It may be considered for anticonvulsants, lithium, vitamin A, paroxetine alone among the SSRIs, and NSAIDs in the first or second trimester.
     claims: [AH14-004]
   - shot: 'Text card: ''Not indicated (Class III)'''
     narration: It is not indicated for gestational diabetes with HbA1c below 6%, SSRIs other than paroxetine, or infection other than rubella with seroconversion only.
     claims: [AH14-005]
   - shot: 'Text card: the two diabetes rows side by side'
-    narration: 'Note the overlap: diabetes found in the first trimester is Class I, while gestational diabetes with HbA1c below 6% is Class III. The statement does not say how to read a case that fits both.'
+    narration: 'Note the overlap: diabetes diagnosed in the first trimester is Class I, while gestational diabetes with HbA1c below 6% is Class III. The statement does not say how to read a case that fits both.'
     claims: [AH14-001, AH14-005]

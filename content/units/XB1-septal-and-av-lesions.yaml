@@ -225,13 +225,13 @@ video:
   title: 'The crux: septal and atrioventricular valve lesions'
   target_minutes: 7
   drafted_by: Claude (Sonnet 5.5, 28 Nov 2026), from this unit's own text and claims
-  audited_by: null
+  audited_by: ChatGPT (GPT-6, 28 Nov 2026, task P), findings applied by Claude (Sonnet 5.5, 29 Nov 2026)
   beats:
   - shot: 'Archive clip: normal four-chamber view, septum perpendicular to the beam, the offset at the crux marked'
-    narration: Start with the four-chamber view, the septum at right angles to the beam. At the crux, look for two separate valves with offset.
+    narration: Start with the four-chamber view, the atrioventricular septum at right angles to the beam. At the crux, look for two separate valves with offset.
     claims: [AS23-240, AS23-273]
   - shot: 'Archive clip: atrioventricular septal defect, valves at one level'
-    narration: 'No offset, valves at the same level, large septal defects: suspect a common atrioventricular valve.'
+    narration: Absent offset, or valves at the same level, with a large atrial or ventricular septal defect, is a clue to a common atrioventricular valve.
     claims: [AS23-258]
   - shot: 'Archive clip: left atrioventricular valve en face; then atrial and ventricular septa'
     narration: Look at the left valve en face for a cleft or a common orifice. Check the atrial septum for a primum defect, and the ventricular septum for an inlet defect.
@@ -239,12 +239,12 @@ video:
   - shot: 'Archive clip: colour Doppler of a regurgitant common valve'
     narration: Use colour Doppler for regurgitation. In an unbalanced defect it may progress.
     claims: [AS23-256, AS23-236]
-  - shot: 'Diagram: valve area over each ventricle and the right-to-left inflow angle'
-    narration: Judge the balance. Measure the valve over each ventricle. A smaller inflow angle means greater imbalance. And consider atrial isomerism.
+  - shot: 'Diagram, two labelled panels: valve area over each ventricle in diastole (parasagittal view); right-to-left inflow angle (apical four-chamber view)'
+    narration: Balance can be measured. The valve area over each ventricle can be measured in diastole from a parasagittal view. On the apical four-chamber view, a smaller right-to-left inflow angle means greater imbalance. With features of an unbalanced defect, consider atrial isomerism.
     claims: [AS23-253, AS23-254, AS23-235]
   - shot: 'Archive clip: straddling valve, chordae crossing the defect'
     narration: In a straddling valve, chordae pass through the septal defect into the other ventricle. Clips and live scanning show this better than stills. It may make closing the defect impossible.
     claims: [AS23-270, AS23-278, AS23-277]
   - shot: Presenter to camera
-    narration: These lesions may be isolated, often with trisomy 21, or part of something complex. Evaluate every structure, and look on purpose for additional septal defects.
+    narration: Atrioventricular junction lesions may be isolated, often with aneuploidy such as trisomy 21, or complex. Evaluate every cardiac structure. With a common valve, look on purpose for additional septal defects.
     claims: [AS23-249, AS23-239, AS23-260]

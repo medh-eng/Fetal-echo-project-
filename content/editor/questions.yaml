@@ -1,6 +1,31 @@
 # Decisions only the editor-in-chief can make. Keep this list short.
 # Each has a default: if no answer is given, work continues on the default
 # and the item stays visibly open. Remove an item once answered and logged.
+# Editor-only: nothing here is shown to learners.
 
-[]
-# All four questions were answered on 21 Nov 2026; see content/editor/answered.yaml.
+- id: Q6
+  question: "XC7, diabetes: AHA 2014 makes diabetes diagnosed in the first trimester Class I (AH14-001) and gestational diabetes with HbA1c below 6% Class III (AH14-005). The statement does not say which governs a case that fits both. How should the unit teach this?"
+  options:
+    - "Refer every case diagnosed in the first trimester, whatever the HbA1c (Class I governs)"
+    - "Teach both entries as printed and say the overlap is unresolved (current text)"
+    - "Hold the table row and drill Q02 until a newer source is found"
+  default: "Both entries taught as printed, the overlap stated and not resolved."
+  affects: "XC7 table, drill Q02, checklist item 1, video beat 6"
+
+- id: Q7
+  question: "XC7, a withheld item: AHA 2014 recommendation 5 (Class III) prints 'vitamin K agonists', while the statement's own Table 2 lists vitamin K antagonists. Which reading should the course use, or should the item stay out?"
+  options:
+    - "Keep it out of the unit"
+    - "Use the Table 2 reading, after you check the printed page"
+    - "Wait for a newer guideline"
+  default: "Kept out of all learner text, with no drug category put in its place."
+  affects: "XC7 (recommendation 5 block and table)"
+
+- id: Q8
+  question: "XC7, indications: AIUM 2020 (AI20-013 to AI20-018) lists referral indications that differ from AHA 2014 in places (for example assisted reproduction, diabetes timing and several drugs). Which source should the course follow, or should it show both?"
+  options:
+    - "Show both, side by side, labelled by source and year"
+    - "Follow AIUM 2020 as the newer source"
+    - "Follow AHA 2014 as now"
+  default: "AHA 2014 taught as a dated US statement; AIUM differences listed for the editor only."
+  affects: "XC7; a future unit on indications"

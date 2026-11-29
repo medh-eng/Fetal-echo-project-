@@ -106,6 +106,41 @@ def validate(release=False):
         for m in u.get("missing_claims", []):
             warnings.append(f"{path.name}: MISSING CLAIM - {m}")
 
+    fpath = ROOT / "content/figures/figures.yaml"
+    figs = (yaml.safe_load(fpath.read_text(encoding="utf-8")) or []) if fpath.exists() else []
+    by_id = {u["id"]: u for u in units}
+    seen = set()
+    for f in figs:
+        fid = f.get("id", "?")
+        if fid in seen:
+            errors.append(f"figures.yaml: duplicate id {fid}")
+        seen.add(fid)
+        u = by_id.get(f.get("unit"))
+        if not u:
+            errors.append(f"figures.yaml:{fid}: unknown unit {f.get('unit')}")
+            continue
+        sec = next((s for s in u.get("sections", []) if s["heading"] == f.get("after_section")), None)
+        if not sec:
+            errors.append(f"figures.yaml:{fid}: no section '{f.get('after_section')}' in {u['id']}")
+            continue
+        if not str(f.get("file", "")).startswith("media/"):
+            errors.append(f"figures.yaml:{fid}: file must live under the gitignored media/ folder")
+        in_unit = {c for s in u.get("sections", []) for b in s.get("blocks", []) for c in b.get("claims") or []}
+        for c in f.get("claims") or []:
+            if c not in claims:
+                errors.append(f"figures.yaml:{fid}: unknown claim {c}")
+            elif c not in in_unit:
+                errors.append(f"figures.yaml:{fid}: claim {c} is not cited in {u['id']}'s text")
+        if not f.get("claims"):
+            errors.append(f"figures.yaml:{fid}: caption cites no claim")
+        if NUM.search(f.get("caption", "")):
+            errors.append(f"figures.yaml:{fid}: caption contains a number")
+        if f.get("signed_by") and len(f.get("two_person_check") or []) < 2:
+            errors.append(f"figures.yaml:{fid}: signed without a two-person check")
+        if not f.get("signed_by"):
+            warnings.append(f"figures.yaml:{fid}: figure awaiting editor sign-off")
+        u.setdefault("_figures", []).append(f)
+
     def order(u):
         m = re.match(r"([A-Z]+)(\d+)", u["id"])
         return (m.group(1), int(m.group(2))) if m else (u["id"], 0)

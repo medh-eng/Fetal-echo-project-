@@ -27,7 +27,7 @@ A detailed survey of all fetal anatomy, by an expert operator, is recommended fo
 ## Fetus with heart disease: the rest of the fetus
 
 - [ ] Detailed survey of all fetal anatomy done by an expert operator [3]
-- [ ] Lesion noted: is it one that more often comes with other anomalies, or one more often reported as isolated? Either way, the detailed survey is still done for every fetus with heart disease [2]
+- [ ] Lesion noted: is it one that more often comes with other anomalies, or one more often reported as isolated? Either way, a detailed survey is recommended for every fetus with heart disease [2, 3]
 - [ ] Repeat assessment considered, since some anomalies appear later [3]
 
 ## Still to be written (awaiting sourced claims)

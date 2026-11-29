@@ -4,11 +4,36 @@ For Dr Kunda Shahane, editor-in-chief. Everything that needs her decision or sig
 Each claim appears once, even if several units use it. Claims she has already verified are not repeated.
 Claims that a second AI has not yet confirmed against the source are held back, so that she checks each fact only once.
 
-**0 decision(s). 0 claim(s) to approve again. 302 new claim(s) to check. 14 claim(s) held back until cross-checked.**
+**3 decision(s). 0 claim(s) to approve again. 325 new claim(s) to check. 14 claim(s) held back until cross-checked.**
 
 ## Part A. Decisions
 
-None open.
+**Q6. XC7, diabetes: AHA 2014 makes diabetes diagnosed in the first trimester Class I (AH14-001) and gestational diabetes with HbA1c below 6% Class III (AH14-005). The statement does not say which governs a case that fits both. How should the unit teach this?**
+
+- [ ] Refer every case diagnosed in the first trimester, whatever the HbA1c (Class I governs)
+- [ ] Teach both entries as printed and say the overlap is unresolved (current text)
+- [ ] Hold the table row and drill Q02 until a newer source is found
+
+If no answer: Both entries taught as printed, the overlap stated and not resolved.
+Affects: XC7 table, drill Q02, checklist item 1, video beat 6
+
+**Q7. XC7, a withheld item: AHA 2014 recommendation 5 (Class III) prints 'vitamin K agonists', while the statement's own Table 2 lists vitamin K antagonists. Which reading should the course use, or should the item stay out?**
+
+- [ ] Keep it out of the unit
+- [ ] Use the Table 2 reading, after you check the printed page
+- [ ] Wait for a newer guideline
+
+If no answer: Kept out of all learner text, with no drug category put in its place.
+Affects: XC7 (recommendation 5 block and table)
+
+**Q8. XC7, indications: AIUM 2020 (AI20-013 to AI20-018) lists referral indications that differ from AHA 2014 in places (for example assisted reproduction, diabetes timing and several drugs). Which source should the course follow, or should it show both?**
+
+- [ ] Show both, side by side, labelled by source and year
+- [ ] Follow AIUM 2020 as the newer source
+- [ ] Follow AHA 2014 as now
+
+If no answer: AHA 2014 taught as a dated US statement; AIUM differences listed for the editor only.
+Affects: XC7; a future unit on indications
 
 ## Part B. Units
 
@@ -23,10 +48,10 @@ A unit can be signed once nothing in it is held back.
 | D9 | The heart at 11 to 14 weeks | 23 | 22 | 0 | 0 | 1 | not yet |
 | D10 | Normal variants, artefacts and pitfalls | 16 | 15 | 0 | 0 | 1 | not yet |
 | D11 | When and how to refer | 28 | 27 | 0 | 0 | 1 | not yet |
-| F1 | Ultrasound modes used in fetal echocardiography | 36 | 35 | 0 | 0 | 1 | not yet |
+| F1 | Ultrasound modes used in fetal echocardiography | 42 | 35 | 0 | 6 | 1 | not yet |
 | F2 | Fetal rhythm: tools and mechanisms | 29 | 27 | 0 | 0 | 2 | not yet |
 | XA2 | Genetics of congenital heart disease and the work-up after diagnosis | 20 | 0 | 0 | 20 | 0 | yes |
-| XA5 | The complete fetal echocardiogram | 50 | 43 | 0 | 0 | 7 | not yet |
+| XA5 | The complete fetal echocardiogram | 67 | 43 | 0 | 17 | 7 | not yet |
 | XA6 | Biometry and Z-scores | 21 | 2 | 0 | 19 | 0 | yes |
 | XB1 | Lesion atlas: septal and atrioventricular lesions (AVSD, common valve, straddling, VSD) | 32 | 0 | 0 | 32 | 0 | yes |
 | XB2 | Lesion atlas: left heart (aortic stenosis, HLHS, mitral, coarctation) | 38 | 0 | 0 | 38 | 0 | yes |
@@ -138,6 +163,29 @@ None.
 | AH14-327 | In tetralogy with absent pulmonary valve, lung findings of lobar emphysema (fluid trapping) on MRI suggest planning specialised ventilation and considering ECMO (Class IIb, LOE C). **Note:** Checked by the extractor (Claude) against the printed page or table on 17 Nov 2026. | AHA-2014-FETALCARDIAC: Table 20 (fetal predictors for delivery planning), p. 2225 | Z3 | |
 | AH14-328 | In Ebstein anomaly with hydrops or uncontrolled arrhythmia, early delivery may be considered, with measures to lower pulmonary resistance, treat arrhythmia and support output (Class IIb, LOE C). **Note:** Checked by the extractor (Claude) against the printed page or table on 17 Nov 2026. | AHA-2014-FETALCARDIAC: Table 20 (fetal predictors for delivery planning), p. 2225 | Z3 | |
 | AH14-329 | In tachyarrhythmia with rapid rate, reduced function, or pericardial effusion or hydrops, early delivery should be considered if gestation is appropriate, with urgent cardioversion or medical therapy in the delivery room if possible (Class I, LOE C). **Note:** Checked by the extractor (Claude) against the printed page or table on 17 Nov 2026. | AHA-2014-FETALCARDIAC: Table 20 (fetal predictors for delivery planning), p. 2225 | Z3 | |
+| AI20-020 | Fetal echocardiography is commonly performed between 18 and 22 weeks of gestation, although some cardiac structures may be better seen before or after that period. Various forms of congenital heart disease may be recognised early in pregnancy, including at the nuchal translucency scan. | AIUM-2020-FETALECHO: p. E7, Technical Considerations | XA5 | |
+| AI20-021 | Maternal obesity, fetal position and advanced gestation can limit a detailed examination through poor penetration and posterior acoustic shadowing, especially in the third trimester. | AIUM-2020-FETALECHO: p. E7, Technical Considerations | F1 | |
+| AI20-022 | Image quality and fetal position may be improved by optimising transducer placement on the maternal abdomen, applying adequate transducer pressure and changing the mother's position. | AIUM-2020-FETALECHO: p. E7, Technical Considerations | F1 | |
+| AI20-023 | System settings should favour a high frame rate (for example a narrow field of view, small imaging depth, single focus and a narrow colour Doppler region of interest) within the ALARA principle. Magnification should be adjusted so that the heart fills about one third of the sector display. | AIUM-2020-FETALECHO: pp. E7-E8, Technical Considerations | F1 | |
+| AI20-024 | If the heart is poorly seen for technical reasons, it may be necessary to re-examine at a different time in gestation. | AIUM-2020-FETALECHO: p. E8, Technical Considerations | XA5 | |
+| AI20-030 | The fetal echocardiogram is a detailed evaluation of cardiac structure and function done as a sequential segmental analysis of four areas: the situs, the atria, the ventricles, and the great arteries with their connections. It begins by assessing the fetal right/left orientation. | AIUM-2020-FETALECHO: p. E8, Cardiac Imaging Guidelines: Basic Approach | XA5 | |
+| AI20-031 | Situs assessment covers the position of the stomach, portal vein, descending aorta and inferior vena cava in the axial view of the abdomen, and the cardiac apex position and cardiac axis in the axial view of the chest. | AIUM-2020-FETALECHO: p. E8, Cardiac Imaging Guidelines: Basic Approach | XA5 | |
+| AI20-032 | Atrial assessment covers the situs, systemic and pulmonary venous connections (including normal and abnormal variations such as the ductus venosus), normal connection of at least one right and one left pulmonary vein, and the atrial septum, foramen ovale and septum primum. | AIUM-2020-FETALECHO: p. E8, Cardiac Imaging Guidelines: Basic Approach | XA5 | |
+| AI20-033 | Ventricular assessment covers position, atrioventricular connections including offsetting of the mitral and tricuspid valves, right and left ventricular anatomy including the septum, relative and absolute sizes, systolic function and the pericardium. | AIUM-2020-FETALECHO: p. E8, Cardiac Imaging Guidelines: Basic Approach | XA5 | |
+| AI20-034 | Great artery assessment covers ventricular connections; vessel size, patency and flow (velocity and direction); relative and absolute sizes of the aortic isthmus and ductus arteriosus; the pulmonary artery bifurcation; and the position of the transverse aortic arch and ductus arteriosus relative to the trachea. | AIUM-2020-FETALECHO: p. E8, Cardiac Imaging Guidelines: Basic Approach | XA5 | |
+| AI20-035 | The atrioventricular junction (valve anatomy, size and function, including stenosis or regurgitation) and the ventriculoarterial junction (semilunar valve anatomy, size and function, including the subpulmonary and subaortic regions) should also be evaluated. | AIUM-2020-FETALECHO: p. E8, Cardiac Imaging Guidelines: Basic Approach | XA5 | |
+| AI20-040 | Required grayscale views: four-chamber view including the pulmonary veins; left ventricular outflow tract; right ventricular outflow tract; branch pulmonary artery bifurcation; three-vessel view (including a view with the pulmonary artery bifurcation and a more superior view with the ductal arch); short-axis views (low for the ventricles, high for the outflow tracts); long-axis view if clinically relevant; aortic arch; ductal arch; superior and inferior venae cavae. | AIUM-2020-FETALECHO: p. E8, Grayscale Imaging (Required) | XA5 | |
+| AI20-041 | Not every view may be seen from a single cephalic sweep of the transducer; minor adjustments of transducer position and orientation may be needed because of anatomic variation and fetal lie. | AIUM-2020-FETALECHO: p. E9, Figure 1 legend | XA5 | |
+| AI20-042 | Colour Doppler is required to look for flow disturbance in the systemic veins (superior and inferior venae cavae and ductus venosus), pulmonary veins (at least two: one right and one left), atrial septum and foramen ovale, atrioventricular valves, ventricular septum, semilunar valves, ductal arch and aortic arch. | AIUM-2020-FETALECHO: pp. E8, E12, Color Doppler Ultrasound (Required) | XA5 | |
+| AI20-043 | Pulsed-wave Doppler is required for the right and left atrioventricular valves, the right and left semilunar valves, the pulmonary veins (at least two: one right and one left), the ductus venosus, and any structural or flow abnormality suspected on colour Doppler. | AIUM-2020-FETALECHO: p. E12, Pulsed Doppler Ultrasound (Required) | XA5 | |
+| AI20-044 | Pulsed-wave Doppler may also be relevant for the ductus arteriosus, systemic veins, the aortic arch at the isthmus, branch pulmonary arteries, the middle cerebral artery and the umbilical artery or vein. | AIUM-2020-FETALECHO: p. E12, Pulsed Doppler Ultrasound (Required) | XA5 | |
+| AI20-045 | Heart rate and rhythm should be documented by cardiac cycle length measurements using Doppler or M-mode. A normal fetal heart rate at mid-gestation is 120 to 180 beats per minute. If bradycardia, tachycardia or an irregular rhythm is found, a detailed assessment of atrial and ventricular contractions should follow. | AIUM-2020-FETALECHO: p. E12, Heart Rate and Rhythm Assessment (Required) | XA5 | |
+| AI20-046 | Normal ranges for fetal cardiac measurements are published as percentiles and Z scores based on gestational age or fetal biometry. Required measurements, taken on two-dimensional images, are the aortic and pulmonary valve annuli in systole and the tricuspid and mitral valve annuli in diastole, each as absolute size and compared left with right. | AIUM-2020-FETALECHO: p. E12, Cardiac Biometry (Required) | XA5 | |
+| AI20-049 | Three- and four-dimensional ultrasound, tissue Doppler and continuous-wave Doppler are adjunctive. Tricuspid annular plane systolic excursion and the sphericity index have been reported, but their role in clinical care should be considered investigational. | AIUM-2020-FETALECHO: p. E12, Complementary Imaging Strategies | F1 | |
+| AI20-050 | Besides still images of the grayscale, colour and pulsed Doppler views, these motion clips are required for routine documentation: an axial sweep from the stomach to the upper mediastinum (including the four-chamber view, outflow tracts and three-vessel and trachea view); the four-chamber view, 2D and colour Doppler; the left ventricular outflow tract view, 2D and colour Doppler; the right ventricular outflow tract view, 2D and colour Doppler; the three-vessel and trachea view, 2D and colour Doppler; the sagittal view of the aortic and ductal arches, 2D and colour Doppler. | AIUM-2020-FETALECHO: p. E13, Specific Documentation of Heart Views | XA5 | |
+| AI20-051 | Additional motion clips should be considered when a structural or functional anomaly is suspected. Motion clips together with still images are a standard part of every fetal echocardiogram; a complete evaluation cannot be achieved otherwise. | AIUM-2020-FETALECHO: p. E13, Specific Documentation of Heart Views; Documentation | XA5 | |
+| AI20-060 | The ultrasound system should provide M-mode, pulsed Doppler and power or colour Doppler. Sector, curvilinear and endovaginal transducers are used; three- and four-dimensional technology and continuous-wave Doppler are optional if clinically relevant. | AIUM-2020-FETALECHO: p. E13, Equipment Specifications | F1 | |
+| AI20-061 | The transducer should operate at the highest clinically appropriate frequency within ALARA. Resolution trades off against penetration: from the anterior abdominal wall frequencies of 1 to 9 MHz are usable depending on maternal habitus, and endovaginal scans should use 5 MHz or higher. | AIUM-2020-FETALECHO: p. E13, Equipment Specifications | F1 | |
 | AS23-150 | Fetal heart rate and rhythm should be documented in every fetal echocardiogram, alongside the valve annulus measurements. **Note:** Checked by the extractor (Claude) against the printed page or table on 17 Nov 2026. | ASE-2023-FETALECHO: III.F Cardiac Biometry and Measurement Data, p. 689 | XA6 | |
 | AS23-151 | Additional cardiac and vessel measurements should be made for specific structural defects; Table 4 lists them. **Note:** Checked by the extractor (Claude) against the printed page or table on 17 Nov 2026. | ASE-2023-FETALECHO: III.F Cardiac Biometry and Measurement Data, p. 689 | XA6 | |
 | AS23-152 | Fetal cardiac measurements are typically converted to Z-scores, which express the deviation from the mean in standard deviations, adjusted for gestational age. **Note:** Checked by the extractor (Claude) against the printed page or table on 17 Nov 2026. | ASE-2023-FETALECHO: III.F Cardiac Biometry and Measurement Data, p. 689 | XA6 | |
@@ -366,6 +414,17 @@ None.
 ### C3. Held back
 
 14 claim(s) used by these units are waiting for a cross-check by a second AI and are not shown. They will appear in C2 once confirmed.
+
+## Part D. Figures to sign
+
+The images are not in this pack or in the repository. Open them from media/book/ on the clinic PC. For each: is it the plane the caption says, is the caption right, and keep or reject? Two people must first confirm there are no identifiers and nothing that shows fetal sex.
+
+| Figure | Unit / section | File | Caption | Note | Keep / reject |
+|---|---|---|---|---|---|
+| FIG-D1-4CH-A | D1: Plane II: the four-chamber criteria | media/book/d1-4ch-a.png | Transverse section of the fetal chest at the level of the four chambers. Check it against the criteria in this section: atria, ventricles, septum and the two atrioventricular valves. | Candidate. Editor to confirm it is a true four-chamber view and choose between A and B. | |
+| FIG-D1-4CH-B | D1: Plane II: the four-chamber criteria | media/book/d1-4ch-b.png | A second frame from the same sweep at the four-chamber level, for comparison. | Alternative to A. Keep one. | |
+| FIG-D6-3V-A | D6: The three-vessel view | media/book/d6-3v-a.png | Frame from an upward sweep from the four-chamber view towards the great vessels. In a true three-vessel view, check the number, size, alignment and arrangement of the vessels. | Plane NOT confirmed. Claude could not see three vessels in a row clearly in any frame of this clip. Editor to say whether a frame is usable as a three-vessel view or a new still is needed. | |
+| FIG-D6-3V-B | D6: The three-vessel view | media/book/d6-3v-b.png | A second frame from the same sweep, for comparison. | Plane NOT confirmed, as for A. | |
 
 ## Signature
 

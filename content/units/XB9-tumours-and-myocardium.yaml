@@ -9,7 +9,7 @@ tier: Diagnose
 version: 0.1
 summary: "What a cardiac tumour does to the fetal heart, when to test for tuberous sclerosis, and the causes of ventricular dysfunction and heart failure."
 drafted_by: "Claude (Sonnet 5.5, 22 Nov 2026)"
-audited_by: null
+audited_by: "ChatGPT (GPT-6): task L 23 Nov 2026, re-audit task O 28 Nov 2026 (nothing left to fix); fixes applied by Claude (Sonnet 5.5)"
 signed_by: null
 
 objectives:
@@ -116,13 +116,13 @@ video:
   title: Tumours, a weak ventricle and heart failure
   target_minutes: 4
   drafted_by: Claude (Sonnet 5.5, 28 Nov 2026), from this unit's own text and claims
-  audited_by: null
+  audited_by: ChatGPT (GPT-6, 28 Nov 2026, task P), findings applied by Claude (Sonnet 5.5, 29 Nov 2026)
   beats:
-  - shot: 'Archive clip: an echogenic mass in a ventricle'
-    narration: A cardiac tumour matters through what it does to filling, function and rhythm.
+  - shot: 'Archive clip: one example of a cardiac mass, labelled ''one example'''
+    narration: The effect of a cardiac tumour depends on its type, and on how it affects filling, function and rhythm.
     claims: [AS23-521]
   - shot: 'Text card: ''A usual pattern, not a promise'''
-    narration: Rhabdomyomas usually grow in the mid-trimester and regress after 32 weeks. That is a usual pattern, not a promise for one fetus.
+    narration: ASE 2023 describes rhabdomyomas evolving in the mid-trimester and regressing after 32 weeks. That is a usual pattern, not a promise for one fetus.
     claims: [AS23-522]
   - shot: Text card labelled 'AHA 2014'
     narration: AHA 2014 advises genetic testing when a tumour is found in mid or late gestation, and reported tuberous sclerosis in over 60%. That is a 2014 figure, not a probability for every tumour.
@@ -130,6 +130,6 @@ video:
   - shot: 'Diagram: four routes to a weak ventricle'
     narration: A weak ventricle can come from myocardial disease, structural disease with volume load, obstruction of both outflows, or arrhythmia.
     claims: [AS23-523]
-  - shot: 'Diagram: the same routes leading on to heart failure, with compression added'
-    narration: Heart failure follows when the ventricle cannot redistribute preload, with volume or pressure overload, arrhythmia, or compression of the heart.
+  - shot: 'Diagram: separate possible routes to heart failure, not joined to the previous panel'
+    narration: 'Heart failure can come by several routes: ventricular dysfunction with inadequate preload redistribution, volume or pressure overload, arrhythmia, or compression of the heart.'
     claims: [AS23-524]

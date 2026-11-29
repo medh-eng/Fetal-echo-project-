@@ -1,0 +1,62 @@
+# Book figures.
+#
+# The repository holds only the caption, the claims behind it and a file name.
+# The image itself stays outside git: put it at the path given in `file`
+# (media/ is gitignored) on the machine that builds the book.
+#
+# A figure is printed in the book only when BOTH are true:
+#   1. the file is present on the build machine, and
+#   2. signed_by is set (Dr Kunda Shahane confirms the plane and the caption).
+# Otherwise the book shows "Figure pending editor sign-off" with the caption.
+#
+# Before a file is placed: header with patient details cropped off, metadata
+# stripped, and a two-person check (no identifiers, nothing that shows fetal sex).
+# Captions use only claims already cited in the unit's text. No numbers.
+
+- id: FIG-D1-4CH-A
+  unit: D1
+  after_section: "Plane II: the four-chamber criteria"
+  file: media/book/d1-4ch-a.png
+  caption: "Transverse section of the fetal chest at the level of the four chambers. Check it against the criteria in this section: atria, ventricles, septum and the two atrioventricular valves."
+  claims: [IS23-007, IS23-038, IS23-042, IS23-044, IS23-047]
+  source_clip: "Archive clip, anonymised 29 Nov 2026 (header cropped, metadata stripped)"
+  drafted_by: "Claude (Sonnet 5.5, 29 Nov 2026)"
+  two_person_check: []
+  signed_by: null
+  note: "Candidate. Editor to confirm it is a true four-chamber view and choose between A and B."
+
+- id: FIG-D1-4CH-B
+  unit: D1
+  after_section: "Plane II: the four-chamber criteria"
+  file: media/book/d1-4ch-b.png
+  caption: "A second frame from the same sweep at the four-chamber level, for comparison."
+  claims: [IS23-007]
+  source_clip: "Archive clip, anonymised 29 Nov 2026 (header cropped, metadata stripped)"
+  drafted_by: "Claude (Sonnet 5.5, 29 Nov 2026)"
+  two_person_check: []
+  signed_by: null
+  note: "Alternative to A. Keep one."
+
+- id: FIG-D6-3V-A
+  unit: D6
+  after_section: "The three-vessel view"
+  file: media/book/d6-3v-a.png
+  caption: "Frame from an upward sweep from the four-chamber view towards the great vessels. In a true three-vessel view, check the number, size, alignment and arrangement of the vessels."
+  claims: [IS23-066]
+  source_clip: "Archive clip, anonymised 29 Nov 2026 (header cropped, metadata stripped)"
+  drafted_by: "Claude (Sonnet 5.5, 29 Nov 2026)"
+  two_person_check: []
+  signed_by: null
+  note: "Plane NOT confirmed. Claude could not see three vessels in a row clearly in any frame of this clip. Editor to say whether a frame is usable as a three-vessel view or a new still is needed."
+
+- id: FIG-D6-3V-B
+  unit: D6
+  after_section: "The three-vessel view"
+  file: media/book/d6-3v-b.png
+  caption: "A second frame from the same sweep, for comparison."
+  claims: [IS23-066]
+  source_clip: "Archive clip, anonymised 29 Nov 2026 (header cropped, metadata stripped)"
+  drafted_by: "Claude (Sonnet 5.5, 29 Nov 2026)"
+  two_person_check: []
+  signed_by: null
+  note: "Plane NOT confirmed, as for A."

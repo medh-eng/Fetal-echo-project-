@@ -121,6 +121,21 @@ For early cardiac screening, a different examination, the screening guideline sa
 
 A screening scan rests on grey-scale views, with colour encouraged. A fetal echocardiogram uses two-dimensional imaging, colour Doppler and spectral Doppler as standard. When the rhythm is abnormal, its mechanism is documented with M-mode, pulsed-wave Doppler or tissue Doppler. [36, 25, 1, 29]
 
+
+## A second statement: AIUM 2020 on equipment and settings
+
+Everything above follows ASE 2023 and the ISUOG screening guideline. AIUM 2020 is a US practice parameter for the same examination; this section sets out what it says on equipment and settings, labelled by source.
+
+AIUM 2020: the system should provide M-mode, pulsed Doppler, and power or colour Doppler. Sector, curvilinear and endovaginal probes are used. Three- and four-dimensional imaging and continuous-wave Doppler are optional, where clinically relevant. [37]
+
+AIUM 2020: use the highest clinically appropriate frequency within ALARA; resolution trades against penetration. From the abdomen, 1 to 9 MHz are usable depending on maternal habitus; endovaginal scans should use 5 MHz or higher. [38]
+
+AIUM 2020: favour a high frame rate - a narrow field, small depth, a single focus and a narrow colour box - within ALARA, and magnify so that the heart fills about one third of the sector. [39]
+
+AIUM 2020 calls three- and four-dimensional imaging, tissue Doppler and continuous-wave Doppler adjunctive. Tricuspid annular plane systolic excursion and the sphericity index have been reported, but their clinical role should be considered investigational. [40]
+
+AIUM 2020: maternal obesity, fetal position and advanced gestation can limit the examination, especially in the third trimester. Probe placement, adequate pressure and a change in the mother's position may improve the image. [41, 42]
+
 ## Modes checklist for a fetal echocardiogram
 
 - [ ] Sector narrow and depth appropriate; frame rate above 30 to 40 Hz [15, 16]
@@ -137,7 +152,9 @@ A screening scan rests on grey-scale views, with colour encouraged. A fetal echo
 
 - How each mode forms its image (basic physics, aliasing, Nyquist limit explained) - needs a physics source; planned for unit XA4.
 - Colour M-mode: the harvest of 16 Nov found no separate recommendation for it in the ASE guideline.
-- ISUOG fetal echocardiography guideline on modes - not yet harvested. AIUM 2020 on modes and equipment was harvested on 23 Nov (AI20-049, AI20-060 to AI20-062) and awaits cross-check; compare with ASE before release.
+- ISUOG fetal echocardiography guideline on modes - not yet harvested.
+- AIUM 2020 on thermal indices (AI20-062): reworded 29 Nov after the task N dispute; to be added once re-checked (task Q).
+- ASE 2023 vs AIUM 2020 probe frequencies differ in range; the editor decides whether the course states one or shows both.
 - High-definition (HD) flow and other machine-specific modes on the Voluson - needs a source and the editor's input.
 
 ## References
@@ -178,3 +195,9 @@ A screening scan rests on grey-scale views, with colour encouraged. A fetal echo
 34. Moon-Grady AJ, Donofrio MT, Gelehrter S, Hornberger L, Kreeger J, Lee W, et al.. Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update from the American Society of Echocardiography. J Am Soc Echocardiogr. 2023 36(7):679-723. doi:10.1016/j.echo.2023.04.014 - Table 8, Imaging, p. 696. *Claim AS23-119, ai-extracted.*
 35. Carvalho JS, Axt-Fliedner R, Chaoui R, Copel JA, Cuneo BF, Goff D, et al.. ISUOG Practice Guidelines (updated): fetal cardiac screening. Ultrasound Obstet Gynecol. 2023 61:788-803. doi:10.1002/uog.26224 - Early fetal cardiac screening, p. 798. *Claim IS23-093, expert-verified.*
 36. Carvalho JS, Axt-Fliedner R, Chaoui R, Copel JA, Cuneo BF, Goff D, et al.. ISUOG Practice Guidelines (updated): fetal cardiac screening. Ultrasound Obstet Gynecol. 2023 61:788-803. doi:10.1002/uog.26224 - Cardiac examination, p. 789. *Claim IS23-018, expert-verified.*
+37. American Institute of Ultrasound in Medicine. AIUM Practice Parameter for the Performance of Fetal Echocardiography. J Ultrasound Med. 2020 39(1):E5-E16. doi:10.1002/jum.15188 - p. E13, Equipment Specifications. *Claim AI20-060, ai-cross-checked.*
+38. American Institute of Ultrasound in Medicine. AIUM Practice Parameter for the Performance of Fetal Echocardiography. J Ultrasound Med. 2020 39(1):E5-E16. doi:10.1002/jum.15188 - p. E13, Equipment Specifications. *Claim AI20-061, ai-cross-checked.*
+39. American Institute of Ultrasound in Medicine. AIUM Practice Parameter for the Performance of Fetal Echocardiography. J Ultrasound Med. 2020 39(1):E5-E16. doi:10.1002/jum.15188 - pp. E7-E8, Technical Considerations. *Claim AI20-023, ai-cross-checked.*
+40. American Institute of Ultrasound in Medicine. AIUM Practice Parameter for the Performance of Fetal Echocardiography. J Ultrasound Med. 2020 39(1):E5-E16. doi:10.1002/jum.15188 - p. E12, Complementary Imaging Strategies. *Claim AI20-049, ai-cross-checked.*
+41. American Institute of Ultrasound in Medicine. AIUM Practice Parameter for the Performance of Fetal Echocardiography. J Ultrasound Med. 2020 39(1):E5-E16. doi:10.1002/jum.15188 - p. E7, Technical Considerations. *Claim AI20-021, ai-cross-checked.*
+42. American Institute of Ultrasound in Medicine. AIUM Practice Parameter for the Performance of Fetal Echocardiography. J Ultrasound Med. 2020 39(1):E5-E16. doi:10.1002/jum.15188 - p. E7, Technical Considerations. *Claim AI20-022, ai-cross-checked.*
