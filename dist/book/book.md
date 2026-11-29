@@ -230,6 +230,10 @@ Valves: two, opening separately and freely, with the tricuspid attached slightly
 
 A thin rim of pericardial fluid, up to 2 mm, is normal. [42]
 
+> Figure pending editor sign-off (FIG-D1-4CH-A): Transverse section of the fetal chest at the level of the four chambers. Check it against the criteria in this section: atria, ventricles, septum and the two atrioventricular valves. [34, 35, 37, 39, 41]
+
+> Figure pending editor sign-off (FIG-D1-4CH-B): A second frame from the same sweep at the four-chamber level, for comparison. [34]
+
 
 ## Plane III: left ventricular outflow tract
 
@@ -898,6 +902,10 @@ From left to right the vessels are the pulmonary artery, the aorta and the right
 | Superior vena cava | Right | Most posterior | Smallest |
 
 The pulmonary artery is usually slightly larger than the ascending aorta in fetal life. The superior vena cava lies to the right of the aorta. [3]
+
+> Figure pending editor sign-off (FIG-D6-3V-A): Frame from an upward sweep from the four-chamber view towards the great vessels. In a true three-vessel view, check the number, size, alignment and arrangement of the vessels. [2]
+
+> Figure pending editor sign-off (FIG-D6-3V-B): A second frame from the same sweep, for comparison. [2]
 
 
 ## The three-vessel-and-trachea view

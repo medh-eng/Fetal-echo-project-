@@ -415,6 +415,17 @@ None.
 
 14 claim(s) used by these units are waiting for a cross-check by a second AI and are not shown. They will appear in C2 once confirmed.
 
+## Part D. Figures to sign
+
+The images are not in this pack or in the repository. Open them from media/book/ on the clinic PC. For each: is it the plane the caption says, is the caption right, and keep or reject? Two people must first confirm there are no identifiers and nothing that shows fetal sex.
+
+| Figure | Unit / section | File | Caption | Note | Keep / reject |
+|---|---|---|---|---|---|
+| FIG-D1-4CH-A | D1: Plane II: the four-chamber criteria | media/book/d1-4ch-a.png | Transverse section of the fetal chest at the level of the four chambers. Check it against the criteria in this section: atria, ventricles, septum and the two atrioventricular valves. | Candidate. Editor to confirm it is a true four-chamber view and choose between A and B. | |
+| FIG-D1-4CH-B | D1: Plane II: the four-chamber criteria | media/book/d1-4ch-b.png | A second frame from the same sweep at the four-chamber level, for comparison. | Alternative to A. Keep one. | |
+| FIG-D6-3V-A | D6: The three-vessel view | media/book/d6-3v-a.png | Frame from an upward sweep from the four-chamber view towards the great vessels. In a true three-vessel view, check the number, size, alignment and arrangement of the vessels. | Plane NOT confirmed. Claude could not see three vessels in a row clearly in any frame of this clip. Editor to say whether a frame is usable as a three-vessel view or a new still is needed. | |
+| FIG-D6-3V-B | D6: The three-vessel view | media/book/d6-3v-b.png | A second frame from the same sweep, for comparison. | Plane NOT confirmed, as for A. | |
+
 ## Signature
 
 I have checked the claims above and approve these units for release, except where marked:

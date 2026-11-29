@@ -105,6 +105,17 @@ def build(units, claims):
     md += ["### C3. Held back", "",
            f"{len(waiting)} claim(s) used by these units are waiting for a cross-check by a second AI and are not shown. "
            "They will appear in C2 once confirmed.", ""]
+    figs = [f for u in units for f in u.get("_figures", []) if not f.get("signed_by")]
+    md += ["## Part D. Figures to sign", "",
+           "The images are not in this pack or in the repository. Open them from media/book/ on the clinic PC. "
+           "For each: is it the plane the caption says, is the caption right, and keep or reject? "
+           "Two people must first confirm there are no identifiers and nothing that shows fetal sex.", ""]
+    if figs:
+        md += ["| Figure | Unit / section | File | Caption | Note | Keep / reject |", "|---|---|---|---|---|---|"]
+        md += [f"| {f['id']} | {f['unit']}: {f['after_section']} | {f['file']} | {f['caption']} | {f.get('note') or ''} | |" for f in figs]
+    else:
+        md += ["None."]
+    md += [""]
     md += ["## Signature", "",
            "I have checked the claims above and approve these units for release, except where marked:", "",
            "Units that can be signed now: " + ("   ".join(f"[ ] {u['id']}" for u in signable) or "none yet"), "",

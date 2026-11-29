@@ -23,7 +23,8 @@ Where things stand: 638 claims (201 expert-verified, 418 cross-checked, 19 await
 - [x] First three archive image folders reviewed by C (23 and 24 Nov); 23 candidate book images chosen with reasons (`BOOK_IMAGES\INDEX.md` on the owner's PC)
 
 ## Remaining: waiting on Claude (C)
-- [ ] Put the chosen figures into the units with captions and make short loops for the app. Blocked: the images are on the owner's PC, and patient media must not enter the repo. Needs the chat linked to the desktop app with `BOOK_IMAGES` added, K's sign-off on each figure, and the anonymiser run on every clip (C, P)
+- [x] Figure support in the book (29 Nov): `content/figures/figures.yaml` holds caption, claims and file name; images stay in gitignored `media/book/` and print only when present and signed. Four candidates registered: D1 four-chamber A/B, D6 three-vessel A/B (plane not confirmed)
+- [ ] Remaining figures from `BOOK_IMAGES`, and short loops for the app (C, after P links the desktop app; K signs each)
 - [ ] Apply task Q: set `audited_by` on XC7, XC8 and the XA5/F1 AIUM sections; apply the re-check of the 5 reworded AIUM claims; cross-check the 4 new AIUM claims (C, after X)
 - [ ] AIUM in the signed D units: only if K agrees, since any change means re-signing (C, after K)
 - [ ] Apply the task H result to the 14 held-back claims once decided, then draft the units they unblock (C, after P and X)
