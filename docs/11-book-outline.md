@@ -39,8 +39,9 @@ Units not yet placed in either volume (the owner or Dr Kunda to decide): situs (
 | Ch | Topic | Unit | State | Main gap |
 |---|---|---|---|---|
 | 1 | Hypoplastic left heart syndrome | XB2 (left heart lesions; HLHS is one section of four) | XB2 drafted, unsigned | Held claims cover incidence, the four-chamber appearance, aortic valve and arch assessment, pulmonary vein flow ratio and restrictive atrial septum, hyperoxygenation, and outcome predictors (ASE 2023 and AHA 2014, cross-checked). A full chapter on prognosis, in-utero intervention and surgical staging needs more sources and should be split from XB2. Links to Z5 (intervention) and Z6 (hyperoxygenation, not drafted) |
+| 2 | Hypoplastic right heart syndrome | XB3 (right heart lesions) and XB8 (univentricular hearts) | Both drafted, unsigned | Held: incidence of hypoplastic right heart syndrome (ASE 2023) and the right-heart and single-ventricle claims in XB3 and XB8. No dedicated section on the syndrome by that name, so the chapter needs to be written from those claims or a new source. Links to chapter 1 (the two are the commonest single-ventricle forms in the ASE text) |
 
-Images needed for Volume 2 chapter 1: HLHS four-chamber (small left ventricle, 2D and colour), outflow and arch views with reversed arch flow, atrial septum and pulmonary vein Doppler. None held. Each needs Dr Kunda's diagnosis and the same anonymiser checks.
+Images needed for Volume 2 chapter 1 (and similar for chapter 2: a small right ventricle with atresia or severe hypoplasia of the tricuspid or pulmonary valve, 2D and colour): HLHS four-chamber (small left ventricle, 2D and colour), outflow and arch views with reversed arch flow, atrial septum and pulmonary vein Doppler. None held. Each needs Dr Kunda's diagnosis and the same anonymiser checks.
 
 ## Images: what is held, what is still needed
 
