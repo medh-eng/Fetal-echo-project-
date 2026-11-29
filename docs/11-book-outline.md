@@ -1,6 +1,6 @@
 # Book outline (chapter order, status, images)
 
-Draft of 29 Nov 2026, from the project owner's chapter list. Chapters 1 to 20 are the owner's order (chapter 12 was typed as "1", read as 12); the rest is a proposal for Dr Kunda. Nothing here is a clinical claim; every statement in the chapters comes from the ledger.
+Draft of 29 Nov 2026, from the project owner's chapter list. Chapters 1 to 21 are the owner's order (chapter 12 was typed as "1", read as 12); the rest is a proposal for Dr Kunda. Nothing here is a clinical claim; every statement in the chapters comes from the ledger.
 
 | Ch | Topic | Unit | State | Main gap |
 |---|---|---|---|---|
@@ -24,8 +24,9 @@ Draft of 29 Nov 2026, from the project owner's chapter list. Chapters 1 to 20 ar
 | 18 | The heart in other-system abnormalities | XC8 (the heart and the rest of the fetus: extracardiac anomalies); XB7 (laterality, not drafted) | XC8 drafted, unsigned, audited by ChatGPT | Covers extracardiac anomalies found with heart disease; the reverse (conditions that stress the heart, such as twins, growth restriction, tumours) is in XC5, XC6 (not drafted) and XB9. Heterotaxy has too few claims for a unit; a source search found open papers (ISUOG VISUOG page, a 2023 Frontiers paper) that still need harvesting and a second-model check |
 | 19 | Prevention and precaution | none; partly XC7 (referral for maternal conditions and drugs), Z1 (counselling) | Not drafted | The ledger has almost nothing on prevention: no claims on folic acid, pre-pregnancy diabetes control, vaccination, drug avoidance or lifestyle. It holds referral lists only. This chapter needs its own source search and harvest (and Dr Kunda should say whether it is a clinician chapter or a patient-facing one). I have written no prevention advice |
 | 20 | What to do in pregnancy to evaluate the heart | D11 (when and how to refer), D9 (early scan), A1, XA5 (complete examination), Z2 (surveillance) | Units drafted, unsigned | A one-page pathway can be built from checked claims: early scan if suspected (AS23-102), cardiac screening and echocardiogram in the 18 to 22 week window (IS23-010, AS23-034), referral when a screen is abnormal or a risk is present (IS23-078, IS23-079), later follow-up by lesion (Z2). Indian antenatal schedule and the legal framework need an Indian source |
+| 21 | Common syndromes involving the fetal heart | XA2 (genetics and work-up), with XB1, XB4, XB5 for lesion links | XA2 drafted, unsigned | The ledger holds only trisomy 21 with atrioventricular septal defect and 22q11 deletion with conotruncal and arch lesions (AHA 2014 Tables 10 and 11, ASE 2023), plus the general aneuploidy figures. Turner, Noonan, Williams, trisomies 13 and 18, VACTERL, CHARGE and others have no claims. They need a source (a genetics review) harvested and checked before the chapter can list them |
 
-Proposed after chapter 20: situs (D3), machine settings (D2), variants and pitfalls (D10), quality (D13), the complete fetal echocardiogram (XA5, XA6), the lesion atlas (XB1 to XB9), rhythm disease and the rest of XC (XC7 is chapter 16, XC8 chapter 18), counselling and decisions (Z).
+Proposed after chapter 21: situs (D3), machine settings (D2), variants and pitfalls (D10), quality (D13), the complete fetal echocardiogram (XA5, XA6), the lesion atlas (XB1 to XB9), rhythm disease and the rest of XC (XC7 is chapter 16, XC8 chapter 18), counselling and decisions (Z).
 
 ## Images: what is held, what is still needed
 
