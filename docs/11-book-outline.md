@@ -1,0 +1,35 @@
+# Book outline (chapter order, status, images)
+
+Draft of 29 Nov 2026, from the project owner's chapter list. Chapters 1 to 9 are the owner's order; the rest is a proposal for Dr Kunda. Nothing here is a clinical claim; every statement in the chapters comes from the ledger.
+
+| Ch | Topic | Unit | State | Main gap |
+|---|---|---|---|---|
+| 1 | What fetal echo is, who performs it, why it is needed | A1 (new) | Drafted 29 Nov from checked claims; not audited, not signed | Four missing claims listed in the unit (benefit of prenatal diagnosis, Indian training and law) |
+| 2 | Heart embryology and what is affected at which week | XA1 | Not drafted | Needs a harvest. Candidate: Hikspoors 2022 (open access, ages in days and weeks after fertilisation, Carnegie stages 9 to 23). Stage-to-defect link needs a second paper. The book must state that embryo ages count from fertilisation, not from the last period |
+| 3 | First-trimester heart evaluation | D9 | Drafted, unsigned | Needs a normal 11 to 14 week image set |
+| 4 | Normal four-chamber view | D4 (D1 is the overview, signed) | Drafted, unsigned | Annotated views |
+| 5 | Normal three-vessel view | D6, first half | Drafted, unsigned | Could be split from the three-vessel-and-trachea chapter |
+| 6 | Normal three-vessel-and-trachea view | D6, second half | Drafted, unsigned | As above |
+| 7 | Left outflow tract | D5 (signed) | Verified text | Figures |
+| 8 | Right outflow tract | D5 (signed) | Verified text | Figures |
+| 9 | "Hammock view" | none | Not placed | The term is not in the ledger; the roadmap already lists it as an open question for Dr Kunda |
+
+Proposed after chapter 9: situs (D3), machine settings (D2), colour Doppler (D7), rate and rhythm (D8, F2), variants and pitfalls (D10), referral (D11), quality (D13), the complete fetal echocardiogram (XA5, XA6), the lesion atlas (XB1 to XB9), function and rhythm disease (XC), counselling and decisions (Z).
+
+## Images: what is held, what is still needed
+
+Held (anonymised, awaiting two checkers and Dr Kunda): four-chamber still FE-DQ8NUU and power-Doppler clip FE-UJPV5H; three-vessel-and-trachea still FE-GR649B; situs still FE-MJCQDC; sagittal clip FE-F56WZS; M-mode still FE-DZ8ZVG; arch clip FE-H4YNH4; left outflow still FE-DTCWVH; right outflow still FE-E82U4D; B-flow clip FE-C5S42R; one clip labelled cardiomyopathy by the owner, FE-W6WMZ9 (diagnosis unconfirmed, not for the normal chapters).
+
+Needed, per chapter. Every image: one normal heart, 2D and colour, still and short clip, cardiac preset and narrow sector, fetal left and right recorded, anonymised.
+
+- Ch 1: none from patients. A pathway diagram is drawn from the claims.
+- Ch 2: none from patients. Drawn diagrams only (heart tube, looping, septation on a week scale).
+- Ch 3: normal 11 to 14 week set: four-chamber 2D and colour, three-vessel-and-trachea colour, sweep clip, and whatever else D9 shows.
+- Ch 4: apical four-chamber, 2D and colour; both inflows; pulmonary veins entering the left atrium; foramen flap, crux and moderator band; axis; systole and diastole; one off-plane example for the drills.
+- Ch 5: three-vessel view, 2D and colour, with a sweep clip from four-chamber to three-vessel-and-trachea.
+- Ch 6: three-vessel-and-trachea, 2D and colour, from a second scan (we hold one at 24 weeks).
+- Ch 7: left outflow tract: 2D still (septum continuous with the aortic wall) and a clip; we hold a colour still.
+- Ch 8: right outflow tract: 2D still, a clip showing the vessels crossing, and a colour still (held).
+- Ch 9: not known until the term is defined.
+
+Rule: images stay on the clinic computer and server; the repository holds only codes and captions.

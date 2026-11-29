@@ -1,0 +1,123 @@
+id: A1
+title: What fetal echocardiography is, who should perform it, and why it is needed
+tier: Detect
+version: 0.1
+summary: Chapter 1. What separates a screening heart scan from a fetal echocardiogram, why heart disease needs looking for, who should do the examination, and when.
+drafted_by: Claude (Sonnet 5.5), 29 Nov 2026, from claims already cross-checked or verified in the ledger
+objectives:
+  - Explain how the routine cardiac screening scan and the fetal echocardiogram differ.
+  - State why heart disease before birth needs looking for, and how much of it is missed.
+  - Say who should perform and supervise a fetal echocardiogram.
+  - Give the best timing of the examination, and when an earlier scan is considered.
+sections:
+  - heading: Two examinations, one aim
+    blocks:
+      - kind: framing
+        text: "In this book, the cardiac screening scan is the look at the heart during the routine second-trimester obstetric scan. A fetal echocardiogram is the detailed examination of the heart that follows when screening finds a problem or when the pregnancy carries a risk. The two use the same ultrasound machine but differ in depth and in who does them. (This wording is the book's own working definition for Dr Kunda to confirm.)"
+      - text: The ISUOG guideline on cardiac screening is written for low-risk pregnancies in the second trimester. It also considers screening in the late first and early second trimester where that is technically possible.
+        claims: [IS23-001]
+      - text: A fetus with a known or suspected abnormality on cardiac screening is a candidate for fetal echocardiography.
+        claims: [IS23-078]
+      - text: With a significant risk factor for congenital heart disease, fetal echocardiography is indicated in addition to routine screening. How it is arranged depends on local resources, setting, examiner availability and the screening result.
+        claims: [IS23-079]
+  - heading: What a fetal echocardiogram includes
+    blocks:
+      - text: A fetal echocardiogram uses two-dimensional, spectral Doppler and colour Doppler imaging, with the settings tuned for the fetal heart.
+        claims: [AS23-001]
+      - text: The machine needs, as a minimum, two-dimensional imaging, M-mode, colour flow and pulsed-wave Doppler.
+        claims: [AS23-002]
+      - text: The AHA 2014 statement asks for still and cine images of the standard views. These are the four-chamber view swept from back to front, both outflow tracts, the three-vessel-and-trachea view, the aortic and ductal arches, and the superior and inferior venae cavae. Short-axis and long-axis views are added.
+        claims: [AH14-006]
+      - text: The same statement asks for colour Doppler of the veins, valves, septa, ductus and arch, and pulsed Doppler of the valves and the ductus venosus.
+        claims: [AH14-008]
+  - heading: Why heart disease needs looking for
+    blocks:
+      - text: Congenital heart disease affects about 8 in every 1000 live births and is a leading cause of illness and death in infancy.
+        claims: [IS23-003]
+      - text: Detection before birth varies widely between regions and between lesions. Overall, fewer than half of cardiac anomalies are identified before birth.
+        claims: [IS23-004]
+      - text: A high proportion of the heart disease that can be detected before birth occurs in pregnancies with no risk factor and no extracardiac anomaly. For that reason the quality of screening and timely referral matter as much as the examination itself.
+        claims: [IS23-080]
+      - text: When heart disease is found, counselling and reporting must also address the chance of missed diagnoses or of lesions that progress later. Referral for fetal echocardiography is itself linked with more maternal anxiety, and this rises further when heart disease is found.
+        claims: [AS23-110, AH14-130]
+  - heading: Who should perform it
+    blocks:
+      - text: The ASE endorses limiting the performance and supervision of fetal echocardiograms to appropriately trained or experienced paediatric cardiologists, maternal-fetal medicine specialists, obstetricians or radiologists with fetal echocardiography skills.
+        claims: [AS23-111]
+      - text: ISUOG says fetal echocardiography is best performed by a trained specialist who knows prenatal diagnosis, the postnatal course, postnatal management and prognosis. Counselling after a diagnosis should allow for how common psychological distress is among mothers.
+        claims: [IS23-086]
+      - text: Quality work is not only about the individual. Training based on feedback, a low threshold for referral, standard protocols and easy access to fetal heart specialists improve the performance of a screening programme. Ongoing quality improvement should be documented.
+        claims: [IS23-006, AS23-112]
+  - heading: When and how safely
+    blocks:
+      - text: The best window for a comprehensive transabdominal fetal echocardiogram is 18 to 22 weeks, and the same window is best for the cardiac screening examination.
+        claims: [AS23-034, IS23-010]
+      - text: If a heart anomaly is suspected in the late first trimester, an early fetal echocardiogram should be considered, depending on available expertise and resources.
+        claims: [AS23-102]
+      - text: Fetal echocardiography follows the as low as reasonably achievable principle. Operators should know the thermal and mechanical indices and keep power output and exposure time down.
+        claims: [AS23-005]
+  - heading: What this book does next
+    blocks:
+      - kind: framing
+        text: The chapters that follow teach the normal heart, the embryology behind it, the early scan, and then each view in turn. The list of who should be referred, and why, is in unit D11.
+missing_claims:
+  - "Benefit of prenatal diagnosis for the baby (for example in lesions that need the ductus kept open) - a guideline statement exists in the AIUM 2020 harvest but is not yet cross-checked; needs a check by a model that is not Claude."
+  - "A guideline's own wording of what fetal echocardiography is - none in the ledger; the definition above is the book's working definition."
+  - "Who performs fetal echocardiography in India, training pathways and credentials - needs an Indian source."
+  - "Indian legal rules that bind every ultrasound examination (the PCPNDT Act and its rules) - needs the Act's text and Dr Kunda's reading; not stated here."
+drills:
+  - id: A1-Q01
+    question: Whom does the ASE endorse for performing and supervising fetal echocardiograms?
+    options:
+      - Appropriately trained or experienced paediatric cardiologists, maternal-fetal medicine specialists, obstetricians or radiologists with fetal echocardiography skills
+      - Paediatric cardiologists only
+      - Any sonographer who has finished a short course
+      - Maternal-fetal medicine specialists only
+    answer: 0
+    explanation: The ASE statement names several specialties and requires training or experience, with fetal echocardiography skills.
+    claims: [AS23-111]
+  - id: A1-Q02
+    question: What is the best window for a comprehensive transabdominal fetal echocardiogram?
+    options: ["11 to 14 weeks", "18 to 22 weeks", "28 to 32 weeks", "34 to 36 weeks"]
+    answer: 1
+    explanation: Both the ASE guideline and the ISUOG guideline give 18 to 22 weeks as the best time.
+    claims: [AS23-034, IS23-010]
+  - id: A1-Q03
+    question: Overall, what share of cardiac anomalies is identified before birth?
+    options: ["Fewer than half", "Nearly all", "About three quarters", "Exactly half"]
+    answer: 0
+    explanation: ISUOG states that fewer than half are identified, with wide variation by region and lesion.
+    claims: [IS23-004]
+  - id: A1-Q04
+    question: Which imaging modes should all be used in a fetal echocardiogram?
+    options:
+      - Two-dimensional, spectral Doppler and colour Doppler
+      - Two-dimensional imaging alone
+      - Colour Doppler alone
+      - Two-dimensional imaging and M-mode only
+    answer: 0
+    explanation: The ASE says all three should be used, with settings made for the fetal heart.
+    claims: [AS23-001]
+  - id: A1-Q05
+    question: What should the specialist who performs a fetal echocardiogram be familiar with, according to ISUOG?
+    options:
+      - Prenatal diagnosis, the postnatal course, postnatal management and prognosis
+      - Prenatal diagnosis only
+      - The postnatal course only
+      - Fetal growth charts only
+    answer: 0
+    explanation: ISUOG links the examination to the whole path from diagnosis to prognosis, so that counselling is accurate.
+    claims: [IS23-086]
+checklist:
+  title: Before you offer a fetal echocardiogram
+  items:
+    - text: Screening finding or risk factor that justifies the referral is written down
+      claims: [IS23-078, IS23-079]
+    - text: Examiner is trained or experienced in fetal echocardiography
+      claims: [AS23-111, IS23-086]
+    - text: Examination planned for 18 to 22 weeks, or earlier only if an anomaly is suspected
+      claims: [AS23-034, AS23-102]
+    - text: Settings tuned for the fetal heart, exposure kept low
+      claims: [AS23-001, AS23-005]
+    - text: Counselling covers missed diagnoses and the parents' distress
+      claims: [AS23-110, IS23-086]

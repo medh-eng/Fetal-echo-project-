@@ -1,0 +1,88 @@
+{
+  "unit": "A1",
+  "title": "What fetal echocardiography is, who should perform it, and why it is needed",
+  "status": "ai-cross-checked",
+  "items": [
+    {
+      "id": "A1-Q01",
+      "question": "Whom does the ASE endorse for performing and supervising fetal echocardiograms?",
+      "options": [
+        "Appropriately trained or experienced paediatric cardiologists, maternal-fetal medicine specialists, obstetricians or radiologists with fetal echocardiography skills",
+        "Paediatric cardiologists only",
+        "Any sonographer who has finished a short course",
+        "Maternal-fetal medicine specialists only"
+      ],
+      "answer": 0,
+      "explanation": "The ASE statement names several specialties and requires training or experience, with fetal echocardiography skills.",
+      "claims": [
+        "AS23-111"
+      ],
+      "status": "expert-verified"
+    },
+    {
+      "id": "A1-Q02",
+      "question": "What is the best window for a comprehensive transabdominal fetal echocardiogram?",
+      "options": [
+        "11 to 14 weeks",
+        "18 to 22 weeks",
+        "28 to 32 weeks",
+        "34 to 36 weeks"
+      ],
+      "answer": 1,
+      "explanation": "Both the ASE guideline and the ISUOG guideline give 18 to 22 weeks as the best time.",
+      "claims": [
+        "AS23-034",
+        "IS23-010"
+      ],
+      "status": "expert-verified"
+    },
+    {
+      "id": "A1-Q03",
+      "question": "Overall, what share of cardiac anomalies is identified before birth?",
+      "options": [
+        "Fewer than half",
+        "Nearly all",
+        "About three quarters",
+        "Exactly half"
+      ],
+      "answer": 0,
+      "explanation": "ISUOG states that fewer than half are identified, with wide variation by region and lesion.",
+      "claims": [
+        "IS23-004"
+      ],
+      "status": "expert-verified"
+    },
+    {
+      "id": "A1-Q04",
+      "question": "Which imaging modes should all be used in a fetal echocardiogram?",
+      "options": [
+        "Two-dimensional, spectral Doppler and colour Doppler",
+        "Two-dimensional imaging alone",
+        "Colour Doppler alone",
+        "Two-dimensional imaging and M-mode only"
+      ],
+      "answer": 0,
+      "explanation": "The ASE says all three should be used, with settings made for the fetal heart.",
+      "claims": [
+        "AS23-001"
+      ],
+      "status": "expert-verified"
+    },
+    {
+      "id": "A1-Q05",
+      "question": "What should the specialist who performs a fetal echocardiogram be familiar with, according to ISUOG?",
+      "options": [
+        "Prenatal diagnosis, the postnatal course, postnatal management and prognosis",
+        "Prenatal diagnosis only",
+        "The postnatal course only",
+        "Fetal growth charts only"
+      ],
+      "answer": 0,
+      "explanation": "ISUOG links the examination to the whole path from diagnosis to prognosis, so that counselling is accurate.",
+      "claims": [
+        "IS23-086"
+      ],
+      "status": "expert-verified"
+    }
+  ]
+}
