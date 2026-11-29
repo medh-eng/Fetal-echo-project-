@@ -22,6 +22,8 @@ In the three-vessel-and-trachea view the main pulmonary artery is seen continuin
 
 The three-vessel-and-trachea view is a slightly oblique transverse plane, towards the head from the three-vessel view. The trachea is a bright ring around a small fluid-filled space. [1]
 
+![Schematic of the axial three-vessel-and-trachea view: the ductus and aortic arch both to the left of the trachea, meeting in a V](../figures/3vt-schematic.svg)
+
 Normally the ductus arteriosus and the aortic arch both run to the left of the trachea and meet at an acute angle, forming a V. [2]
 
 The aortic arch lies slightly nearer the head than the ductal arch. Showing both together may need a small adjustment away from a true axial plane. [3]

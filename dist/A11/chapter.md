@@ -22,6 +22,8 @@ The arch joins the descending aorta on the left of the trachea in the normal thr
 
 In the three-vessel-and-trachea view the transverse aortic arch lies just to the right of the pulmonary trunk as it continues into the ductus. [2]
 
+![Schematic of the axial three-vessel-and-trachea view: the ductus and aortic arch both to the left of the trachea, meeting in a V](../figures/3vt-schematic.svg)
+
 Normally the aortic arch and the ductus both run to the left of the trachea and meet at an acute angle, forming a V. [3]
 
 The aortic arch is slightly more cranial than the ductal arch. [4]

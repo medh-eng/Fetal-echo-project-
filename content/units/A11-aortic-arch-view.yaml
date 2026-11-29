@@ -22,6 +22,9 @@ sections:
         claims: [IS23-068]
       - text: "Normally the aortic arch and the ductus both run to the left of the trachea and meet at an acute angle, forming a V."
         claims: [IS23-069]
+        figure:
+          file: 3vt-schematic.svg
+          alt: "Schematic of the axial three-vessel-and-trachea view: the ductus and aortic arch both to the left of the trachea, meeting in a V"
       - text: "The aortic arch is slightly more cranial than the ductal arch."
         claims: [IS23-070]
       - text: "Colour Doppler should show that the arch is patent and which way it flows."

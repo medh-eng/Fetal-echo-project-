@@ -19,6 +19,8 @@ The source used in this chapter dates events in days or weeks after fertilisatio
 
 ## The tube and its first turns
 
+![Timeline of heart development in days after fertilisation, from the first recognisable heart to the atrioventricular valve leaflets](../figures/heart-development-timeline.svg)
+
 The heart first becomes recognisable as a heart at Carnegie stage 9, about 26 days after fertilisation. It starts to beat at stage 10, about 28 days after fertilisation. [2, 3]
 
 At stage 10 the heart is a single tube lined by endocardium, and looping begins, marked by the appearance of the transverse pericardial sinus. [4]

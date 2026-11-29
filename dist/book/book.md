@@ -176,6 +176,8 @@ The source used in this chapter dates events in days or weeks after fertilisatio
 
 ## The tube and its first turns
 
+![Timeline of heart development in days after fertilisation, from the first recognisable heart to the atrioventricular valve leaflets](figures/heart-development-timeline.svg)
+
 The heart first becomes recognisable as a heart at Carnegie stage 9, about 26 days after fertilisation. It starts to beat at stage 10, about 28 days after fertilisation. [2, 3]
 
 At stage 10 the heart is a single tube lined by endocardium, and looping begins, marked by the appearance of the transverse pericardial sinus. [4]
@@ -272,6 +274,8 @@ In the three-vessel-and-trachea view the main pulmonary artery is seen continuin
 ## The axial view
 
 The three-vessel-and-trachea view is a slightly oblique transverse plane, towards the head from the three-vessel view. The trachea is a bright ring around a small fluid-filled space. [1]
+
+![Schematic of the axial three-vessel-and-trachea view: the ductus and aortic arch both to the left of the trachea, meeting in a V](figures/3vt-schematic.svg)
 
 Normally the ductus arteriosus and the aortic arch both run to the left of the trachea and meet at an acute angle, forming a V. [2]
 
@@ -371,6 +375,8 @@ The arch joins the descending aorta on the left of the trachea in the normal thr
 ## The axial view
 
 In the three-vessel-and-trachea view the transverse aortic arch lies just to the right of the pulmonary trunk as it continues into the ductus. [2]
+
+![Schematic of the axial three-vessel-and-trachea view: the ductus and aortic arch both to the left of the trachea, meeting in a V](figures/3vt-schematic.svg)
 
 Normally the aortic arch and the ductus both run to the left of the trachea and meet at an acute angle, forming a V. [3]
 
@@ -1310,6 +1316,8 @@ Assessment is likely to be more reliable live or on cine-loop than from still im
 ## The three-vessel view
 
 Assess four things: the number of vessels, their size, their alignment and their arrangement. [2]
+
+![Schematic of the axial three-vessel view: pulmonary artery, aorta and superior vena cava from fetal left to right, decreasing in size](figures/3vv-schematic.svg)
 
 From left to right the vessels are the pulmonary artery, the aorta and the right superior vena cava. The pulmonary artery is the most anterior and the vena cava the most posterior. The diameters decrease from left to right. [2]
 

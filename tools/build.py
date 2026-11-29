@@ -13,6 +13,7 @@ Outputs per unit in dist/<unit>/:
     review.md         sign-off sheet for the editor-in-chief
 """
 import argparse
+import shutil
 import html
 import json
 import re
@@ -81,6 +82,9 @@ def validate(release=False):
             for i, b in enumerate(s.get("blocks", []), 1):
                 check_refs(b.get("claims"), f"{path.name}:'{s['heading']}' block {i}",
                            framing=b.get("kind") == "framing")
+                fg = b.get("figure")
+                if fg and not ((ROOT / "content/figures" / fg.get("file", "")).is_file() and fg.get("alt")):
+                    errors.append(f"{path.name}:'{s['heading']}' block {i}: figure file missing or no alt text")
         for d in u.get("drills", []):
             check_refs(d.get("claims"), f"{path.name}:{d.get('id')}")
             if not 0 <= d.get("answer", -1) < len(d.get("options", [])):
@@ -149,6 +153,15 @@ def cite(src):
     return text
 
 
+FIGDIR = ROOT / "content/figures"
+
+
+def fig_svg(name):
+    """Inline SVG text of an original figure drawn for this book."""
+    t = (FIGDIR / name).read_text(encoding="utf-8")
+    return t[t.index("<svg"):]
+
+
 def build_chapter(u, claims, sources, status):
     order = []
 
@@ -167,6 +180,8 @@ def build_chapter(u, claims, sources, status):
     for s in u.get("sections", []):
         lines += ["", f"## {s['heading']}", ""]
         for b in s.get("blocks", []):
+            if b.get("figure"):
+                lines += [f"![{b['figure']['alt']}](../figures/{b['figure']['file']})", ""]
             lines += [b["text"] + marks(b.get("claims")), ""]
             t = b.get("table")
             if t:
@@ -327,6 +342,8 @@ def build_page(u, claims, sources, status, drills):
     for s in u.get("sections", []):
         parts.append(f"<h2>{e(s['heading'])}</h2>")
         for b in s.get("blocks", []):
+            if b.get("figure"):
+                parts.append(f"<figure>{fig_svg(b['figure']['file'])}</figure>")
             parts.append(f"<p>{e(b['text'])}{marks(b.get('claims'))}</p>")
             t = b.get("table")
             if t:
@@ -387,6 +404,8 @@ def main():
         print("Ledger is valid.")
         return 0
 
+    if FIGDIR.is_dir():
+        shutil.copytree(FIGDIR, ROOT / "dist/figures", dirs_exist_ok=True)
     for u in units:
         status = unit_status(u, claims)
         out = ROOT / "dist" / u["id"]
