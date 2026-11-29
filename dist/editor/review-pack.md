@@ -4,7 +4,7 @@ For Dr Kunda Shahane, editor-in-chief. Everything that needs her decision or sig
 Each claim appears once, even if several units use it. Claims she has already verified are not repeated.
 Claims that a second AI has not yet confirmed against the source are held back, so that she checks each fact only once.
 
-**0 decision(s). 0 claim(s) to approve again. 306 new claim(s) to check. 14 claim(s) held back until cross-checked.**
+**0 decision(s). 0 claim(s) to approve again. 306 new claim(s) to check. 28 claim(s) held back until cross-checked.**
 
 ## Part A. Decisions
 
@@ -17,6 +17,7 @@ A unit can be signed once nothing in it is held back.
 | Unit | Title | Claims used | Verified | To approve again | New, ready to check | Held back | Can sign after this pack |
 |---|---|---|---|---|---|---|---|
 | A1 | What fetal echocardiography is, who should perform it, and why it is needed | 20 | 17 | 0 | 3 | 0 | yes |
+| A2 | Heart embryology and the timing of development | 14 | 0 | 0 | 0 | 14 | not yet |
 | A10 | The ductal arch view | 16 | 10 | 0 | 6 | 0 | yes |
 | A11 | The aortic arch view | 23 | 14 | 0 | 9 | 0 | yes |
 | D2 | Setting up the machine for the heart | 18 | 17 | 0 | 0 | 1 | not yet |
@@ -372,7 +373,7 @@ None.
 
 ### C3. Held back
 
-14 claim(s) used by these units are waiting for a cross-check by a second AI and are not shown. They will appear in C2 once confirmed.
+28 claim(s) used by these units are waiting for a cross-check by a second AI and are not shown. They will appear in C2 once confirmed.
 
 ## Signature
 

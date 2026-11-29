@@ -11,7 +11,7 @@ Draft of 29 Nov 2026, from the project owner's chapter list. Chapters 1 to 21 ar
 | Ch | Topic | Unit | State | Main gap |
 |---|---|---|---|---|
 | 1 | What fetal echo is, who performs it, why it is needed | A1 (new) | Drafted 29 Nov from checked claims; not audited, not signed | Four missing claims listed in the unit (benefit of prenatal diagnosis, Indian training and law) |
-| 2 | Heart embryology and what is affected at which week | XA1 | Not drafted | Needs a harvest. Candidate: Hikspoors 2022 (open access, ages in days and weeks after fertilisation, Carnegie stages 9 to 23). Stage-to-defect link needs a second paper. The book must state that embryo ages count from fertilisation, not from the last period |
+| 2 | Heart embryology and what is affected at which week | A2 (new; XA1 is the same topic in the syllabus) | Drafted 29 Nov from the Hikspoors 2022 harvest (HK22-001 to 014, ai-extracted, not yet checked against the PDF) | Six missing claims in the unit. The biggest: the link from each stage to the defect that follows needs a second source, and the conversion from weeks after fertilisation to weeks from the last period needs a source. Needs the Hikspoors claims checked by a model other than Claude |
 | 3 | First-trimester heart evaluation | D9 | Drafted, unsigned | Needs a normal 11 to 14 week image set |
 | 4 | Normal four-chamber view | D4 (D1 is the overview, signed) | Drafted, unsigned | Annotated views |
 | 5 | Normal three-vessel view | D6, first half | Drafted, unsigned | Could be split from the three-vessel-and-trachea chapter |

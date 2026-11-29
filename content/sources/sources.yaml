@@ -92,3 +92,17 @@ CHAUBAL-2009-IJRI:
   url: ""
   held: true
   licence: "Copyright held by the journal publisher (Medknow); no open licence seen on the copy held. Context only: nothing quoted, no figure or number taken. Narrative review from 2009; its risk figures differ from AHA 2014 and AIUM 2020 and are not harvested."
+
+HIKSPOORS-2022-HEART:
+  type: research article
+  title: "A pictorial account of the human embryonic heart between 3.5 and 8 weeks of development"
+  authors: "Hikspoors JPJM, Kruepunga N, Mommen GMC, Koehler SE, Anderson RH, Lamers WH"
+  journal: "Communications Biology"
+  year: 2022
+  volume: "5"
+  pages: "226"
+  doi: "10.1038/s42003-022-03153-x"
+  url: "https://www.nature.com/articles/s42003-022-03153-x"
+  held: false
+  licence: "Open access (marked OPEN on page 1). The exact Creative Commons licence still has to be confirmed on the article page before any figure is reused. Facts are paraphrased with citation; no figure or table is reproduced."
+  note: "Ages are days or weeks after fertilisation, not from the last menstrual period. First harvest 29 Nov 2026 through a web reader that returned a summary of the PDF, not the page text. Every claim needs a check against the PDF pages by a model other than Claude."
