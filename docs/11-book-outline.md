@@ -1,6 +1,6 @@
 # Book outline (chapter order, status, images)
 
-Draft of 29 Nov 2026, from the project owner's chapter list. Chapters 1 to 15 are the owner's order (chapter 12 was typed as "1", read as 12); the rest is a proposal for Dr Kunda. Nothing here is a clinical claim; every statement in the chapters comes from the ledger.
+Draft of 29 Nov 2026, from the project owner's chapter list. Chapters 1 to 16 are the owner's order (chapter 12 was typed as "1", read as 12); the rest is a proposal for Dr Kunda. Nothing here is a clinical claim; every statement in the chapters comes from the ledger.
 
 | Ch | Topic | Unit | State | Main gap |
 |---|---|---|---|---|
@@ -19,8 +19,9 @@ Draft of 29 Nov 2026, from the project owner's chapter list. Chapters 1 to 15 ar
 | 13 | Colour flow mapping | D7 (signed) | Verified text | Colour figures; the machine settings that make colour fair belong here or in D2 |
 | 14 | M-mode | F1 (modes), D8 (rate and rhythm, signed), F2 (rhythm tools) | F1 and F2 drafted, D8 verified | No single M-mode chapter; draft one from F1, D8 and F2 claims. The ASE says M-mode is a minimum machine capability (AS23-002) |
 | 15 | Functional heart and velocities | XC1 (drafted), XA4 (not drafted), F1 | XC1 drafted, unsigned | Velocity and function numbers are in the ASE tables; a normal-range chapter needs those claims checked against the printed tables, and the physics part (XA4) needs a source |
+| 16 | Teratogenicity | XC7 (maternal disease, drugs and exposures); links to chapter 2 | Drafted, unsigned, audited by ChatGPT | Three editor decisions open (diabetes overlap, the printed "vitamin K agonists" item, AHA 2014 versus AIUM 2020 on indications). Drug-by-drug and week-by-week risk text needs claims; the ledger holds only the AHA and AIUM referral lists. Chapter 2 supplies the timing |
 
-Proposed after chapter 15: situs (D3), machine settings (D2), variants and pitfalls (D10), referral (D11), quality (D13), the complete fetal echocardiogram (XA5, XA6), the lesion atlas (XB1 to XB9), rhythm disease and the rest of XC, counselling and decisions (Z).
+Proposed after chapter 16: situs (D3), machine settings (D2), variants and pitfalls (D10), referral (D11), quality (D13), the complete fetal echocardiogram (XA5, XA6), the lesion atlas (XB1 to XB9), rhythm disease and the rest of XC (XC7 is now chapter 16), counselling and decisions (Z).
 
 ## Images: what is held, what is still needed
 
