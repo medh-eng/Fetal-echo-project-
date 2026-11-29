@@ -9,6 +9,8 @@ author: Edited by Dr Kunda Shahane, Mayflower Clinic, Nagpur
 # Contents
 
 - A1 What fetal echocardiography is, who should perform it, and why it is needed (draft)
+- A10 The ductal arch view (draft)
+- A11 The aortic arch view (draft)
 - D0 Why hearts are missed (verified)
 - D1 The normal heart in five views (verified)
 - D2 Setting up the machine for the heart (draft)
@@ -148,6 +150,221 @@ The chapters that follow teach the normal heart, the embryology behind it, the e
 18. Carvalho JS, Axt-Fliedner R, Chaoui R, Copel JA, Cuneo BF, Goff D, et al.. ISUOG Practice Guidelines (updated): fetal cardiac screening. Ultrasound Obstet Gynecol. 2023 61:788-803. doi:10.1002/uog.26224 – Gestational age, p. 789. (IS23-010, expert-verified)
 19. Moon-Grady AJ, Donofrio MT, Gelehrter S, Hornberger L, Kreeger J, Lee W, et al.. Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update from the American Society of Echocardiography. J Am Soc Echocardiogr. 2023 36(7):679-723. doi:10.1016/j.echo.2023.04.014 – III.J. Fetal Echocardiography in Early Gestation, Key Points, p. 697. (AS23-102, expert-verified)
 20. Moon-Grady AJ, Donofrio MT, Gelehrter S, Hornberger L, Kreeger J, Lee W, et al.. Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update from the American Society of Echocardiography. J Am Soc Echocardiogr. 2023 36(7):679-723. doi:10.1016/j.echo.2023.04.014 – III.B Safety, p. 684. (AS23-005, expert-verified)
+
+
+\newpage
+
+# The ductal arch view
+
+> DRAFT - NOT FOR CLINICAL USE. Contains claims with status 'ai-cross-checked' that no clinician has verified.
+
+Unit A10 | Tier: Detect | Version 0.1
+
+## You will be able to
+
+- Find the ductal arch in the axial three-vessel-and-trachea view and say where it lies against the aortic arch and the trachea.
+- Find the ductal arch in the sagittal long-axis view.
+- Say why the sagittal arch views are not part of routine screening but belong to the fetal echocardiogram.
+- Say what to record about the ductus, and which findings should prompt further assessment.
+
+## What the ductal arch is
+
+The ductal arch is the pulmonary trunk continuing into the ductus arteriosus and on to the descending aorta. This chapter is about how to see it. The structure of the right outflow tract is in chapter 8, and the aortic arch is in chapter 11.
+
+In the three-vessel-and-trachea view the main pulmonary artery is seen continuing into the ductus arteriosus. The transverse aortic arch lies just to its right. [1]
+
+
+## The axial view
+
+The three-vessel-and-trachea view is a slightly oblique transverse plane, towards the head from the three-vessel view. The trachea is a bright ring around a small fluid-filled space. [1]
+
+Normally the ductus arteriosus and the aortic arch both run to the left of the trachea and meet at an acute angle, forming a V. [2]
+
+The aortic arch lies slightly nearer the head than the ductal arch. Showing both together may need a small adjustment away from a true axial plane. [3]
+
+The screening checklist asks for the V-sign, with both arches to the left of the trachea, and for ductal and aortic arches of similar size. [4]
+
+Colour helps to show the V-sign, and it can show flow going the wrong way in the ductus arteriosus or the aortic arch. [5]
+
+
+## The sagittal long-axis view
+
+A sagittal plane just to the left of the fetal midline usually shows the long axis of the ductal arch. [6]
+
+Sagittal views of the aortic and ductal arches, and assessment of the neck vessels, are not currently part of the routine cardiac screening examination. [7]
+
+They belong to the fetal echocardiogram. The AHA 2014 statement asks for still and cine images of the standard views, including the aortic and ductal arches. [8]
+
+Axial, sagittal and parasagittal two-dimensional and colour imaging should trace the ductal and aortic arches and the origins of the head and neck vessels. [9]
+
+
+## Colour and Doppler of the ductus
+
+A fetal echocardiogram should include colour Doppler of the ductus arteriosus and the aortic arch. [10]
+
+Pulsed-wave Doppler is required at the distal ductus arteriosus. [11]
+
+To assess whether the ductus is restricted, evaluate systolic and diastolic velocities at both the pulmonary and the aortic end, with colour or spectral Doppler or both. [12]
+
+Measuring the ductus is optional in the standard assessment of arch size and shape. When measured, the optional arch measurements are taken in systole from the long axis of the aortic arch or from the three-vessel-and-trachea view. [13, 14]
+
+
+## When the ductus looks wrong
+
+A ductal aneurysm appears late in pregnancy as a pulsatile, tortuous duct on the three-vessel, three-vessel-and-trachea or sagittal arch views. [15]
+
+Constriction of the ductus arteriosus can be lethal in critical heart disease, and transposition carries the higher risk. [16]
+
+Ductal and arch abnormalities by lesion are in Volume 2: transposition in chapter 19, and the arch lesions in chapters 5, 17 and 18.
+
+## Before you report the ductal arch
+
+- [ ] Axial view shows the V-sign, with both arches to the left of the trachea [2, 4]
+- [ ] Ductal and aortic arches look similar in size [4]
+- [ ] Colour shows the direction of flow in the ductus and the arch [5, 10]
+- [ ] If a fetal echocardiogram is being done, the sagittal ductal arch is imaged and the distal ductus is sampled with pulsed Doppler [6, 11]
+
+## Still to be written
+
+- What the normal ductal arch looks like in the sagittal plane (its shape and how it differs from the aortic arch) and how to tell the two apart. The ledger holds where to find it, not how it looks.
+- The normal pulsed-Doppler waveform and the velocity ranges of the fetal ductus arteriosus. Velocity numbers must come from the ASE tables or a source checked against them.
+- Normal ductal diameter by gestational age, and how it compares with the aortic isthmus. Needs a source (planned for unit XA6).
+- How the ductus changes through pregnancy and why it constricts, including drug exposures. Belongs with chapter 16 (teratogenicity) and needs a source.
+
+## References
+
+1. Carvalho JS, Axt-Fliedner R, Chaoui R, Copel JA, Cuneo BF, Goff D, et al.. ISUOG Practice Guidelines (updated): fetal cardiac screening. Ultrasound Obstet Gynecol. 2023 61:788-803. doi:10.1002/uog.26224 – RVOT view, 3VV and 3VTV, last paragraph of p. 794 continuing on p. 796; Figure 9, p. 796. (IS23-068, expert-verified)
+2. Carvalho JS, Axt-Fliedner R, Chaoui R, Copel JA, Cuneo BF, Goff D, et al.. ISUOG Practice Guidelines (updated): fetal cardiac screening. Ultrasound Obstet Gynecol. 2023 61:788-803. doi:10.1002/uog.26224 – RVOT view, 3VV and 3VTV, p. 796; Figure 9; Appendix 1. (IS23-069, expert-verified)
+3. Carvalho JS, Axt-Fliedner R, Chaoui R, Copel JA, Cuneo BF, Goff D, et al.. ISUOG Practice Guidelines (updated): fetal cardiac screening. Ultrasound Obstet Gynecol. 2023 61:788-803. doi:10.1002/uog.26224 – RVOT view, 3VV and 3VTV, p. 796. (IS23-070, expert-verified)
+4. Carvalho JS, Axt-Fliedner R, Chaoui R, Copel JA, Cuneo BF, Goff D, et al.. ISUOG Practice Guidelines (updated): fetal cardiac screening. Ultrasound Obstet Gynecol. 2023 61:788-803. doi:10.1002/uog.26224 – Appendix 1, p. 802. (IS23-096, expert-verified)
+5. Carvalho JS, Axt-Fliedner R, Chaoui R, Copel JA, Cuneo BF, Goff D, et al.. ISUOG Practice Guidelines (updated): fetal cardiac screening. Ultrasound Obstet Gynecol. 2023 61:788-803. doi:10.1002/uog.26224 – Color flow Doppler ultrasound, p. 796. (IS23-074, expert-verified)
+6. Moon-Grady AJ, Donofrio MT, Gelehrter S, Hornberger L, Kreeger J, Lee W, et al.. Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update from the American Society of Echocardiography. J Am Soc Echocardiogr. 2023 36(7):679-723. doi:10.1016/j.echo.2023.04.014 – III.E. Standard Views and Imaging Planes, Long-axis view of the ductal arch, p. 689; Figure 8C, p. 688. (AS23-064, expert-verified)
+7. Carvalho JS, Axt-Fliedner R, Chaoui R, Copel JA, Cuneo BF, Goff D, et al.. ISUOG Practice Guidelines (updated): fetal cardiac screening. Ultrasound Obstet Gynecol. 2023 61:788-803. doi:10.1002/uog.26224 – LVOT view, p. 794. (IS23-061, expert-verified)
+8. Donofrio MT, Moon-Grady AJ, Hornberger LK, Copel JA, Sklansky MS, Abuhamad A, et al.. Diagnosis and Treatment of Fetal Cardiac Disease: A Scientific Statement From the American Heart Association. Circulation. 2014 129(21):2183-2242. doi:10.1161/01.cir.0000437597.44550.5d – Recommendations, Fetal Echocardiogram, p. 2226, recommendation 6. (AH14-006, ai-cross-checked)
+9. Moon-Grady AJ, Donofrio MT, Gelehrter S, Hornberger L, Kreeger J, Lee W, et al.. Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update from the American Society of Echocardiography. J Am Soc Echocardiogr. 2023 36(7):679-723. doi:10.1016/j.echo.2023.04.014 – IV.C.v Isolated Arch Abnormalities, p. 717. (AS23-501, ai-cross-checked)
+10. Donofrio MT, Moon-Grady AJ, Hornberger LK, Copel JA, Sklansky MS, Abuhamad A, et al.. Diagnosis and Treatment of Fetal Cardiac Disease: A Scientific Statement From the American Heart Association. Circulation. 2014 129(21):2183-2242. doi:10.1161/01.cir.0000437597.44550.5d – Recommendations, Fetal Echocardiogram, p. 2226, recommendation 8. (AH14-008, ai-cross-checked)
+11. Moon-Grady AJ, Donofrio MT, Gelehrter S, Hornberger L, Kreeger J, Lee W, et al.. Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update from the American Society of Echocardiography. J Am Soc Echocardiogr. 2023 36(7):679-723. doi:10.1016/j.echo.2023.04.014 – Table 6, p. 693. (AS23-013, expert-verified)
+12. Moon-Grady AJ, Donofrio MT, Gelehrter S, Hornberger L, Kreeger J, Lee W, et al.. Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update from the American Society of Echocardiography. J Am Soc Echocardiogr. 2023 36(7):679-723. doi:10.1016/j.echo.2023.04.014 – III.E. Standard Views and Imaging Planes, Long-axis view of the ductal arch, p. 689. (AS23-065, expert-verified)
+13. Moon-Grady AJ, Donofrio MT, Gelehrter S, Hornberger L, Kreeger J, Lee W, et al.. Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update from the American Society of Echocardiography. J Am Soc Echocardiogr. 2023 36(7):679-723. doi:10.1016/j.echo.2023.04.014 – III.E. Standard Views and Imaging Planes, Table 3, aortic and ductal arch morphology row, p. 686. (AS23-063, expert-verified)
+14. Moon-Grady AJ, Donofrio MT, Gelehrter S, Hornberger L, Kreeger J, Lee W, et al.. Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update from the American Society of Echocardiography. J Am Soc Echocardiogr. 2023 36(7):679-723. doi:10.1016/j.echo.2023.04.014 – Table 4 (measurements), p. 691. (AS23-162, ai-cross-checked)
+15. Moon-Grady AJ, Donofrio MT, Gelehrter S, Hornberger L, Kreeger J, Lee W, et al.. Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update from the American Society of Echocardiography. J Am Soc Echocardiogr. 2023 36(7):679-723. doi:10.1016/j.echo.2023.04.014 – Table 13 (lesion-specific evaluation), p. 709. (AS23-512, ai-cross-checked)
+16. Moon-Grady AJ, Donofrio MT, Gelehrter S, Hornberger L, Kreeger J, Lee W, et al.. Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update from the American Society of Echocardiography. J Am Soc Echocardiogr. 2023 36(7):679-723. doi:10.1016/j.echo.2023.04.014 – Table 14 (mechanisms and patterns of progression), pp. 710-711. (AS23-332, ai-cross-checked)
+
+
+\newpage
+
+# The aortic arch view
+
+> DRAFT - NOT FOR CLINICAL USE. Contains claims with status 'ai-cross-checked' that no clinician has verified.
+
+Unit A11 | Tier: Detect | Version 0.1
+
+## You will be able to
+
+- Find the aortic arch in the axial three-vessel-and-trachea view and say on which side of the trachea it normally lies.
+- Find the aortic arch in the sagittal long-axis view and say what the view must establish.
+- State which pulsed-Doppler sites of the arch this course requires, and why.
+- Say which arch findings should prompt a search for coarctation, a right arch or a ring.
+
+## What the aortic arch view is for
+
+The aortic arch is the continuation of the ascending aorta over to the descending aorta. This chapter is about how to see it and what to record. Arch lesions are in Volume 2. The ductal arch is in chapter 10.
+
+The arch joins the descending aorta on the left of the trachea in the normal three-vessel-and-trachea view. [1]
+
+
+## The axial view
+
+In the three-vessel-and-trachea view the transverse aortic arch lies just to the right of the pulmonary trunk as it continues into the ductus. [2]
+
+Normally the aortic arch and the ductus both run to the left of the trachea and meet at an acute angle, forming a V. [3]
+
+The aortic arch is slightly more cranial than the ductal arch. [4]
+
+Colour Doppler should show that the arch is patent and which way it flows. [5]
+
+ISUOG says this view is likely to enable detection of coarctation, right aortic arch and double aortic arch. It is particularly useful for coarctation, vascular rings and an aberrant right subclavian artery. [6, 7]
+
+
+## The sagittal long-axis view
+
+The parasagittal aortic arch view should establish continuity from the ascending to the descending aorta. [8]
+
+The examiner should assess the ascending aorta, transverse arch and isthmus for hypoplasia. [9]
+
+Sagittal views of the arches and assessment of the neck vessels are not currently part of the routine cardiac screening examination. They belong to the fetal echocardiogram. [10, 11]
+
+Imaging should trace the ductal and aortic arches and the origins of the head and neck vessels, in axial, sagittal and parasagittal planes, with two-dimensional and colour imaging. [12]
+
+
+## Sidedness and branching
+
+Aortic arch sidedness must be documented at least once in pregnancy, and an attempt made to define the branching pattern. This matters most when the aortic and ductal arches lie on opposite sides of the trachea. [13]
+
+
+## Doppler of the arch in this course
+
+The ASE's Table 6 lists the pulsed-wave sites that are required in a fetal echocardiogram. It names the aortic outflow and the distal ductus. It marks a great-artery and arch row, naming the transverse aortic segment and the isthmus, as optional. [14, 15]
+
+In this course, pulsed-wave Doppler of the transverse aortic arch and the aortic isthmus is taught as required in the complete fetal echocardiogram. This follows the text of the ASE guideline, which includes the arches in the minimum pulsed-wave assessment, and not its Table 6. [16]
+
+The AHA 2014 statement says it is reasonable to include pulsed Doppler of the aortic and ductal arches. [17]
+
+Measuring the aortic isthmus is optional. Optional arch measurements are taken in systole from the long axis of the aortic arch or from the three-vessel-and-trachea view. They compare the transverse aortic arch with the ductal arch, and the isthmus with the distal ductus. [18, 19]
+
+
+## When the arch looks wrong
+
+Coarctation is suggested by a right ventricle larger than the left, an ascending aorta smaller than the superior vena cava, and a small transverse arch and isthmus. [20]
+
+Isolated coarctation is suspected when the transverse aorta is smaller than the ductal arch. [21]
+
+The aortic arch is at risk in any lesion with subaortic obstruction or a subpulmonary ventricular septal defect, and should be imaged in axial and sagittal planes. [22]
+
+In aortic stenosis, reversed flow in the transverse arch predicts severe obstruction. [23]
+
+Arch lesions are covered in Volume 2: coarctation and interruption in chapter 5, double aortic arch in chapter 17 and right aortic arch in chapter 18.
+
+## Before you report the aortic arch
+
+- [ ] Axial view shows the arch to the left of the trachea, meeting the ductus in a V [3, 1]
+- [ ] Colour shows the arch is patent and the direction of flow [5]
+- [ ] Arch sidedness is written down, and the branching defined where possible [13]
+- [ ] In a fetal echocardiogram, the sagittal arch shows continuity, with the ascending aorta, transverse arch and isthmus checked for hypoplasia [8, 9]
+- [ ] Pulsed Doppler of the transverse arch and isthmus is recorded, as this course requires [16]
+
+## Still to be written
+
+- What the normal aortic arch looks like in the sagittal plane (its shape and branches) and how to tell it from the ductal arch. The ledger holds what the view must establish, not how it looks.
+- The normal pulsed-Doppler waveform of the aortic arch and isthmus, and the velocity ranges by gestational age. Numbers must come from the ASE tables or a source checked against them.
+- Normal arch and isthmus diameters and Z-scores by gestational age. Needs a source (planned for unit XA6).
+- The usual branching pattern of the head and neck vessels and how to show it. The ledger says to attempt it, not how.
+
+## References
+
+1. Moon-Grady AJ, Donofrio MT, Gelehrter S, Hornberger L, Kreeger J, Lee W, et al.. Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update from the American Society of Echocardiography. J Am Soc Echocardiogr. 2023 36(7):679-723. doi:10.1016/j.echo.2023.04.014 – III.E. Standard Views and Imaging Planes, Three-vessel-and-trachea view, p. 689; Figure 6, p. 687. (AS23-057, expert-verified)
+2. Carvalho JS, Axt-Fliedner R, Chaoui R, Copel JA, Cuneo BF, Goff D, et al.. ISUOG Practice Guidelines (updated): fetal cardiac screening. Ultrasound Obstet Gynecol. 2023 61:788-803. doi:10.1002/uog.26224 – RVOT view, 3VV and 3VTV, last paragraph of p. 794 continuing on p. 796; Figure 9, p. 796. (IS23-068, expert-verified)
+3. Carvalho JS, Axt-Fliedner R, Chaoui R, Copel JA, Cuneo BF, Goff D, et al.. ISUOG Practice Guidelines (updated): fetal cardiac screening. Ultrasound Obstet Gynecol. 2023 61:788-803. doi:10.1002/uog.26224 – RVOT view, 3VV and 3VTV, p. 796; Figure 9; Appendix 1. (IS23-069, expert-verified)
+4. Carvalho JS, Axt-Fliedner R, Chaoui R, Copel JA, Cuneo BF, Goff D, et al.. ISUOG Practice Guidelines (updated): fetal cardiac screening. Ultrasound Obstet Gynecol. 2023 61:788-803. doi:10.1002/uog.26224 – RVOT view, 3VV and 3VTV, p. 796. (IS23-070, expert-verified)
+5. Moon-Grady AJ, Donofrio MT, Gelehrter S, Hornberger L, Kreeger J, Lee W, et al.. Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update from the American Society of Echocardiography. J Am Soc Echocardiogr. 2023 36(7):679-723. doi:10.1016/j.echo.2023.04.014 – III.E. Standard Views and Imaging Planes, Three-vessel-and-trachea view, p. 689. (AS23-058, expert-verified)
+6. Carvalho JS, Axt-Fliedner R, Chaoui R, Copel JA, Cuneo BF, Goff D, et al.. ISUOG Practice Guidelines (updated): fetal cardiac screening. Ultrasound Obstet Gynecol. 2023 61:788-803. doi:10.1002/uog.26224 – RVOT view, 3VV and 3VTV, p. 796. (IS23-071, expert-verified)
+7. Carvalho JS, Axt-Fliedner R, Chaoui R, Copel JA, Cuneo BF, Goff D, et al.. ISUOG Practice Guidelines (updated): fetal cardiac screening. Ultrasound Obstet Gynecol. 2023 61:788-803. doi:10.1002/uog.26224 – Outflow-tract, three-vessel and three-vessel-and-trachea views, p. 793. (IS23-054, expert-verified)
+8. Moon-Grady AJ, Donofrio MT, Gelehrter S, Hornberger L, Kreeger J, Lee W, et al.. Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update from the American Society of Echocardiography. J Am Soc Echocardiogr. 2023 36(7):679-723. doi:10.1016/j.echo.2023.04.014 – III.E. Standard Views and Imaging Planes, Long-axis view of the aortic arch, p. 689; Figure 8B, p. 688. (AS23-061, expert-verified)
+9. Moon-Grady AJ, Donofrio MT, Gelehrter S, Hornberger L, Kreeger J, Lee W, et al.. Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update from the American Society of Echocardiography. J Am Soc Echocardiogr. 2023 36(7):679-723. doi:10.1016/j.echo.2023.04.014 – III.E. Standard Views and Imaging Planes, Long-axis view of the aortic arch, p. 689. (AS23-062, expert-verified)
+10. Carvalho JS, Axt-Fliedner R, Chaoui R, Copel JA, Cuneo BF, Goff D, et al.. ISUOG Practice Guidelines (updated): fetal cardiac screening. Ultrasound Obstet Gynecol. 2023 61:788-803. doi:10.1002/uog.26224 – LVOT view, p. 794. (IS23-061, expert-verified)
+11. Donofrio MT, Moon-Grady AJ, Hornberger LK, Copel JA, Sklansky MS, Abuhamad A, et al.. Diagnosis and Treatment of Fetal Cardiac Disease: A Scientific Statement From the American Heart Association. Circulation. 2014 129(21):2183-2242. doi:10.1161/01.cir.0000437597.44550.5d – Recommendations, Fetal Echocardiogram, p. 2226, recommendation 6. (AH14-006, ai-cross-checked)
+12. Moon-Grady AJ, Donofrio MT, Gelehrter S, Hornberger L, Kreeger J, Lee W, et al.. Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update from the American Society of Echocardiography. J Am Soc Echocardiogr. 2023 36(7):679-723. doi:10.1016/j.echo.2023.04.014 – IV.C.v Isolated Arch Abnormalities, p. 717. (AS23-501, ai-cross-checked)
+13. Moon-Grady AJ, Donofrio MT, Gelehrter S, Hornberger L, Kreeger J, Lee W, et al.. Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update from the American Society of Echocardiography. J Am Soc Echocardiogr. 2023 36(7):679-723. doi:10.1016/j.echo.2023.04.014 – IV.C.iii Key Points, p. 715. (AS23-307, ai-cross-checked)
+14. Moon-Grady AJ, Donofrio MT, Gelehrter S, Hornberger L, Kreeger J, Lee W, et al.. Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update from the American Society of Echocardiography. J Am Soc Echocardiogr. 2023 36(7):679-723. doi:10.1016/j.echo.2023.04.014 – Table 6, p. 693. (AS23-013, expert-verified)
+15. Moon-Grady AJ, Donofrio MT, Gelehrter S, Hornberger L, Kreeger J, Lee W, et al.. Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update from the American Society of Echocardiography. J Am Soc Echocardiogr. 2023 36(7):679-723. doi:10.1016/j.echo.2023.04.014 – Table 6, p. 693. (AS23-014, expert-verified)
+16. Shahane K. Teaching decisions of the editor-in-chief, Dr Kunda Shahane (MBBS, MS ObGy, FIFM), Mayflower Clinic, Nagpur. 2026 – Editor's decision on question Q1, 21 Nov 2026 (ASE 2023 text p. 689 against Table 6 p. 693). (ED-001, expert-verified)
+17. Donofrio MT, Moon-Grady AJ, Hornberger LK, Copel JA, Sklansky MS, Abuhamad A, et al.. Diagnosis and Treatment of Fetal Cardiac Disease: A Scientific Statement From the American Heart Association. Circulation. 2014 129(21):2183-2242. doi:10.1161/01.cir.0000437597.44550.5d – Recommendations, Fetal Echocardiogram, p. 2226, recommendation 11. (AH14-011, ai-cross-checked)
+18. Moon-Grady AJ, Donofrio MT, Gelehrter S, Hornberger L, Kreeger J, Lee W, et al.. Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update from the American Society of Echocardiography. J Am Soc Echocardiogr. 2023 36(7):679-723. doi:10.1016/j.echo.2023.04.014 – III.E. Standard Views and Imaging Planes, Table 3, aortic and ductal arch morphology row, p. 686. (AS23-063, expert-verified)
+19. Moon-Grady AJ, Donofrio MT, Gelehrter S, Hornberger L, Kreeger J, Lee W, et al.. Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update from the American Society of Echocardiography. J Am Soc Echocardiogr. 2023 36(7):679-723. doi:10.1016/j.echo.2023.04.014 – Table 4 (measurements), p. 691. (AS23-162, ai-cross-checked)
+20. Moon-Grady AJ, Donofrio MT, Gelehrter S, Hornberger L, Kreeger J, Lee W, et al.. Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update from the American Society of Echocardiography. J Am Soc Echocardiogr. 2023 36(7):679-723. doi:10.1016/j.echo.2023.04.014 – Table 13 (lesion-specific evaluation), p. 709. (AS23-443, ai-cross-checked)
+21. Moon-Grady AJ, Donofrio MT, Gelehrter S, Hornberger L, Kreeger J, Lee W, et al.. Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update from the American Society of Echocardiography. J Am Soc Echocardiogr. 2023 36(7):679-723. doi:10.1016/j.echo.2023.04.014 – Figure 30D caption, p. 718. (AS23-446, ai-cross-checked)
+22. Moon-Grady AJ, Donofrio MT, Gelehrter S, Hornberger L, Kreeger J, Lee W, et al.. Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update from the American Society of Echocardiography. J Am Soc Echocardiogr. 2023 36(7):679-723. doi:10.1016/j.echo.2023.04.014 – IV.C.iii Key Points, p. 715. (AS23-308, ai-cross-checked)
+23. Moon-Grady AJ, Donofrio MT, Gelehrter S, Hornberger L, Kreeger J, Lee W, et al.. Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update from the American Society of Echocardiography. J Am Soc Echocardiogr. 2023 36(7):679-723. doi:10.1016/j.echo.2023.04.014 – Table 13 (lesion-specific evaluation), p. 708. (AS23-413, ai-cross-checked)
 
 
 \newpage

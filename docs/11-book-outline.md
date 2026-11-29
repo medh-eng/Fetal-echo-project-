@@ -19,8 +19,8 @@ Draft of 29 Nov 2026, from the project owner's chapter list. Chapters 1 to 21 ar
 | 7 | Left outflow tract | D5 (signed) | Verified text | Figures |
 | 8 | Right outflow tract | D5 (signed) | Verified text | Figures |
 | 9 | "Hammock view" | none | Not placed | The term is not in the ledger; the roadmap already lists it as an open question for Dr Kunda |
-| 10 | Ductal arch view | none yet; claims in D6, XA5, XB5 | No dedicated normal-arch unit | Can be drafted from checked claims (arch continuum, V shape, left of the trachea). The ledger says sagittal arch views are not part of routine screening; the chapter must say so |
-| 11 | Aortic arch view | none yet; claims in D6, XA5, XB5 | As above | Same; add the editor's decision that arch pulsed Doppler is taught as required in the complete examination (ED-001) |
+| 10 | Ductal arch view | A10 (new) | Drafted 29 Nov from checked claims; not audited, not signed | Four missing claims listed in the unit (sagittal appearance, normal Doppler waveform and velocities, normal diameters, ductal change and constriction). Needs a sagittal ductal arch image |
+| 11 | Aortic arch view | A11 (new) | Drafted 29 Nov from checked claims, with the editor's decision ED-001; not audited, not signed | Four missing claims listed in the unit (sagittal appearance, normal Doppler waveform and velocities, normal diameters and Z-scores, branching of the head and neck vessels). Needs a sagittal aortic arch image |
 | 12 | Ductus venosus view | none yet | Not drafted | The ledger names the ductus venosus as a required pulsed-Doppler site; normal waveform teaching needs a source |
 | 13 | Colour flow mapping | D7 (signed) | Verified text | Colour figures; the machine settings that make colour fair belong here or in D2 |
 | 14 | M-mode | F1 (modes), D8 (rate and rhythm, signed), F2 (rhythm tools) | F1 and F2 drafted, D8 verified | No single M-mode chapter; draft one from F1, D8 and F2 claims. The ASE says M-mode is a minimum machine capability (AS23-002) |

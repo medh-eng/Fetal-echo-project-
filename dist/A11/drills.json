@@ -1,0 +1,90 @@
+{
+  "unit": "A11",
+  "title": "The aortic arch view",
+  "status": "ai-cross-checked",
+  "items": [
+    {
+      "id": "A11-Q01",
+      "question": "What must the parasagittal aortic arch view establish?",
+      "options": [
+        "Continuity from the ascending to the descending aorta",
+        "The size of the left atrium",
+        "The position of the stomach",
+        "The rate of the heart"
+      ],
+      "answer": 0,
+      "explanation": "The view should establish continuity of the aorta, and the arch parts should be assessed for hypoplasia.",
+      "claims": [
+        "AS23-061",
+        "AS23-062"
+      ],
+      "status": "expert-verified"
+    },
+    {
+      "id": "A11-Q02",
+      "question": "In the normal three-vessel-and-trachea view, on which side of the trachea does the aortic arch run?",
+      "options": [
+        "The left",
+        "The right",
+        "Both sides",
+        "In front of it, with no side"
+      ],
+      "answer": 0,
+      "explanation": "Normally the aortic arch and the ductus both run to the left of the trachea and meet in a V.",
+      "claims": [
+        "IS23-069",
+        "AS23-057"
+      ],
+      "status": "expert-verified"
+    },
+    {
+      "id": "A11-Q03",
+      "question": "How does this course treat pulsed-wave Doppler of the transverse aortic arch and the isthmus?",
+      "options": [
+        "As required in the complete fetal echocardiogram",
+        "As optional, as in the ASE's Table 6",
+        "As needed only in the third trimester",
+        "As a screening requirement"
+      ],
+      "answer": 0,
+      "explanation": "The editor's decision follows the ASE text rather than its Table 6, and makes the arch Doppler required in the complete examination.",
+      "claims": [
+        "ED-001",
+        "AS23-014"
+      ],
+      "status": "expert-verified"
+    },
+    {
+      "id": "A11-Q04",
+      "question": "What should be documented at least once in every pregnancy?",
+      "options": [
+        "The side of the aortic arch, and an attempt to define its branching",
+        "The weight of the fetus",
+        "The velocity of the umbilical vein",
+        "The colour of the Doppler scale"
+      ],
+      "answer": 0,
+      "explanation": "Arch sidedness must be documented at least once, with an attempt to define the branching, especially when the two arches lie on opposite sides of the trachea.",
+      "claims": [
+        "AS23-307"
+      ],
+      "status": "ai-cross-checked"
+    },
+    {
+      "id": "A11-Q05",
+      "question": "Which finding suggests isolated coarctation?",
+      "options": [
+        "A transverse aorta smaller than the ductal arch",
+        "An aortic arch larger than the ductal arch",
+        "A double V-sign",
+        "A normal isthmus with reversed flow in the vein"
+      ],
+      "answer": 0,
+      "explanation": "Isolated coarctation is suspected when the transverse aorta is smaller than the ductal arch.",
+      "claims": [
+        "AS23-446"
+      ],
+      "status": "ai-cross-checked"
+    }
+  ]
+}

@@ -6,6 +6,8 @@ Needs: C = cardiology review (no co-editor; Dr Kunda decides), S = other special
 | Unit | Title | Tier | Source held | Harvested | Cross-checked | Drafted | Audited | Signed | Detail | Next step |
 |---|---|---|---|---|---|---|---|---|---|---|
 | A1 | What fetal echocardiography is, who should perform it, and why it is needed | Detect | yes | yes | yes | yes | - | - | 17/20 claims verified | Audit by a non-Claude model |
+| A10 | The ductal arch view | Detect | yes | yes | yes | yes | - | - | 10/16 claims verified | Audit by a non-Claude model |
+| A11 | The aortic arch view | Detect | yes | yes | yes | yes | - | - | 14/23 claims verified | Audit by a non-Claude model |
 | D0 | Why hearts are missed | Detect | yes | yes | yes | yes | yes | yes | 19/19 claims verified | Release |
 | D1 | The normal heart in five views | Detect | yes | yes | yes | yes | yes | yes | 62/62 claims verified | Release |
 | D2 | Setting up the machine for the heart | Detect | yes | yes | - | yes | yes | - | 17/18 claims verified | Cross-check 1 claim(s) |
@@ -58,4 +60,4 @@ Needs: C = cardiology review (no co-editor; Dr Kunda decides), S = other special
 | Z8 | Palliative care and bereavement | Decide | - | - | - | - | - | - | TO FIND · needs S | Source search (gemini task S1) |
 | Z9 | Building a fetal cardiac service and referral network | Decide | - | - | - | - | - | - | TO FIND · needs K | Dr Kunda's own experience recorded as claims (editor) |
 
-**52 units.** Source held: 34; Harvested: 34; Cross-checked: 23; Drafted: 34; Audited: 29; Signed: 6.
+**54 units.** Source held: 36; Harvested: 36; Cross-checked: 25; Drafted: 36; Audited: 29; Signed: 6.
