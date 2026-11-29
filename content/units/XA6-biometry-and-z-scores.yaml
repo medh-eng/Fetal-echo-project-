@@ -168,10 +168,10 @@ video:
   title: Measure, then compare
   target_minutes: 5
   drafted_by: Claude (Sonnet 5.5, 28 Nov 2026), from this unit's own text and claims
-  audited_by: null
+  audited_by: ChatGPT (GPT-6, 28 Nov 2026, task P), findings applied by Claude (Sonnet 5.5, 29 Nov 2026)
   beats:
-  - shot: 'Archive clip: four-chamber view with heart rate shown on screen'
-    narration: Every fetal echocardiogram documents the heart rate and rhythm, alongside the valve annulus measurements.
+  - shot: 'Archive clip: four-chamber view with a clean heart-rate overlay only (machine header removed)'
+    narration: Heart rate and rhythm should be documented in every fetal echocardiogram, alongside the valve annulus measurements.
     claims: [AS23-150]
   - shot: 'Still: transverse chest, cardiac and thoracic areas traced'
     narration: A complete study needs a measured cardiothoracic area ratio. The guideline lists it as prognostic in twin-twin transfusion, anaemia and several chest and tumour conditions.
@@ -179,15 +179,15 @@ video:
   - shot: 'Still: four-chamber view with the cardiac axis line drawn'
     narration: Assess the cardiac axis in two dimensions. Measuring the angle is optional.
     claims: [AS23-043]
-  - shot: 'Still: aortic annulus with calipers at the hinge points'
+  - shot: 'Still: semilunar valve annulus with the cardiac phase labelled (no caliper placement taught)'
     narration: The aortic and pulmonary annuli are listed as measured at end-diastole or early systole.
     claims: [AS23-168]
   - shot: 'Diagram: a bell curve with the mean and standard deviations marked'
-    narration: 'Compare every measurement with normal values. Usually it becomes a Z-score: how many standard deviations from the mean, adjusted for gestational age.'
+    narration: 'Compare the measurements made in every study with published or internal normal values. Fetal cardiac measurements are typically converted to Z-scores: the deviation from the mean in standard deviations, adjusted for gestational age.'
     claims: [AS23-155, AS23-152]
   - shot: 'Text card: ''Several equations, each with limits'''
     narration: Several Z-score equations are published. Some use biparietal diameter and femur length instead of gestational age. The guideline sets out the strengths and weaknesses of each.
     claims: [AS23-153, AS23-154]
   - shot: Presenter to camera
-    narration: When a lesion is found, measure more. Optional measurements are not limited to the standard list; the lesion units give what each defect needs.
+    narration: For specific structural defects, make the additional measurements suited to that defect. Optional measurements, especially when something is abnormal, are not limited to the standard list.
     claims: [AS23-151, AS23-156]

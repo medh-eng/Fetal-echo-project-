@@ -197,6 +197,39 @@
         "AS23-067"
       ],
       "status": "expert-verified"
+    },
+    {
+      "id": "XA5-Q13",
+      "question": "AIUM 2020 describes the fetal echocardiogram as a sequential segmental analysis. Which four areas does it list?",
+      "options": [
+        "Situs, atria, ventricles, and the great arteries with their connections",
+        "Four-chamber view, outflows, three-vessel view and arches",
+        "Rate, rhythm, function and fluid",
+        "Veins, valves, septa and coronary arteries"
+      ],
+      "answer": 0,
+      "explanation": "AIUM 2020 lists situs, atria, ventricles, and great arteries with their connections, starting from the fetal right and left.",
+      "claims": [
+        "AI20-030"
+      ],
+      "status": "ai-cross-checked"
+    },
+    {
+      "id": "XA5-Q14",
+      "question": "According to AIUM 2020, which is true of motion clips in a fetal echocardiogram?",
+      "options": [
+        "Clips with stills are a standard part of every study, and more clips should be considered when an anomaly is suspected",
+        "Clips are needed only when the heart is abnormal",
+        "Stills are enough if every view is recorded",
+        "One sweep clip replaces all other clips"
+      ],
+      "answer": 0,
+      "explanation": "AIUM 2020 says a complete evaluation cannot be achieved without motion clips together with still images, and lists a required set.",
+      "claims": [
+        "AI20-050",
+        "AI20-051"
+      ],
+      "status": "ai-cross-checked"
     }
   ]
 }

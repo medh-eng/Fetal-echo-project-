@@ -21,13 +21,13 @@ Video: "An abnormal heart: look at the genes, then the whole fetus", 6 min
 
 | # | Shot | Narration | Claims |
 |---|---|---|---|
-| 1 | Presenter to camera, then text card: '15% of infants with heart disease (AHA 2014)' | In the AHA 2014 figures, about 15% of infants with heart disease have a recognisable chromosomal abnormality, mostly trisomies 21, 13 and 18, and monosomy X. | AH14-100 |
-| 2 | Diagram: two bars, infants and fetuses, labelled 'AHA 2014, series of that period' | In the fetus the figures are higher: 30% to 40% in most series, probably because affected fetuses die more often before birth. Even an isolated heart lesion carried a risk of at least 15% to 30%. | AH14-101, AH14-102 |
-| 3 | Archive clip (to be chosen, anonymised): four-chamber view of an atrioventricular septal defect | Septal defects head the list. Among fetuses with atrioventricular septal defect and normal situs, 50% to 70% have trisomy 21. | AH14-108, AH14-109 |
-| 4 | Archive clip: three-vessel-and-trachea view with a right aortic arch; then the thymus outlined | Conotruncal lesions and a right aortic arch point towards 22q11 deletion. Image the arch and the thymus. In common arterial trunk with a right arch, the risk is above 50%. | AH14-110, AS23-313, AS23-350 |
-| 5 | Text card: 'Rarely aneuploid is not never' | Heterotaxy, D-transposition, corrected transposition and pulmonary atresia with intact septum are rarely aneuploid, but parents should still be offered testing. A table entry of none reported is not a rule-out. | AH14-107, AH14-112 |
+| 1 | Text card: 'AHA 2014: about 15% of infants with heart disease have a chromosomal abnormality' | In the AHA 2014 figures, about 15% of infants with heart disease have a recognisable chromosomal abnormality. Most of these are aneuploidies, such as trisomies 21, 13 and 18, and monosomy X. | AH14-100 |
+| 2 | Diagram: two bars, infants and fetuses, labelled 'AHA 2014, series of that period' | AHA 2014 also summarised fetal series. Abnormal karyotypes were found in 30% to 40% of fetuses with heart disease in most series, probably because affected fetuses die more often before birth. For heart disease that looks isolated on ultrasound, it gave a risk of at least 15% to 30%. | AH14-101, AH14-102 |
+| 3 | Archive clip (to be chosen, anonymised): four-chamber view of an atrioventricular septal defect | Ventricular and atrioventricular septal defects are the lesions most often associated with an abnormal karyotype. AHA 2014 reported trisomy 21 in 50% to 70% of fetuses with atrioventricular septal defect and normal situs. | AH14-108, AH14-109 |
+| 4 | Archive clip: three-vessel-and-trachea view with a right aortic arch; then the thymus outlined | Conotruncal lesions and a right aortic arch are associated with 22q11 deletion. Image the arch and the thymus. ASE 2023 puts the risk above 50% in common arterial trunk with a right aortic arch. | AH14-110, AS23-313, AS23-350 |
+| 5 | Text card: 'Rarely aneuploid is not never' | AHA 2014 says heterotaxy, D-transposition, corrected transposition and pulmonary atresia with intact septum are rarely aneuploid, and parents should still be offered testing. Its table lists 0% for transposition and for heterotaxy: none reported in those series, not proof of zero risk and not a rule-out. | AH14-107, AH14-112 |
 | 6 | Presenter to camera | So recommend genetic testing and counselling for every fetus with a heart malformation. Before microarray, explain that it may find variants of unknown significance, and that it cannot detect balanced rearrangements. | AH14-103, AH14-105, AH14-106 |
-| 7 | Archive clip: slow sweep from head to feet of a normal fetus (no view that could show fetal sex) | Then survey the whole fetus, by an expert operator. Some anomalies only show later, so a repeat look may be needed. | AH14-116 |
+| 7 | Labelled anatomy diagram of the fetal survey (no scan footage) | A detailed survey of all fetal anatomy by an expert operator is recommended for every fetus with heart disease. Repeat assessment may be appropriate, because some anomalies may only become detectable later. | AH14-116 |
 
 Claims cited:
 
@@ -55,13 +55,13 @@ Video: "Measure, then compare", 5 min
 
 | # | Shot | Narration | Claims |
 |---|---|---|---|
-| 1 | Archive clip: four-chamber view with heart rate shown on screen | Every fetal echocardiogram documents the heart rate and rhythm, alongside the valve annulus measurements. | AS23-150 |
+| 1 | Archive clip: four-chamber view with a clean heart-rate overlay only (machine header removed) | Heart rate and rhythm should be documented in every fetal echocardiogram, alongside the valve annulus measurements. | AS23-150 |
 | 2 | Still: transverse chest, cardiac and thoracic areas traced | A complete study needs a measured cardiothoracic area ratio. The guideline lists it as prognostic in twin-twin transfusion, anaemia and several chest and tumour conditions. | AS23-044, AS23-167 |
 | 3 | Still: four-chamber view with the cardiac axis line drawn | Assess the cardiac axis in two dimensions. Measuring the angle is optional. | AS23-043 |
-| 4 | Still: aortic annulus with calipers at the hinge points | The aortic and pulmonary annuli are listed as measured at end-diastole or early systole. | AS23-168 |
-| 5 | Diagram: a bell curve with the mean and standard deviations marked | Compare every measurement with normal values. Usually it becomes a Z-score: how many standard deviations from the mean, adjusted for gestational age. | AS23-155, AS23-152 |
+| 4 | Still: semilunar valve annulus with the cardiac phase labelled (no caliper placement taught) | The aortic and pulmonary annuli are listed as measured at end-diastole or early systole. | AS23-168 |
+| 5 | Diagram: a bell curve with the mean and standard deviations marked | Compare the measurements made in every study with published or internal normal values. Fetal cardiac measurements are typically converted to Z-scores: the deviation from the mean in standard deviations, adjusted for gestational age. | AS23-155, AS23-152 |
 | 6 | Text card: 'Several equations, each with limits' | Several Z-score equations are published. Some use biparietal diameter and femur length instead of gestational age. The guideline sets out the strengths and weaknesses of each. | AS23-153, AS23-154 |
-| 7 | Presenter to camera | When a lesion is found, measure more. Optional measurements are not limited to the standard list; the lesion units give what each defect needs. | AS23-151, AS23-156 |
+| 7 | Presenter to camera | For specific structural defects, make the additional measurements suited to that defect. Optional measurements, especially when something is abnormal, are not limited to the standard list. | AS23-151, AS23-156 |
 
 Claims cited:
 
@@ -86,13 +86,13 @@ Video: "The crux: septal and atrioventricular valve lesions", 7 min
 
 | # | Shot | Narration | Claims |
 |---|---|---|---|
-| 1 | Archive clip: normal four-chamber view, septum perpendicular to the beam, the offset at the crux marked | Start with the four-chamber view, the septum at right angles to the beam. At the crux, look for two separate valves with offset. | AS23-240, AS23-273 |
-| 2 | Archive clip: atrioventricular septal defect, valves at one level | No offset, valves at the same level, large septal defects: suspect a common atrioventricular valve. | AS23-258 |
+| 1 | Archive clip: normal four-chamber view, septum perpendicular to the beam, the offset at the crux marked | Start with the four-chamber view, the atrioventricular septum at right angles to the beam. At the crux, look for two separate valves with offset. | AS23-240, AS23-273 |
+| 2 | Archive clip: atrioventricular septal defect, valves at one level | Absent offset, or valves at the same level, with a large atrial or ventricular septal defect, is a clue to a common atrioventricular valve. | AS23-258 |
 | 3 | Archive clip: left atrioventricular valve en face; then atrial and ventricular septa | Look at the left valve en face for a cleft or a common orifice. Check the atrial septum for a primum defect, and the ventricular septum for an inlet defect. | AS23-251, AS23-252 |
 | 4 | Archive clip: colour Doppler of a regurgitant common valve | Use colour Doppler for regurgitation. In an unbalanced defect it may progress. | AS23-256, AS23-236 |
-| 5 | Diagram: valve area over each ventricle and the right-to-left inflow angle | Judge the balance. Measure the valve over each ventricle. A smaller inflow angle means greater imbalance. And consider atrial isomerism. | AS23-253, AS23-254, AS23-235 |
+| 5 | Diagram, two labelled panels: valve area over each ventricle in diastole (parasagittal view); right-to-left inflow angle (apical four-chamber view) | Balance can be measured. The valve area over each ventricle can be measured in diastole from a parasagittal view. On the apical four-chamber view, a smaller right-to-left inflow angle means greater imbalance. With features of an unbalanced defect, consider atrial isomerism. | AS23-253, AS23-254, AS23-235 |
 | 6 | Archive clip: straddling valve, chordae crossing the defect | In a straddling valve, chordae pass through the septal defect into the other ventricle. Clips and live scanning show this better than stills. It may make closing the defect impossible. | AS23-270, AS23-278, AS23-277 |
-| 7 | Presenter to camera | These lesions may be isolated, often with trisomy 21, or part of something complex. Evaluate every structure, and look on purpose for additional septal defects. | AS23-249, AS23-239, AS23-260 |
+| 7 | Presenter to camera | Atrioventricular junction lesions may be isolated, often with aneuploidy such as trisomy 21, or complex. Evaluate every cardiac structure. With a common valve, look on purpose for additional septal defects. | AS23-249, AS23-239, AS23-260 |
 
 Claims cited:
 
@@ -122,14 +122,14 @@ Video: "Left heart obstruction: the signs that it is critical", 7 min
 
 | # | Shot | Narration | Claims |
 |---|---|---|---|
-| 1 | Archive clip: asymmetric four-chamber view, then an abnormal three-vessel view | Suspect left-sided obstruction when the four chambers are asymmetric or the three-vessel view is abnormal. | AS23-356 |
-| 2 | Archive clip: colour Doppler of the transverse arch with reversed flow | The key sign is reversed flow in the arch. It heralds critical obstruction at any gestation. If it is absent at first, look again through the pregnancy. | AS23-405, AS23-413 |
-| 3 | Archive clip: left ventricle with bright endocardium; length and diameter measured | Assess the left ventricle: its size, whether it forms the apex, hypertrophy, fibroelastosis and function. With severe dysfunction, aortic Doppler may not show how severe the stenosis is. | AS23-407, AS23-413 |
-| 4 | Archive clip: hypoplastic left heart on the four-chamber view; then the ascending aorta | Hypoplastic left heart: a small left ventricle with mitral and aortic stenosis or atresia. Check aortic valve patency, the size of the ascending aorta, and the direction of arch flow. | AS23-231, AS23-232 |
-| 5 | Archive clip: pulsed-wave Doppler of a pulmonary vein, forward and reverse waves labelled | For left atrial pressure, measure the pulmonary venous forward-to-reverse ratio at every study, the last near term. A ratio below 3 predicts inadequate left atrial egress. | AS23-221, AS23-220, AS23-222 |
-| 6 | Archive clip: colour Doppler of mitral regurgitation | Any mitral regurgitation in the fetus is abnormal. When you see it, consider left outflow obstruction. | AS23-265 |
-| 7 | Archive clip: three-vessel-and-trachea view with a small transverse aorta beside the ductal arch | Coarctation: a right ventricle bigger than the left, a small arch and isthmus, a transverse aorta smaller than the ductal arch. Prenatal diagnosis has substantial false positives and false negatives. | AS23-443, AS23-446, AS23-444 |
-| 8 | Text card: 'Every study: ductal, arch and atrial flow direction' | From the time stenosis is suspected, follow serially, and document flow direction in the ductus, the arch and the atrial septum at every study. | AS23-408, AS23-409, AS23-410 |
+| 1 | Archive clip: asymmetric four-chamber view, then an abnormal three-vessel view | Progressive obstruction of a semilunar valve is suspected when the four chambers are asymmetric or the three-vessel view is abnormal. | AS23-356 |
+| 2 | Archive clip: colour Doppler of the transverse arch with reversed flow | In aortic stenosis, reversed flow in the transverse aortic arch predicts severe obstruction. Retrograde flow in the arch on the side of the obstructed valve heralds critical obstruction at any gestation. If it is absent at first, look again through the pregnancy. | AS23-405, AS23-413 |
+| 3 | Archive clip: left ventricle with bright endocardium; end-diastolic diameter and length labelled separately | Assess the left ventricle: its size, whether it forms the apex, hypertrophy, fibroelastosis and function. With severe dysfunction, aortic Doppler may not show how severe the stenosis is. | AS23-407, AS23-413 |
+| 4 | Archive clip: hypoplastic left heart on the four-chamber view; then the ascending aorta | Hypoplastic left heart: a small left ventricle with mitral and aortic stenosis or atresia. Check aortic valve patency, the size of the ascending aorta, and the direction of flow in the distal transverse arch. | AS23-231, AS23-232 |
+| 5 | Archive clip: pulsed-wave Doppler of a pulmonary vein, forward and reverse velocity-time integrals shaded and labelled | In hypoplastic left heart, measure the pulmonary venous forward-to-reverse velocity-time integral ratio at every study, the last near term. A ratio below 3 predicts inadequate left atrial egress. | AS23-221, AS23-220, AS23-222 |
+| 6 | Archive clip: colour Doppler of mitral regurgitation | Any degree of mitral regurgitation in the fetus is abnormal. When it is present, consider left ventricular outflow obstruction. | AS23-264, AS23-265 |
+| 7 | Archive clip: three-vessel-and-trachea view with a small transverse aorta beside the ductal arch | Coarctation is suspected with a right ventricle larger than the left, an ascending aorta smaller than the superior vena cava, and a small transverse arch and isthmus; isolated coarctation when the transverse aorta is smaller than the ductal arch. Prenatal diagnosis has substantial false positives and false negatives. | AS23-443, AS23-446, AS23-444 |
+| 8 | Text card: 'Stenosis suspected: serial studies. Semilunar stenosis present: ductal arch, aortic arch and atrial flow at every study' | From the time stenosis is suspected, follow serially. Once semilunar stenosis is present, document flow direction in the ductal and aortic arches and at the atrial septum at every study. | AS23-408, AS23-409, AS23-410 |
 
 Claims cited:
 
@@ -144,6 +144,7 @@ Claims cited:
 | AS23-221 | ai-cross-checked | The pulmonary venous forward-to-reverse velocity-time integral ratio is used to detect left atrial hypertension. | IV.C.i Single Ventricles and Assessment for Ductal Dependence, p. 704 |
 | AS23-220 | ai-cross-checked | In hypoplastic left heart syndrome, the pulmonary venous forward-to-reverse velocity-time integral ratio should be measured at every fetal echocardiogram, the last measurement near term. | IV.C.i Key Points, p. 704 |
 | AS23-222 | ai-cross-checked | In hypoplastic left heart syndrome, a pulmonary venous forward-to-reverse velocity-time integral ratio below 3 predicts inadequate left atrial egress and a greater likelihood of emergency atrial septoplasty in the newborn. | Table 13 (lesion-specific evaluation), HLHS row, p. 705 |
+| AS23-264 | ai-cross-checked | Isolated mitral dysplasia and mitral arcade cause significant mitral regurgitation; any degree of mitral regurgitation in the fetus is abnormal. | IV.C.ii Congenital Mitral Valve Abnormalities, p. 712 |
 | AS23-265 | ai-cross-checked | When mitral regurgitation is present, associated left ventricular outflow obstruction should be considered. | IV.C.ii Congenital Mitral Valve Abnormalities, p. 712 |
 | AS23-443 | ai-cross-checked | Coarctation is suggested by a right ventricle larger than the left, an ascending aorta smaller than the superior vena cava, and a small transverse arch and isthmus. | Table 13 (lesion-specific evaluation), p. 709 |
 | AS23-446 | ai-cross-checked | Isolated coarctation is suspected when the transverse aorta is smaller than the ductal arch. | Figure 30D caption, p. 718 |
@@ -159,11 +160,11 @@ Video: "The right heart: obstruction and regurgitation", 6 min
 
 | # | Shot | Narration | Claims |
 |---|---|---|---|
-| 1 | Archive clip: four-chamber view with a large right atrium and a small, thick right ventricle | Pulmonary stenosis or atresia with intact septum: a large right atrium, a small, hypertrophied right ventricle. Or the four chambers look normal, and colour flow in the ductus is reversed on the three-vessel view. | AS23-418 |
+| 1 | Archive clip: four-chamber view with a large right atrium and a small, thick right ventricle | In pulmonary stenosis, the right atrium may be enlarged and the right ventricle smaller than the left, hypertrophied, with reduced function. Or the four-chamber view may look normal, and reversed colour flow may be seen in the ductus or main pulmonary artery on the three-vessel view. | AS23-418 |
 | 2 | Archive clip: reversed colour flow in the ductus | Reversed ductal flow suggests the circulation depends on the duct. | AS23-420 |
 | 3 | Archive clip: low-velocity colour of the right ventricular wall, to-and-fro flow | With atresia or near-atresia and a small right ventricle, look for coronary fistulae: to-and-fro flow in the wall or septum on low-velocity colour. | AS23-421 |
 | 4 | Archive clip: Ebstein anomaly, displaced tricuspid valve on four-chamber and short-axis views | Ebstein anomaly or tricuspid dysplasia: the first clue is a large right atrium. Valve anatomy on the four-chamber and short-axis views clarifies it. | AS23-424, AS23-425 |
-| 5 | Archive clip: continuous-wave Doppler of the tricuspid jet; then the ductus | Doppler the regurgitant jet to exclude primary pulmonary obstruction and gauge right ventricular pressure. In severe disease the ventricle may not open the pulmonary valve, and ductal flow reverses. Record it serially. | AS23-427, AS23-428, AS23-429 |
+| 5 | Archive clips: pulsed-wave and continuous-wave Doppler of the tricuspid jet, each labelled; then the ductus | Use pulsed- and continuous-wave Doppler of the regurgitant jet to exclude primary pulmonary obstruction and gauge right ventricular systolic pressure. In severe tricuspid disease the ventricle may be unable to open the pulmonary valve. Structural or functional pulmonary atresia here always comes with retrograde ductal flow, which can appear at any point, so record ductal flow serially. | AS23-427, AS23-428, AS23-429 |
 | 6 | Diagram: a heart growing larger across three scans | Severe regurgitation is a volume load the fetus tolerates poorly. Cardiomegaly can progress to heart failure and hydrops. It may worsen with time, so follow it. | AS23-438, AS23-437, AS23-440 |
 | 7 | M-mode strip with an atrial ectopic beat marked | And check the rhythm. Atrial ectopy and supraventricular tachyarrhythmias are common. | AS23-434 |
 
@@ -192,13 +193,13 @@ Video: "Conotruncal lesions: when the four chambers look normal", 8 min
 | # | Shot | Narration | Claims |
 |---|---|---|---|
 | 1 | Split screen: normal four-chamber view / abnormal outflow view of the same case | Outflow lesions often leave the four-chamber view almost normal. Find them on the outflow, three-vessel and three-vessel-and-trachea views. | AS23-300 |
-| 2 | Diagram: cardiac axis with 30 and 60 degree lines | With normal four chambers, three clues: an axis below 30 or above 60 degrees, a left outflow view that is abnormal or cannot be obtained, and an abnormal three-vessel view. | AS23-352 |
-| 3 | Archive clip: ventricular septal defect with an overriding vessel | A septal defect with an overriding vessel has four possibilities: tetralogy, pulmonary atresia with septal defect, double-outlet right ventricle and common arterial trunk. | AS23-304 |
-| 4 | Archive clip: tetralogy, branch pulmonary arteries traced at their origins | In tetralogy, find and measure the branch pulmonary arteries at their origins, and the pulmonary annulus serially. Ductal flow direction at 28 weeks predicts the need for neonatal intervention. | AS23-311, AS23-315, AS23-316 |
-| 5 | Archive clip: parallel great arteries, the posterior vessel dividing | A posterior pulmonary artery from the left ventricle is seen in both D-transposition and corrected transposition. | AS23-328 |
-| 6 | Archive clip: sagittal view of the foramen ovale | In every fetus with D-transposition, assess the foramen ovale late in gestation, and plan delivery where the atrial communication can be enlarged. | AS23-330, AS23-329 |
+| 2 | Diagram: cardiac axis with 30 and 60 degree lines | With normal four chambers, any one of three clues can raise suspicion: an axis below 30 or above 60 degrees, a left outflow view that is abnormal or cannot be obtained, or an abnormal three-vessel view. | AS23-352 |
+| 3 | Archive clip: ventricular septal defect with an overriding vessel | A ventricular septal defect with an overriding great vessel has a differential diagnosis, including tetralogy, pulmonary atresia with septal defect, double-outlet right ventricle and common arterial trunk. | AS23-304 |
+| 4 | Archive clip: tetralogy, branch pulmonary arteries traced to their origins; then their size measured | In tetralogy, the branch pulmonary arteries must be identified at their origins. Measure the branch arteries, the pulmonary annulus serially, and the infundibulum. Ductal flow direction at 28 weeks predicts the need for neonatal intervention. | AS23-311, AS23-315, AS23-316 |
+| 5 | Archive clip: posterior great artery arising from the left ventricle, its ventricular origin labelled | A posterior pulmonary artery from the left ventricle is seen in both D-transposition and corrected transposition. | AS23-328 |
+| 6 | Archive clip: sagittal view of the foramen ovale | In every fetus with D-transposition, assess the patency of the foramen ovale late in gestation. Plan delivery where the atrial communication can be enlarged if shunting is inadequate. | AS23-330, AS23-329 |
 | 7 | Archive clip: corrected transposition with tricuspid regurgitation; then an M-mode strip | In corrected transposition, watch the tricuspid valve and the rhythm. Heart block can arise before birth. Offer serial studies. | AS23-354, AS23-338, AS23-339 |
-| 8 | Archive clip: common arterial trunk with truncal regurgitation; then the arch and thymus | In common arterial trunk, valve regurgitation can affect survival in utero. With a right arch, the risk of 22q11 deletion is above 50%, so image the arch and the thymus. | AS23-347, AS23-350, AS23-313 |
+| 8 | Archive clip: common arterial trunk with truncal regurgitation; then the arch and thymus | In common arterial trunk, significant truncal valve regurgitation can affect survival in utero. ASE 2023 puts the risk of 22q11 deletion above 50% with a right arch, so image the arch and the thymus. | AS23-347, AS23-350, AS23-313 |
 
 Claims cited:
 
@@ -229,11 +230,11 @@ Video: "Arches and the duct: V, U and the four warning signs", 5 min
 |---|---|---|---|
 | 1 | Archive clip: normal three-vessel-and-trachea view, the V outlined | Normally two arches of similar size form a V to the left of the trachea. | AS23-500 |
 | 2 | Diagram: four small panels, one per warning sign | Four signs need a closer look: a size mismatch between the arches, abnormal flow, a U shape, or the superior vena cava separated from the trachea. | AS23-502 |
-| 3 | Archive clip: U shape around trachea and oesophagus; colour showing two arches | A U around the trachea and oesophagus means a ring. Exclude aberrant subclavian arteries and a double arch, where colour shows two arches encircling them. | AS23-503, AS23-504, AS23-508 |
+| 3 | Archive clip: U shape around trachea and oesophagus; colour showing two arches | A U around the trachea and oesophagus raises suspicion of a vascular ring. Exclude aberrant subclavian arteries and a double arch, in which colour shows two arches encircling them. | AS23-503, AS23-504, AS23-508 |
 | 4 | Text card: 'Ring: think of the airway' | A vascular ring raises the risk of tracheal anomalies, including complete tracheal rings. | AS23-505 |
 | 5 | Archive clip: colour Doppler of an aberrant right subclavian artery behind the oesophagus | An aberrant right subclavian artery runs behind the oesophagus and shows more clearly with colour. Look for it, especially when the side of the arch is abnormal. | AS23-509, AS23-511 |
-| 6 | Archive clip: tortuous, pulsatile duct late in pregnancy, measured at its widest | Late in pregnancy, a tortuous, pulsatile duct is an aneurysm, seen at 35-40 weeks in 1%-2% of fetuses. It mostly closes and is generally a normal variant, but it is associated with connective tissue disorders. | AS23-512, AS23-514, AS23-513 |
-| 7 | Presenter to camera | Ductal constriction is associated with anti-inflammatory drugs and certain foods or herbal teas. It can lead to right heart failure and hydrops. | AS23-515, AS23-516 |
+| 6 | Archive clip: tortuous, pulsatile duct late in pregnancy, measured at its widest | Late in pregnancy, a pulsatile, tortuous duct is a feature of ductal aneurysm. ASE 2023 reports it at 35-40 weeks in 1%-2% of fetuses. It mostly closes spontaneously and is generally a normal variant, but it is associated with connective tissue disorders. | AS23-512, AS23-514, AS23-513 |
+| 7 | Presenter to camera | Ductal constriction is associated with non-steroidal anti-inflammatory drugs and certain foods or herbal teas. Isolated constriction can lead to right heart failure and hydrops. | AS23-515, AS23-516 |
 
 Claims cited:
 
@@ -260,13 +261,13 @@ Video: "One ventricle: the complete examination", 6 min
 
 | # | Shot | Narration | Claims |
 |---|---|---|---|
-| 1 | Archive clip: axial chest view without two symmetric ventricles | Single ventricle is usually caught at screening, because the four-chamber view clearly lacks two symmetric ventricles. | AS23-200, AS23-225 |
-| 2 | Text card with the two incidence figures | Hypoplastic left heart is the most common form, at 0.26 per 1,000 live births. Hypoplastic right heart occurs in 0.22 per 1,000. | AS23-203, AS23-204 |
-| 3 | Diagram: three staged operations ending in a Fontan connection | Treatment is a series of palliative operations ending in a Fontan connection. Before any prognosis, do a complete, segmental echocardiogram. | AS23-202, AS23-216, AS23-206 |
-| 4 | Archive clips: bilateral superior venae cavae; pulmonary veins in colour | Look at the veins: an interrupted inferior vena cava, bilateral superior venae cavae, and the pulmonary venous connections, which change the surgery and the outcome. | AS23-207, AS23-208 |
+| 1 | Archive clip: axial chest view without two symmetric ventricles | Single ventricle is often detected at routine screening because the four-chamber view is abnormal, and most cases are diagnosed before birth. Suspect single ventricle or ventricular disproportion when the axial chest view clearly lacks two symmetric ventricles. | AS23-200, AS23-225 |
+| 2 | Text card labelled 'ASE 2023' with the two incidence figures | ASE 2023 gives hypoplastic left heart, the most common form, at 0.26 per 1,000 live births, and hypoplastic right heart at 0.22 per 1,000 live births. | AS23-203, AS23-204 |
+| 3 | Diagram: staged operations, unnumbered, ending in a Fontan connection | Treatment is a series of palliative operations ending in a Fontan connection. Before any prognosis, do a complete, segmental echocardiogram. | AS23-202, AS23-216, AS23-206 |
+| 4 | Archive clips: bilateral superior venae cavae; pulmonary veins in colour | Look at the veins: an interrupted inferior vena cava and bilateral superior venae cavae. Assess the pulmonary venous connections, because anomalous drainage affects the surgical approach and outcome. | AS23-207, AS23-208 |
 | 5 | Archive clip: colour Doppler of atrioventricular valve regurgitation | Measure the valves and look for regurgitation. Significant regurgitation can affect fetal well-being and the outcome of surgery. | AS23-209, AS23-219, AS23-210 |
 | 6 | Archive clip: retrograde flow in the arch | Retrograde flow in the aortic or ductal arch is perhaps the most powerful sign that prostaglandin will be needed after birth. | AS23-213 |
-| 7 | M-mode strip of a slow ventricular rate | Bradyarrhythmia with left atrial isomerism and discordant connections carries a poor prognosis and a high risk of death in utero. | AS23-214 |
+| 7 | M-mode strip of a slow ventricular rate labelled 'rhythm component', beside a text card: left atrial isomerism and atrioventricular discordance | Bradyarrhythmia together with left atrial isomerism and discordant atrioventricular connections carries a poor prognosis and a high risk of death in utero. | AS23-214 |
 
 Claims cited:
 
@@ -294,11 +295,11 @@ Video: "Tumours, a weak ventricle and heart failure", 4 min
 
 | # | Shot | Narration | Claims |
 |---|---|---|---|
-| 1 | Archive clip: an echogenic mass in a ventricle | A cardiac tumour matters through what it does to filling, function and rhythm. | AS23-521 |
-| 2 | Text card: 'A usual pattern, not a promise' | Rhabdomyomas usually grow in the mid-trimester and regress after 32 weeks. That is a usual pattern, not a promise for one fetus. | AS23-522 |
+| 1 | Archive clip: one example of a cardiac mass, labelled 'one example' | The effect of a cardiac tumour depends on its type, and on how it affects filling, function and rhythm. | AS23-521 |
+| 2 | Text card: 'A usual pattern, not a promise' | ASE 2023 describes rhabdomyomas evolving in the mid-trimester and regressing after 32 weeks. That is a usual pattern, not a promise for one fetus. | AS23-522 |
 | 3 | Text card labelled 'AHA 2014' | AHA 2014 advises genetic testing when a tumour is found in mid or late gestation, and reported tuberous sclerosis in over 60%. That is a 2014 figure, not a probability for every tumour. | AH14-111 |
 | 4 | Diagram: four routes to a weak ventricle | A weak ventricle can come from myocardial disease, structural disease with volume load, obstruction of both outflows, or arrhythmia. | AS23-523 |
-| 5 | Diagram: the same routes leading on to heart failure, with compression added | Heart failure follows when the ventricle cannot redistribute preload, with volume or pressure overload, arrhythmia, or compression of the heart. | AS23-524 |
+| 5 | Diagram: separate possible routes to heart failure, not joined to the previous panel | Heart failure can come by several routes: ventricular dysfunction with inadequate preload redistribution, volume or pressure overload, arrhythmia, or compression of the heart. | AS23-524 |
 
 Claims cited:
 
@@ -318,10 +319,10 @@ Video: "Function: the first look", 4 min
 | # | Shot | Narration | Claims |
 |---|---|---|---|
 | 1 | Presenter to camera | Every fetal echocardiogram includes a qualitative look at systolic and diastolic function. Quantify it when there is concern. | AS23-087, AS23-088 |
-| 2 | Archive clip: sweep through chest and abdomen looking for fluid | First, look for fluid: around the heart, in the chest and in the abdomen. A thin rim of pericardial fluid, 2 mm or less at end-systole, is common and normal. | AS23-118, IS23-027 |
+| 2 | Separate cropped views: heart, chest, upper abdomen (ending above the pelvis) | First, look for fluid around the heart, in the pleural spaces and in the abdomen. In the second and third trimesters, a small rim of pericardial fluid, 2 mm or less at end-systole, is common and normal. | AS23-118, IS23-027 |
 | 3 | Archive clip: colour Doppler with atrioventricular valve regurgitation | Regurgitation through an atrioventricular valve may point to systolic dysfunction. | AS23-090 |
-| 4 | Pulsed-wave inflow: two waves, then a single fused wave | As diastolic function worsens, filling time shortens, until only a single inflow wave is left. | AS23-091 |
-| 5 | Archive clips: umbilical artery and middle cerebral artery Doppler | In a compromised fetus, add umbilical and middle cerebral artery Doppler, at the obstetric or the cardiac study. | AS23-095 |
+| 4 | Pulsed-wave inflow: two waves, then a single inflow wave (no mechanism labelled) | As diastolic function worsens, the part of the cycle spent filling may shorten, until only a single inflow wave is seen. | AS23-091 |
+| 5 | Archive clips: umbilical artery and middle cerebral artery Doppler | A comprehensive assessment of a compromised fetus includes pulsed-wave Doppler of the umbilical and middle cerebral arteries, at the obstetric or the cardiac study. | AS23-095 |
 
 Claims cited:
 
@@ -342,10 +343,10 @@ Video: "Twin-twin transfusion: the heart", 4 min
 
 | # | Shot | Narration | Claims |
 |---|---|---|---|
-| 1 | Text card labelled 'AHA 2014, historical estimates' | AHA 2014 reported twin-twin transfusion in about 10% to 20% of monochorionic twin pregnancies, and untreated mortality approaching 90% to 100%. These are historical figures, not today's counselling figures. | AH14-215 |
-| 2 | Archive clip: recipient twin heart, enlarged with regurgitation | The recipient's heart often shows dysfunction, enlarged chambers, hypertrophy and valve regurgitation. Right outflow problems can develop and may persist after laser. | AH14-216 |
-| 3 | Text card: Quintero stages beside the proposed cardiac scores | Quintero staging, the system most used, has no cardiac findings. Cardiac scores have been proposed, but whether cardiac findings predict outcome is controversial. | AH14-217, AH14-219 |
-| 4 | Presenter to camera | So fetal echocardiography belongs in the assessment. AHA 2014 suggested considering a study 24 to 48 hours after laser. Confirm that against the current fetal therapy protocol. | AH14-218, AH14-220 |
+| 1 | Text card labelled 'AHA 2014, historical estimates' | AHA 2014 reported twin-twin transfusion in about 10% to 20% of monochorionic twin pregnancies, and untreated fetal mortality approaching 90% to 100%. These are historical figures, not today's counselling figures. | AH14-215 |
+| 2 | Archive clip: recipient twin heart, enlarged with regurgitation | The recipient's heart often shows dysfunction, enlarged chambers, hypertrophy and atrioventricular valve regurgitation. Right outflow problems can develop and may persist after laser. | AH14-216 |
+| 3 | Text card with names only: Quintero, Cincinnati, CHOP; 'Quintero: no cardiac findings' | Quintero staging, the system most used, has no cardiac findings. Cardiac scores have been proposed, but whether cardiac findings predict outcome is controversial. | AH14-217, AH14-219 |
+| 4 | Presenter to camera | So fetal echocardiography belongs in the assessment. AHA 2014 suggested considering a study 24 to 48 hours after laser for surviving twins. Confirm that against the current fetal therapy protocol. | AH14-218, AH14-220 |
 
 Claims cited:
 
@@ -366,11 +367,11 @@ Video: "Mother's health and medicines: who to refer", 4 min
 | # | Shot | Narration | Claims |
 |---|---|---|---|
 | 1 | Presenter to camera | This video follows the AHA 2014 US recommendations on who to refer. It does not tell you whether to stop or change any medicine. | framing |
-| 2 | Text card: 'Referral indicated (Class I)', items appearing one by one | Referral is indicated for pregestational or first-trimester diabetes, uncontrolled phenylketonuria, SSA or SSB antibodies with a previously affected child, retinoic acid, anti-inflammatory drugs in the third trimester, first-trimester rubella, and infection with suspected myocarditis. | AH14-001 |
+| 2 | Text card: 'Referral indicated (Class I)', items appearing one by one | Referral is indicated for pregestational diabetes or diabetes diagnosed in the first trimester, uncontrolled phenylketonuria, SSA or SSB antibodies with a previously affected child, retinoic acid, non-steroidal anti-inflammatory drugs (NSAIDs) in the third trimester, first-trimester rubella, and infection with suspected fetal myocarditis. | AH14-001 |
 | 3 | Text card: 'Reasonable (Class IIa)' | Referral is reasonable for SSA or SSB antibodies without an affected child, ACE inhibitors, and pregnancy by assisted reproduction. | AH14-003 |
-| 4 | Text card: 'May be considered (Class IIb)' | It may be considered for anticonvulsants, lithium, vitamin A, paroxetine alone among the SSRIs, and anti-inflammatory drugs in the first or second trimester. | AH14-004 |
+| 4 | Text card: 'May be considered (Class IIb)' | It may be considered for anticonvulsants, lithium, vitamin A, paroxetine alone among the SSRIs, and NSAIDs in the first or second trimester. | AH14-004 |
 | 5 | Text card: 'Not indicated (Class III)' | It is not indicated for gestational diabetes with HbA1c below 6%, SSRIs other than paroxetine, or infection other than rubella with seroconversion only. | AH14-005 |
-| 6 | Text card: the two diabetes rows side by side | Note the overlap: diabetes found in the first trimester is Class I, while gestational diabetes with HbA1c below 6% is Class III. The statement does not say how to read a case that fits both. | AH14-001, AH14-005 |
+| 6 | Text card: the two diabetes rows side by side | Note the overlap: diabetes diagnosed in the first trimester is Class I, while gestational diabetes with HbA1c below 6% is Class III. The statement does not say how to read a case that fits both. | AH14-001, AH14-005 |
 
 Claims cited:
 
@@ -388,9 +389,9 @@ Video: "The heart and the rest of the fetus", 3 min
 
 | # | Shot | Narration | Claims |
 |---|---|---|---|
-| 1 | Text card labelled 'Series summarised in AHA 2014' | Extracardiac anomalies occur in up to 20% of infants with heart disease, and figures as high as 50% to 70% are reported in fetuses. These are upper-end series figures, not a rate for any one fetus. | AH14-114 |
-| 2 | Two columns: 'often with other anomalies' / 'more often isolated' | Septal defects and tricuspid atresia often come with other anomalies. D-transposition and pulmonary atresia with intact septum are more often isolated, but that does not exclude other anomalies. | AH14-115 |
-| 3 | Archive clip: slow sweep from head to feet of a normal fetus (no view that could show fetal sex) | So every fetus with heart disease needs a detailed survey of all fetal anatomy by an expert operator, and a repeat look may be needed, because some anomalies only show later. | AH14-116 |
+| 1 | Text card labelled 'Series summarised in AHA 2014' | In the series summarised by AHA 2014, extracardiac anomalies occur in up to 20% of infants with heart disease, and figures as high as 50% to 70% are reported in fetuses. These are upper-end figures, not a rate for any one fetus. | AH14-114 |
+| 2 | Two columns: 'often with other anomalies' / 'more often isolated' | Ventricular septal defect and tricuspid atresia often come with other anomalies. D-transposition and pulmonary atresia with intact septum are more often isolated, but associated anomalies remain possible. | AH14-115 |
+| 3 | Labelled anatomy diagram of the fetal survey (no scan footage) | A detailed survey of all fetal anatomy by an expert operator is recommended for every fetus with heart disease. Repeat assessment may be appropriate, because some anomalies may only become detectable later. | AH14-116 |
 
 Claims cited:
 
@@ -407,7 +408,7 @@ Video: "Counselling after a heart diagnosis", 5 min
 
 | # | Shot | Narration | Claims |
 |---|---|---|---|
-| 1 | Presenter to camera (no patient, no role play) | A referral for fetal echocardiography raises maternal anxiety, and more so when heart disease is found. Distress is greater after a prenatal diagnosis than after a postnatal one. | AH14-130 |
+| 1 | Presenter to camera (no patient, no role play) | Referral for fetal echocardiography is associated with higher maternal anxiety, which rises further when heart disease is found. Distress is greater after a prenatal diagnosis than after a postnatal one. | AH14-130 |
 | 2 | Text card: 'Limits of the scan' | Explain the limits of the examination: maternal habitus, fetal position and gestational age. | AH14-123 |
 | 3 | Text card: 'Natural history, prognosis, genes' | Cover the natural history, the prognosis and the genetic associations, and help relieve parental guilt. | AH14-124 |
 | 4 | Text card: 'Current, with caveats' | On long-term outcome, give current information, and say plainly what is not known. | AH14-125 |
@@ -435,12 +436,12 @@ Video: "Planning the next scan", 5 min
 
 | # | Shot | Narration | Claims |
 |---|---|---|---|
-| 1 | Timeline graphic from the first study to term | Some heart disease evolves before birth. An abnormal heart is usually reassessed every 2-8 weeks until about 34-36 weeks, the interval guided by the lesion and the concern. | AS23-035 |
+| 1 | Timeline graphic from the first study to term | An abnormal fetal heart is usually reassessed every 2-8 weeks until about 34-36 weeks. The interval is guided by the lesion and the clinical concerns. | AS23-035 |
 | 2 | Timeline graphic, the near-term scan highlighted | Near term, aim at the findings that could change care immediately after birth. | AS23-036 |
 | 3 | Presenter to camera | A normal mid-trimester study generally needs no follow-up. If a progressive lesion is still a concern, repeat at intervals of up to 2-4 weeks. | AS23-037, AS23-038 |
-| 4 | The guideline's risk groups shown as headings only | The guideline groups lesions by risk. Its intervals are suggestions; the cardiology and obstetric providers decide. | AS23-605 |
-| 5 | Archive clips: arch colour flow, then atrial septum colour flow | With valve stenosis, record flow direction in the ductus, the arch and the atrial septum at every study. | AS23-409, AS23-410 |
-| 6 | Three text cards in turn: HLHS, D-transposition, tetralogy | Hypoplastic left heart: the pulmonary venous ratio at every study, the last near term. D-transposition: the foramen ovale late in gestation. Tetralogy: ductal flow direction at 28 weeks. | AS23-220, AS23-330, AS23-316 |
+| 4 | Text card: 'Suggested intervals; the cardiology and obstetric teams decide' | The guideline's follow-up table gives suggested intervals. They are suggestions; the cardiology and obstetric providers decide. | AS23-605 |
+| 5 | Archive clips: arch colour flow, then atrial septum colour flow | With semilunar valve stenosis, record flow direction in the ductal and aortic arches and at the atrial septum at every study. | AS23-409, AS23-410 |
+| 6 | Three text cards in turn: HLHS, D-transposition, tetralogy | Hypoplastic left heart: the pulmonary venous forward-to-reverse velocity-time integral ratio at every study, the last near term. D-transposition: the patency of the foramen ovale assessed late in gestation. Tetralogy: ductal flow direction at 28 weeks predicts the need for neonatal intervention. | AS23-220, AS23-330, AS23-316 |
 | 7 | Presenter to camera | Then maternal, fetal and neonatal teams plan together. A coordinated perinatal plan has the greatest potential to influence outcome. | AS23-600, AS23-604 |
 
 Claims cited:
@@ -467,13 +468,13 @@ Video: "Planning the delivery", 7 min
 
 | # | Shot | Narration | Claims |
 |---|---|---|---|
-| 1 | Presenter to camera | Prenatal diagnosis of critical heart disease affects illness in the newborn, and survival to a lesser extent. A coordinated perinatal plan has the greatest potential to influence outcome. | AH14-300, AS23-604 |
+| 1 | Presenter to camera | Prenatal diagnosis of critical heart disease affects illness in the newborn, and survival to a lesser extent; studies showing improved survival are sparse. A coordinated perinatal plan has the greatest potential to influence outcome. | AH14-300, AS23-604 |
 | 2 | Text card labelled 'AHA 2014: a historical US framework' | AHA 2014 set out levels of care. It is a historical US framework, to be reviewed against newer evidence and Indian services. Many newborns with heart disease need no specialised delivery room care. | AH14-307, AH14-317 |
-| 3 | Text card: 'Where' | Ductal-dependent lesions need prostaglandin soon after birth: deliver where there is a neonatologist and access to paediatric cardiology. | AH14-310 |
-| 4 | Text card: 'When' | Elective induction before 39 weeks is not recommended, unless there are obstetric, logistic or fetal well-being reasons. | AH14-304 |
-| 5 | Text card: 'Specialised delivery room care recommended (Class I)' | Specialised delivery room care is recommended for D-transposition, and for sustained or uncontrolled tachyarrhythmia with heart failure or hydrops. | AH14-024 |
-| 6 | Archive clip: atrial septum in D-transposition | In D-transposition, reported signs of a restrictive atrial septum call for planned urgent balloon atrial septostomy, on site if possible, and prostaglandin. | AH14-325, AH14-313 |
-| 7 | Archive clip: pulmonary vein Doppler in hypoplastic left heart | In hypoplastic left heart with a restrictive septum, a forward-to-reverse ratio below 3, or no response to maternal hyperoxygenation, should lead to a plan for urgent left atrial decompression. | AH14-312 |
+| 3 | Text card: 'Where (AHA 2014)' | What the 2014 US statement recommended: ductal-dependent lesions need a prostaglandin infusion soon after birth, so delivery at a centre with a neonatologist and access to paediatric cardiology. | AH14-310 |
+| 4 | Text card: 'When (AHA 2014)' | AHA 2014 did not recommend elective induction before 39 weeks, unless there are obstetric, logistic or fetal well-being reasons. | AH14-304 |
+| 5 | Text card: 'AHA 2014, Class I: specialised delivery room care' | AHA 2014 recommended planning specialised delivery room care for D-transposition, and for sustained or uncontrolled tachyarrhythmia with heart failure or hydrops. | AH14-024 |
+| 6 | Archive clip: atrial septum in D-transposition | In D-transposition, foramen ovale findings reported to predict restriction call for planned urgent balloon atrial septostomy, on site if possible, and prostaglandin E1. | AH14-325, AH14-313 |
+| 7 | Archive clip: pulmonary vein Doppler in hypoplastic left heart | AHA 2014: in hypoplastic left heart with a restrictive or intact atrial septum, a pulmonary venous forward-to-reverse velocity-time integral ratio below 3, or no change in branch pulmonary artery pulsatility with third-trimester maternal hyperoxygenation, should lead to a plan for possible urgent decompression of the left atrium. | AH14-312 |
 | 8 | Presenter to camera | Class III for most ductal-dependent lesions is about a specialist team in the delivery room. It does not mean no plan. | AH14-027, AH14-319 |
 
 Claims cited:
@@ -500,14 +501,14 @@ Video: "Fetal cardiac intervention: the idea and its limits", 5 min
 
 | # | Shot | Narration | Claims |
 |---|---|---|---|
-| 1 | Diagram: a lesion worsening along a pregnancy timeline, with a shaded window | Some lesions progress before birth, and there may be a limited window when their effects can still be reversed. | AH14-201 |
+| 1 | Diagram: a lesion worsening along a pregnancy timeline, with a shaded window | Some lesions progress before birth, and there may be a limited window when their effects on growth and function can still be reversed. | AH14-201 |
 | 2 | Text card: 'Technical success is not clinical success' | Technical success does not always mean clinical success after birth. In 2014 there were no randomised trials of fetal cardiac therapy. | AH14-202, AH14-131 |
-| 3 | Archive clips: retrograde arch flow; short single mitral inflow | Aortic stenosis evolving into hypoplastic left heart shows retrograde arch flow, severe left ventricular dysfunction, a short single mitral inflow, and left-to-right flow at the foramen ovale. | AH14-204 |
-| 4 | Checklist graphic of the three candidate criteria | Candidates need stenosis, not atresia, with forward flow; little or no obstruction below the valve; and strong evidence of an evolving hypoplastic left heart. | AH14-205 |
+| 3 | Archive clips: retrograde arch flow; short single mitral inflow | Signs that aortic stenosis is evolving into hypoplastic left heart include retrograde transverse arch flow, severe left ventricular dysfunction, a short monophasic mitral inflow, and left-to-right flow at the foramen ovale. | AH14-204 |
+| 4 | Checklist graphic: 'AHA 2014 criteria for fetal aortic valvuloplasty' | Candidates for aortic valvuloplasty need stenosis, not atresia, with forward flow; little or no obstruction below the valve; and strong evidence of evolving hypoplastic left heart. | AH14-205 |
 | 5 | Text card labelled 'One series, AHA 2014' | In one series of 70 fetuses, valvuloplasty was technically successful in 52, or 74%. That is one historical series, not a current success rate. | AH14-206 |
-| 6 | Archive clip: pulmonary vein Doppler with marked reversal | In hypoplastic left heart with a restrictive septum, more venous flow reversal and less response to maternal hyperoxygenation mark important restriction. In 2014 the best procedure and timing were unresolved. | AH14-210, AH14-211 |
-| 7 | Presenter to camera | In pulmonary atresia with intact septum, intervention is controversial, for a small subset only. | AH14-213 |
-| 8 | Presenter to camera | Families considering valvuloplasty need extensive counselling on the risks to mother and fetus, the expected course with standard care, and the lack of long-term data. | AH14-207 |
+| 6 | Archive clip: pulmonary vein Doppler with marked reversal | In hypoplastic left heart with a restrictive septum, greater reversal of pulmonary venous flow during atrial contraction, and reduced pulmonary vasoreactivity to maternal hyperoxygenation, indicate important atrial restriction. In 2014 the best procedure and timing were unresolved. | AH14-210, AH14-211 |
+| 7 | Presenter to camera | In pulmonary atresia with intact septum, AHA 2014 called fetal intervention controversial, to be considered only in a small subset. | AH14-213 |
+| 8 | Presenter to camera | Families considering fetal aortic valvuloplasty need extensive counselling on the risks to mother and fetus and the expected course compared with standard care. AHA 2014 noted the lack of long-term outcome data. | AH14-207 |
 
 Claims cited:
 

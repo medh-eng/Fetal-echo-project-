@@ -8,9 +8,9 @@ claims:
   statement: Congenital heart disease has an estimated incidence of 6 per 1000 live births for moderate to severe forms.
   source: AIUM-2020-FETALECHO
   locator: p. E5, Introduction
-  status: ai-extracted
+  status: ai-cross-checked
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
-  checked_by: null
+  checked_by: "ChatGPT (GPT-6, 2026-11-28, tasks M and N)"
   verified_by: null
   note: null
 - id: AI20-002
@@ -18,9 +18,9 @@ claims:
     to keep the ductus arteriosus open.
   source: AIUM-2020-FETALECHO
   locator: p. E5, Introduction
-  status: ai-extracted
+  status: ai-cross-checked
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
-  checked_by: null
+  checked_by: "ChatGPT (GPT-6, 2026-11-28, tasks M and N)"
   verified_by: null
   note: null
 - id: AI20-003
@@ -28,9 +28,9 @@ claims:
     exposure settings that give the needed diagnostic information.
   source: AIUM-2020-FETALECHO
   locator: p. E5, Introduction; p. E13, Fetal Safety
-  status: ai-extracted
+  status: ai-cross-checked
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
-  checked_by: null
+  checked_by: "ChatGPT (GPT-6, 2026-11-28, tasks M and N)"
   verified_by: null
   note: null
 - id: AI20-004
@@ -38,39 +38,38 @@ claims:
     most clinically significant congenital heart disease.
   source: AIUM-2020-FETALECHO
   locator: p. E5, Introduction
-  status: ai-extracted
+  status: ai-cross-checked
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
-  checked_by: null
+  checked_by: "ChatGPT (GPT-6, 2026-11-28, tasks M and N)"
   verified_by: null
   note: null
 - id: AI20-005
   statement: The parameter is not meant to set a legal standard of care, and deviations may occur depending on the clinical situation.
   source: AIUM-2020-FETALECHO
   locator: p. E5, Introduction
-  status: ai-extracted
+  status: ai-cross-checked
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
-  checked_by: null
+  checked_by: "ChatGPT (GPT-6, 2026-11-28, tasks M and N)"
   verified_by: null
   note: null
 - id: AI20-006
-  statement: Physicians who perform or interpret the examination should meet the AIUM training guidelines, and sonographers should
-    be appropriately credentialed; this is a US accreditation requirement.
+  statement: "Physicians who perform or interpret the examination should meet the AIUM training guidelines, and sonographers should be appropriately credentialed, as set out in AIUM accreditation policies. The parameter notes that personnel recommendations may vary between the sponsoring organisations."
   source: AIUM-2020-FETALECHO
   locator: p. E6, Qualifications and Responsibilities of Personnel
   status: ai-extracted
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
   checked_by: null
   verified_by: null
-  note: null
+  note: "DISPUTE (ChatGPT (GPT-6, 2026-11-28, tasks M and N)): DISTORTED. E6, personnel, uses should for physician training and sonographer credentials under AIUM accreditation policies. E5 says personnel recommendations may vary between organisations. Calling these a US accreditation requirement without specifying AIUM overstates their force and scope. REWORDED 29 Nov 2026 by Claude (Sonnet 5.5) to the finding above. The PDF was not available in this session, so the new wording follows the checker's description of the page, not a fresh reading. Still ai-extracted: needs a re-check against E-pages by a non-Claude model (task Q)."
 - id: AI20-010
   statement: Most congenital heart disease occurs without known maternal or fetal risk factors and is often first suspected on
     an anatomic ultrasound survey. A fetus with a suspected abnormal heart on a basic or detailed anatomic scan should
     be referred for fetal echocardiography, because the risk of significant disease is high.
   source: AIUM-2020-FETALECHO
   locator: p. E6, Indications
-  status: ai-extracted
+  status: ai-cross-checked
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
-  checked_by: null
+  checked_by: "ChatGPT (GPT-6, 2026-11-28, tasks M and N)"
   verified_by: null
   note: null
 - id: AI20-011
@@ -79,9 +78,9 @@ claims:
     resources, clinical setting, examiner availability and the screening result.
   source: AIUM-2020-FETALECHO
   locator: p. E6, Indications
-  status: ai-extracted
+  status: ai-cross-checked
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
-  checked_by: null
+  checked_by: "ChatGPT (GPT-6, 2026-11-28, tasks M and N)"
   verified_by: null
   note: null
 - id: AI20-012
@@ -89,9 +88,9 @@ claims:
     estimates.
   source: AIUM-2020-FETALECHO
   locator: p. E6, Indications
-  status: ai-extracted
+  status: ai-cross-checked
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
-  checked_by: null
+  checked_by: "ChatGPT (GPT-6, 2026-11-28, tasks M and N)"
   verified_by: null
   note: null
 - id: AI20-013
@@ -102,22 +101,20 @@ claims:
     age; chromosomal abnormality on invasive testing or cell-free fetal DNA screening; monochorionic twinning.'
   source: AIUM-2020-FETALECHO
   locator: p. E6, Fetal Factors
-  status: ai-extracted
+  status: ai-cross-checked
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
-  checked_by: null
+  checked_by: "ChatGPT (GPT-6, 2026-11-28, tasks M and N)"
   verified_by: null
   note: null
 - id: AI20-014
-  statement: 'Fetal factors for which fetal echocardiography may be considered: a systemic venous anomaly (for example a persistent
-    right umbilical vein, left superior vena cava or absent ductus venosus), and nuchal translucency between 3.0 and
-    3.4 mm.'
+  statement: "Fetal factors for which fetal echocardiography may be considered: a systemic venous anomaly (for example a persistent right umbilical vein, left superior vena cava or absent ductus venosus), and a nuchal translucency that is above normal and between 3.0 and 3.4 mm."
   source: AIUM-2020-FETALECHO
   locator: p. E6, Fetal Factors
   status: ai-extracted
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
   checked_by: null
   verified_by: null
-  note: null
+  note: "DISPUTE (ChatGPT (GPT-6, 2026-11-28, tasks M and N)): DISTORTED. E6, fetal factors, discretionary list. The venous examples and 3.0–3.4 mm interval match. For NT the source specifies an above-normal measurement in this range. Retain that qualifier and the may-be-considered category. REWORDED 29 Nov 2026 by Claude (Sonnet 5.5) to the finding above. The PDF was not available in this session, so the new wording follows the checker's description of the page, not a fresh reading. Still ai-extracted: needs a re-check against E-pages by a non-Claude model (task Q)."
 - id: AI20-015
   statement: 'Maternal or familial factors for which fetal echocardiography is indicated: pregestational diabetes regardless
     of haemoglobin A1c; gestational diabetes diagnosed in the first or early second trimester; in vitro fertilisation
@@ -127,23 +124,20 @@ claims:
     with a Mendelian disease and childhood cardiac manifestations; retinoid exposure; first-trimester rubella infection.'
   source: AIUM-2020-FETALECHO
   locator: pp. E6-E7, Maternal or Familial Disease or Maternal Environmental Exposure
-  status: ai-extracted
+  status: ai-cross-checked
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
-  checked_by: null
+  checked_by: "ChatGPT (GPT-6, 2026-11-28, tasks M and N)"
   verified_by: null
   note: null
 - id: AI20-016
-  statement: 'Maternal or familial factors for which fetal echocardiography may be considered: selected teratogen exposure (for
-    example paroxetine, carbamazepine or lithium); antihypertensive medication limited to angiotensin-converting enzyme
-    inhibitors; anti-SSA positivity without a prior affected fetus; a second-degree relative with congenital heart
-    disease.'
+  statement: "Maternal or familial factors for which fetal echocardiography may be considered: selected teratogen exposure (for example paroxetine, carbamazepine or lithium); antihypertensive medication limited to angiotensin-converting enzyme inhibitors; maternal autoimmune disease with anti-SSA positivity and no previously affected fetus; a second-degree relative with congenital heart disease."
   source: AIUM-2020-FETALECHO
   locator: p. E7, Maternal or Familial Disease or Maternal Environmental Exposure
   status: ai-extracted
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
   checked_by: null
   verified_by: null
-  note: null
+  note: "DISPUTE (ChatGPT (GPT-6, 2026-11-28, tasks M and N)): DISTORTED. E7, maternal or familial factors. The discretionary category, selected agents, ACE-inhibitor restriction and second-degree history match. The antibody entry specifies maternal autoimmune disease with anti-SSA positivity and no previously affected fetus. The claim extends it to antibody positivity alone. REWORDED 29 Nov 2026 by Claude (Sonnet 5.5) to the finding above. The PDF was not available in this session, so the new wording follows the checker's description of the page, not a fresh reading. Still ai-extracted: needs a re-check against E-pages by a non-Claude model (task Q)."
 - id: AI20-017
   statement: 'Data are limited for fetal echocardiography in these isolated conditions: obesity (body mass index 30 kg/m2 or
     more); SSRI exposure other than paroxetine; a noncardiac soft marker for aneuploidy without karyotype information;
@@ -152,9 +146,9 @@ claims:
     suspected.'
   source: AIUM-2020-FETALECHO
   locator: p. E7, Other Considerations
-  status: ai-extracted
+  status: ai-cross-checked
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
-  checked_by: null
+  checked_by: "ChatGPT (GPT-6, 2026-11-28, tasks M and N)"
   verified_by: null
   note: null
 - id: AI20-018
@@ -165,9 +159,9 @@ claims:
     second degree.'
   source: AIUM-2020-FETALECHO
   locator: p. E7, Other Considerations
-  status: ai-extracted
+  status: ai-cross-checked
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
-  checked_by: null
+  checked_by: "ChatGPT (GPT-6, 2026-11-28, tasks M and N)"
   verified_by: null
   note: null
 - id: AI20-020
@@ -176,9 +170,9 @@ claims:
     in pregnancy, including at the nuchal translucency scan.
   source: AIUM-2020-FETALECHO
   locator: p. E7, Technical Considerations
-  status: ai-extracted
+  status: ai-cross-checked
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
-  checked_by: null
+  checked_by: "ChatGPT (GPT-6, 2026-11-28, tasks M and N)"
   verified_by: null
   note: null
 - id: AI20-021
@@ -186,9 +180,9 @@ claims:
     and posterior acoustic shadowing, especially in the third trimester.
   source: AIUM-2020-FETALECHO
   locator: p. E7, Technical Considerations
-  status: ai-extracted
+  status: ai-cross-checked
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
-  checked_by: null
+  checked_by: "ChatGPT (GPT-6, 2026-11-28, tasks M and N)"
   verified_by: null
   note: null
 - id: AI20-022
@@ -196,9 +190,9 @@ claims:
     adequate transducer pressure and changing the mother's position.
   source: AIUM-2020-FETALECHO
   locator: p. E7, Technical Considerations
-  status: ai-extracted
+  status: ai-cross-checked
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
-  checked_by: null
+  checked_by: "ChatGPT (GPT-6, 2026-11-28, tasks M and N)"
   verified_by: null
   note: null
 - id: AI20-023
@@ -207,18 +201,18 @@ claims:
     so that the heart fills about one third of the sector display.
   source: AIUM-2020-FETALECHO
   locator: pp. E7-E8, Technical Considerations
-  status: ai-extracted
+  status: ai-cross-checked
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
-  checked_by: null
+  checked_by: "ChatGPT (GPT-6, 2026-11-28, tasks M and N)"
   verified_by: null
   note: null
 - id: AI20-024
   statement: If the heart is poorly seen for technical reasons, it may be necessary to re-examine at a different time in gestation.
   source: AIUM-2020-FETALECHO
   locator: p. E8, Technical Considerations
-  status: ai-extracted
+  status: ai-cross-checked
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
-  checked_by: null
+  checked_by: "ChatGPT (GPT-6, 2026-11-28, tasks M and N)"
   verified_by: null
   note: null
 - id: AI20-030
@@ -227,9 +221,9 @@ claims:
     begins by assessing the fetal right/left orientation.'
   source: AIUM-2020-FETALECHO
   locator: 'p. E8, Cardiac Imaging Guidelines: Basic Approach'
-  status: ai-extracted
+  status: ai-cross-checked
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
-  checked_by: null
+  checked_by: "ChatGPT (GPT-6, 2026-11-28, tasks M and N)"
   verified_by: null
   note: null
 - id: AI20-031
@@ -237,9 +231,9 @@ claims:
     axial view of the abdomen, and the cardiac apex position and cardiac axis in the axial view of the chest.
   source: AIUM-2020-FETALECHO
   locator: 'p. E8, Cardiac Imaging Guidelines: Basic Approach'
-  status: ai-extracted
+  status: ai-cross-checked
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
-  checked_by: null
+  checked_by: "ChatGPT (GPT-6, 2026-11-28, tasks M and N)"
   verified_by: null
   note: null
 - id: AI20-032
@@ -248,9 +242,9 @@ claims:
     septum, foramen ovale and septum primum.
   source: AIUM-2020-FETALECHO
   locator: 'p. E8, Cardiac Imaging Guidelines: Basic Approach'
-  status: ai-extracted
+  status: ai-cross-checked
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
-  checked_by: null
+  checked_by: "ChatGPT (GPT-6, 2026-11-28, tasks M and N)"
   verified_by: null
   note: null
 - id: AI20-033
@@ -259,9 +253,9 @@ claims:
     and the pericardium.
   source: AIUM-2020-FETALECHO
   locator: 'p. E8, Cardiac Imaging Guidelines: Basic Approach'
-  status: ai-extracted
+  status: ai-cross-checked
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
-  checked_by: null
+  checked_by: "ChatGPT (GPT-6, 2026-11-28, tasks M and N)"
   verified_by: null
   note: null
 - id: AI20-034
@@ -270,9 +264,9 @@ claims:
     the position of the transverse aortic arch and ductus arteriosus relative to the trachea.
   source: AIUM-2020-FETALECHO
   locator: 'p. E8, Cardiac Imaging Guidelines: Basic Approach'
-  status: ai-extracted
+  status: ai-cross-checked
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
-  checked_by: null
+  checked_by: "ChatGPT (GPT-6, 2026-11-28, tasks M and N)"
   verified_by: null
   note: null
 - id: AI20-035
@@ -281,9 +275,9 @@ claims:
     also be evaluated.
   source: AIUM-2020-FETALECHO
   locator: 'p. E8, Cardiac Imaging Guidelines: Basic Approach'
-  status: ai-extracted
+  status: ai-cross-checked
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
-  checked_by: null
+  checked_by: "ChatGPT (GPT-6, 2026-11-28, tasks M and N)"
   verified_by: null
   note: null
 - id: AI20-040
@@ -294,9 +288,9 @@ claims:
     venae cavae.'
   source: AIUM-2020-FETALECHO
   locator: p. E8, Grayscale Imaging (Required)
-  status: ai-extracted
+  status: ai-cross-checked
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
-  checked_by: null
+  checked_by: "ChatGPT (GPT-6, 2026-11-28, tasks M and N)"
   verified_by: null
   note: null
 - id: AI20-041
@@ -304,9 +298,9 @@ claims:
     and orientation may be needed because of anatomic variation and fetal lie.
   source: AIUM-2020-FETALECHO
   locator: p. E9, Figure 1 legend
-  status: ai-extracted
+  status: ai-cross-checked
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
-  checked_by: null
+  checked_by: "ChatGPT (GPT-6, 2026-11-28, tasks M and N)"
   verified_by: null
   note: null
 - id: AI20-042
@@ -315,9 +309,9 @@ claims:
     atrioventricular valves, ventricular septum, semilunar valves, ductal arch and aortic arch.'
   source: AIUM-2020-FETALECHO
   locator: pp. E8, E12, Color Doppler Ultrasound (Required)
-  status: ai-extracted
+  status: ai-cross-checked
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
-  checked_by: null
+  checked_by: "ChatGPT (GPT-6, 2026-11-28, tasks M and N)"
   verified_by: null
   note: null
 - id: AI20-043
@@ -326,9 +320,9 @@ claims:
     suspected on colour Doppler.'
   source: AIUM-2020-FETALECHO
   locator: p. E12, Pulsed Doppler Ultrasound (Required)
-  status: ai-extracted
+  status: ai-cross-checked
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
-  checked_by: null
+  checked_by: "ChatGPT (GPT-6, 2026-11-28, tasks M and N)"
   verified_by: null
   note: null
 - id: AI20-044
@@ -336,9 +330,9 @@ claims:
     branch pulmonary arteries, the middle cerebral artery and the umbilical artery or vein.
   source: AIUM-2020-FETALECHO
   locator: p. E12, Pulsed Doppler Ultrasound (Required)
-  status: ai-extracted
+  status: ai-cross-checked
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
-  checked_by: null
+  checked_by: "ChatGPT (GPT-6, 2026-11-28, tasks M and N)"
   verified_by: null
   note: null
 - id: AI20-045
@@ -347,9 +341,9 @@ claims:
     rhythm is found, a detailed assessment of atrial and ventricular contractions should follow.
   source: AIUM-2020-FETALECHO
   locator: p. E12, Heart Rate and Rhythm Assessment (Required)
-  status: ai-extracted
+  status: ai-cross-checked
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
-  checked_by: null
+  checked_by: "ChatGPT (GPT-6, 2026-11-28, tasks M and N)"
   verified_by: null
   note: null
 - id: AI20-046
@@ -359,9 +353,9 @@ claims:
     with right.
   source: AIUM-2020-FETALECHO
   locator: p. E12, Cardiac Biometry (Required)
-  status: ai-extracted
+  status: ai-cross-checked
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
-  checked_by: null
+  checked_by: "ChatGPT (GPT-6, 2026-11-28, tasks M and N)"
   verified_by: null
   note: null
 - id: AI20-047
@@ -373,31 +367,29 @@ claims:
     if clinically relevant.'
   source: AIUM-2020-FETALECHO
   locator: p. E12, Cardiac Biometry
-  status: ai-extracted
+  status: ai-cross-checked
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
-  checked_by: null
+  checked_by: "ChatGPT (GPT-6, 2026-11-28, tasks M and N)"
   verified_by: null
   note: null
 - id: AI20-048
-  statement: Right and left heart function should be assessed qualitatively. Cardiomegaly, atrioventricular valve regurgitation
-    and hydrops are key signs of cardiac dysfunction. If function is thought to be compromised, quantitative measures
-    may be used, including fractional shortening, ventricular strain and the myocardial performance index.
+  statement: "When clinically relevant, right and left heart function should be assessed qualitatively. Cardiomegaly, atrioventricular valve regurgitation and hydrops can suggest cardiac dysfunction. If function is thought to be compromised, quantitative measures may be used, including fractional shortening, ventricular strain and the myocardial performance index."
   source: AIUM-2020-FETALECHO
   locator: p. E12, Cardiac Function Assessment
   status: ai-extracted
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
   checked_by: null
   verified_by: null
-  note: null
+  note: "DISPUTE (ChatGPT (GPT-6, 2026-11-28, tasks M and N)): DISTORTED. E12, cardiac function assessment. The section is conditional on clinical relevance. The three findings can suggest dysfunction. The unqualified opening and description as signs of dysfunction lose that scope and uncertainty. The conditional quantitative methods agree. REWORDED 29 Nov 2026 by Claude (Sonnet 5.5) to the finding above. The PDF was not available in this session, so the new wording follows the checker's description of the page, not a fresh reading. Still ai-extracted: needs a re-check against E-pages by a non-Claude model (task Q)."
 - id: AI20-049
   statement: Three- and four-dimensional ultrasound, tissue Doppler and continuous-wave Doppler are adjunctive. Tricuspid annular
     plane systolic excursion and the sphericity index have been reported, but their role in clinical care should be
     considered investigational.
   source: AIUM-2020-FETALECHO
   locator: p. E12, Complementary Imaging Strategies
-  status: ai-extracted
+  status: ai-cross-checked
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
-  checked_by: null
+  checked_by: "ChatGPT (GPT-6, 2026-11-28, tasks M and N)"
   verified_by: null
   note: null
 - id: AI20-050
@@ -409,9 +401,9 @@ claims:
     colour Doppler.'
   source: AIUM-2020-FETALECHO
   locator: p. E13, Specific Documentation of Heart Views
-  status: ai-extracted
+  status: ai-cross-checked
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
-  checked_by: null
+  checked_by: "ChatGPT (GPT-6, 2026-11-28, tasks M and N)"
   verified_by: null
   note: null
 - id: AI20-051
@@ -420,9 +412,9 @@ claims:
     achieved otherwise.
   source: AIUM-2020-FETALECHO
   locator: p. E13, Specific Documentation of Heart Views; Documentation
-  status: ai-extracted
+  status: ai-cross-checked
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
-  checked_by: null
+  checked_by: "ChatGPT (GPT-6, 2026-11-28, tasks M and N)"
   verified_by: null
   note: null
 - id: AI20-060
@@ -431,9 +423,9 @@ claims:
     if clinically relevant.
   source: AIUM-2020-FETALECHO
   locator: p. E13, Equipment Specifications
-  status: ai-extracted
+  status: ai-cross-checked
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
-  checked_by: null
+  checked_by: "ChatGPT (GPT-6, 2026-11-28, tasks M and N)"
   verified_by: null
   note: null
 - id: AI20-061
@@ -442,19 +434,17 @@ claims:
     habitus, and endovaginal scans should use 5 MHz or higher.'
   source: AIUM-2020-FETALECHO
   locator: p. E13, Equipment Specifications
-  status: ai-extracted
+  status: ai-cross-checked
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
-  checked_by: null
+  checked_by: "ChatGPT (GPT-6, 2026-11-28, tasks M and N)"
   verified_by: null
   note: null
 - id: AI20-062
-  statement: The on-screen thermal and mechanical indices should be monitored and dwell time kept to a minimum. The soft-tissue
-    thermal index is used before 10 weeks and the bone thermal index at or after 10 weeks. Spectral pulsed Doppler
-    has higher energy output and should be used judiciously.
+  statement: "The on-screen thermal and mechanical indices should be monitored and dwell time kept to a minimum. The soft-tissue thermal index is used before 10 weeks; the bone thermal index is used at or after 10 weeks when bone ossification is evident. Spectral pulsed Doppler has higher energy output and should be used judiciously."
   source: AIUM-2020-FETALECHO
   locator: pp. E13-E14, Fetal Safety
   status: ai-extracted
   extracted_by: Claude (Sonnet 5.5), from the full PDF supplied by the project owner, 23 Nov 2026. Locators are the journal's E-page numbers.
   checked_by: null
   verified_by: null
-  note: null
+  note: "DISPUTE (ChatGPT (GPT-6, 2026-11-28, tasks M and N)): DISTORTED. E13–E14, fetal safety. Monitoring, short dwell, the 10-week boundary and prudent spectral Doppler use agree. E14 qualifies the bone index at or after 10 weeks by evident ossification. The ledger makes gestational age alone sufficient. REWORDED 29 Nov 2026 by Claude (Sonnet 5.5) to the finding above. The PDF was not available in this session, so the new wording follows the checker's description of the page, not a fresh reading. Still ai-extracted: needs a re-check against E-pages by a non-Claude model (task Q)."

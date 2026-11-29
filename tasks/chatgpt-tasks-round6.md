@@ -68,3 +68,18 @@ Output: a table (unit, beat, finding, suggested fix), then per unit "Nothing lef
 ```
 
 Save as `tasks/results/task-p.md`. Claude then applies the fixes and sets `video.audited_by`. Dr Kunda approves the outline and picks the clips before anything is recorded.
+
+## Task Q. Close out round 6 (29 Nov 2026)
+
+About 30 minutes. Needs a model that is **not Claude**. Attach `tasks/handoff/task-q-bundle.md` (made by `python tools/make_handoff_q.py`) and the AIUM 2020 PDF (J Ultrasound Med 2020;39:E5-E16, DOI 10.1002/jum.15188).
+
+```
+Four parts. Use nothing from memory.
+Q1. Five AIUM claims (AI20-006, 014, 016, 048, 062) were found DISTORTED in task N. Claude reworded them to your findings WITHOUT the PDF. Check each new statement against the printed E-page. Verdict per claim: CONFIRMED, CORRECT LOCATOR, DISTORTED, NOT FOUND, as in prompts/02-crosscheck.md. Output a CSV: claim_id,verdict,detail.
+Q2. Task O left XC7 and XC8 partly fixed. Confirm: (a) XC7's learner-facing fields (missing_claims, checklist) no longer name the disputed Class III item; (b) XC7 checklist item 1 now says gestational diabetes with HbA1c below 6% and keeps the separate first-trimester entry; (c) XC8-Q02's stem names the AHA 2014 series and keeps the upper-end qualifier; (d) XC8-Q03 explanation and checklist item 2 cite AH14-116 and call the survey recommended. Verdict per item: fixed / not fixed.
+Q3. Audit the new "AIUM 2020" sections in units XA5 and F1, and drills XA5-Q13, XA5-Q14, F1-Q16, F1-Q17, against their cited claims (prompts/04-audit.md): added facts, lost qualifiers, a statement stronger than its claim, more than one defensible answer.
+Q4. From the AIUM PDF, extract as new claims (prompt 02 format, ids AI20-063 onward, status ai-extracted, extracted_by your model): probe orientation for the apex vs the septum and walls (E7); archiving the report, images and clips with follow-up recommendations (E13); total scan duration under ALARA (E13); transducer cleaning and disinfection (E14). Paraphrase; give the E-page.
+Output: tasks/results/task-q.csv (Q1), tasks/results/task-q.md (Q2, Q3), tasks/results/task-q-claims.yaml (Q4).
+```
+
+Claude then applies Q1, sets `audited_by` on XC7, XC8, and on the XA5/F1 AIUM sections once clear, and cross-checks the Q4 claims (a different model from the extractor). Signing stays with Dr Kunda.
