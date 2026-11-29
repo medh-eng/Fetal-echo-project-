@@ -34,6 +34,14 @@ Draft of 29 Nov 2026, from the project owner's chapter list. Chapters 1 to 21 ar
 
 Units not yet placed in either volume (the owner or Dr Kunda to decide): situs (D3), machine settings (D2), variants and pitfalls (D10), quality (D13), the complete fetal echocardiogram (XA5, XA6), and counselling and decisions (Z1 to Z9). Situs and machine settings would naturally sit near chapters 3 to 8 in Volume 1.
 
+## Volume 2 chapters (owner's order so far)
+
+| Ch | Topic | Unit | State | Main gap |
+|---|---|---|---|---|
+| 1 | Hypoplastic left heart syndrome | XB2 (left heart lesions; HLHS is one section of four) | XB2 drafted, unsigned | Held claims cover incidence, the four-chamber appearance, aortic valve and arch assessment, pulmonary vein flow ratio and restrictive atrial septum, hyperoxygenation, and outcome predictors (ASE 2023 and AHA 2014, cross-checked). A full chapter on prognosis, in-utero intervention and surgical staging needs more sources and should be split from XB2. Links to Z5 (intervention) and Z6 (hyperoxygenation, not drafted) |
+
+Images needed for Volume 2 chapter 1: HLHS four-chamber (small left ventricle, 2D and colour), outflow and arch views with reversed arch flow, atrial septum and pulmonary vein Doppler. None held. Each needs Dr Kunda's diagnosis and the same anonymiser checks.
+
 ## Images: what is held, what is still needed
 
 Held (anonymised, awaiting two checkers and Dr Kunda): four-chamber still FE-DQ8NUU and power-Doppler clip FE-UJPV5H; three-vessel-and-trachea still FE-GR649B; situs still FE-MJCQDC; sagittal clip FE-F56WZS; M-mode still FE-DZ8ZVG; arch clip FE-H4YNH4; left outflow still FE-DTCWVH; right outflow still FE-E82U4D; B-flow clip FE-C5S42R; one clip labelled cardiomyopathy by the owner, FE-W6WMZ9 (diagnosis unconfirmed, not for the normal chapters).
