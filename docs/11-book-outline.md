@@ -2,6 +2,8 @@
 
 **Volume 1 = chapters 1 to 21** (decided by the project owner, 29 Nov 2026). Later chapters belong to later volumes.
 
+**Volume 2 = the abnormalities** (decided 29 Nov 2026). Planned from the existing units, with the Volume 1 chapters kept out: lesion atlas XB1 to XB9 (XB6 veins and XB7 laterality not yet drafted); heart failure, hydrops and arrhythmias XC2 to XC4 (not drafted); twins XC5; growth restriction and placental disease XC6 (not drafted); tumours and ventricular dysfunction in XB9. Counselling, delivery, intervention and outcomes (Z1 to Z9) are not placed yet; the owner has not said which volume they join. Volume 2 chapter numbers and order are still to be set.
+
 Volume 1 state at 29 Nov: text exists for 14 of 21 chapters (1, 3 to 8, 13 to 18, 20, 21), all of it draft or signed from the ledger; no unit yet for chapters 2, 9, 10, 11, 12 and 19. Chapters 10 and 11 can be drafted from claims already held; 2, 12 and 19 need new sources; 9 needs a definition.
 
 Draft of 29 Nov 2026, from the project owner's chapter list. Chapters 1 to 21 are the owner's order (chapter 12 was typed as "1", read as 12); the rest is a proposal for Dr Kunda. Nothing here is a clinical claim; every statement in the chapters comes from the ledger.
