@@ -1,6 +1,6 @@
 # Book outline (chapter order, status, images)
 
-Draft of 29 Nov 2026, from the project owner's chapter list. Chapters 1 to 14 are the owner's order (chapter 12 was typed as "1", read as 12); the rest is a proposal for Dr Kunda. Nothing here is a clinical claim; every statement in the chapters comes from the ledger.
+Draft of 29 Nov 2026, from the project owner's chapter list. Chapters 1 to 15 are the owner's order (chapter 12 was typed as "1", read as 12); the rest is a proposal for Dr Kunda. Nothing here is a clinical claim; every statement in the chapters comes from the ledger.
 
 | Ch | Topic | Unit | State | Main gap |
 |---|---|---|---|---|
@@ -18,8 +18,9 @@ Draft of 29 Nov 2026, from the project owner's chapter list. Chapters 1 to 14 ar
 | 12 | Ductus venosus view | none yet | Not drafted | The ledger names the ductus venosus as a required pulsed-Doppler site; normal waveform teaching needs a source |
 | 13 | Colour flow mapping | D7 (signed) | Verified text | Colour figures; the machine settings that make colour fair belong here or in D2 |
 | 14 | M-mode | F1 (modes), D8 (rate and rhythm, signed), F2 (rhythm tools) | F1 and F2 drafted, D8 verified | No single M-mode chapter; draft one from F1, D8 and F2 claims. The ASE says M-mode is a minimum machine capability (AS23-002) |
+| 15 | Functional heart and velocities | XC1 (drafted), XA4 (not drafted), F1 | XC1 drafted, unsigned | Velocity and function numbers are in the ASE tables; a normal-range chapter needs those claims checked against the printed tables, and the physics part (XA4) needs a source |
 
-Proposed after chapter 14: situs (D3), machine settings (D2), variants and pitfalls (D10), referral (D11), quality (D13), the complete fetal echocardiogram (XA5, XA6), the lesion atlas (XB1 to XB9), function and rhythm disease (XC), counselling and decisions (Z).
+Proposed after chapter 15: situs (D3), machine settings (D2), variants and pitfalls (D10), referral (D11), quality (D13), the complete fetal echocardiogram (XA5, XA6), the lesion atlas (XB1 to XB9), rhythm disease and the rest of XC, counselling and decisions (Z).
 
 ## Images: what is held, what is still needed
 
@@ -39,6 +40,7 @@ Needed, per chapter. Every image: one normal heart, 2D and colour, still and sho
 - Ch 10 and 11: sagittal ductal arch and aortic arch, 2D and colour, still and clip (we hold one arch clip, FE-H4YNH4, view not yet confirmed); also the axial arch views from chapter 6.
 - Ch 13: colour flow: same view with colour off and on, one with the scale set too low or too high for the drills (we hold two colour outflow stills; scales were removed in anonymising, so the unit needs the scale values written as captions).
 - Ch 14: M-mode: we hold one still, FE-DZ8ZVG (the printed heart-rate value was removed); needed: M-mode through an atrium and a ventricle with the beam line shown on the 2D image, a clean rate trace, and an atrial-to-ventricular timing example.
+- Ch 15: function and velocities: pulsed-Doppler traces of the atrioventricular inflow and the outflows with the sample volume shown, and an M-mode or measurement example; none held yet.
 - Ch 12: ductus venosus: sagittal 2D with colour showing the vessel, and a pulsed-Doppler trace with the sample volume placed correctly.
 
 Rule: images stay on the clinic computer and server; the repository holds only codes and captions.
