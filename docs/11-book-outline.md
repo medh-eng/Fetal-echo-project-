@@ -1,5 +1,9 @@
 # Book outline (chapter order, status, images)
 
+**Volume 1 = chapters 1 to 21** (decided by the project owner, 29 Nov 2026). Later chapters belong to later volumes.
+
+Volume 1 state at 29 Nov: text exists for 14 of 21 chapters (1, 3 to 8, 13 to 18, 20, 21), all of it draft or signed from the ledger; no unit yet for chapters 2, 9, 10, 11, 12 and 19. Chapters 10 and 11 can be drafted from claims already held; 2, 12 and 19 need new sources; 9 needs a definition.
+
 Draft of 29 Nov 2026, from the project owner's chapter list. Chapters 1 to 21 are the owner's order (chapter 12 was typed as "1", read as 12); the rest is a proposal for Dr Kunda. Nothing here is a clinical claim; every statement in the chapters comes from the ledger.
 
 | Ch | Topic | Unit | State | Main gap |
@@ -26,7 +30,7 @@ Draft of 29 Nov 2026, from the project owner's chapter list. Chapters 1 to 21 ar
 | 20 | What to do in pregnancy to evaluate the heart | D11 (when and how to refer), D9 (early scan), A1, XA5 (complete examination), Z2 (surveillance) | Units drafted, unsigned | A one-page pathway can be built from checked claims: early scan if suspected (AS23-102), cardiac screening and echocardiogram in the 18 to 22 week window (IS23-010, AS23-034), referral when a screen is abnormal or a risk is present (IS23-078, IS23-079), later follow-up by lesion (Z2). Indian antenatal schedule and the legal framework need an Indian source |
 | 21 | Common syndromes involving the fetal heart | XA2 (genetics and work-up), with XB1, XB4, XB5 for lesion links | XA2 drafted, unsigned | The ledger holds only trisomy 21 with atrioventricular septal defect and 22q11 deletion with conotruncal and arch lesions (AHA 2014 Tables 10 and 11, ASE 2023), plus the general aneuploidy figures. Turner, Noonan, Williams, trisomies 13 and 18, VACTERL, CHARGE and others have no claims. They need a source (a genetics review) harvested and checked before the chapter can list them |
 
-Proposed after chapter 21: situs (D3), machine settings (D2), variants and pitfalls (D10), quality (D13), the complete fetal echocardiogram (XA5, XA6), the lesion atlas (XB1 to XB9), rhythm disease and the rest of XC (XC7 is chapter 16, XC8 chapter 18), counselling and decisions (Z).
+Proposed for later volumes (after chapter 21): situs (D3), machine settings (D2), variants and pitfalls (D10), quality (D13), the complete fetal echocardiogram (XA5, XA6), the lesion atlas (XB1 to XB9), rhythm disease and the rest of XC (XC7 is chapter 16, XC8 chapter 18), counselling and decisions (Z).
 
 ## Images: what is held, what is still needed
 
