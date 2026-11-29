@@ -1,6 +1,6 @@
 # Book outline (chapter order, status, images)
 
-Draft of 29 Nov 2026, from the project owner's chapter list. Chapters 1 to 18 are the owner's order (chapter 12 was typed as "1", read as 12); the rest is a proposal for Dr Kunda. Nothing here is a clinical claim; every statement in the chapters comes from the ledger.
+Draft of 29 Nov 2026, from the project owner's chapter list. Chapters 1 to 19 are the owner's order (chapter 12 was typed as "1", read as 12); the rest is a proposal for Dr Kunda. Nothing here is a clinical claim; every statement in the chapters comes from the ledger.
 
 | Ch | Topic | Unit | State | Main gap |
 |---|---|---|---|---|
@@ -22,8 +22,9 @@ Draft of 29 Nov 2026, from the project owner's chapter list. Chapters 1 to 18 ar
 | 16 | Teratogenicity | XC7 (maternal disease, drugs and exposures); links to chapter 2 | Drafted, unsigned, audited by ChatGPT | Three editor decisions open (diabetes overlap, the printed "vitamin K agonists" item, AHA 2014 versus AIUM 2020 on indications). Drug-by-drug and week-by-week risk text needs claims; the ledger holds only the AHA and AIUM referral lists. Chapter 2 supplies the timing |
 | 17 | Heart genetics | XA2 (genetics of congenital heart disease and the work-up after diagnosis) | Drafted, unsigned | Built on AHA 2014 genetics claims (Table 10 and Table 11 risk figures, cross-checked) and ASE 2023; a gene-by-gene or recurrence-risk chapter needs a genetics source, and Dr Kunda should say how far into counselling it goes |
 | 18 | The heart in other-system abnormalities | XC8 (the heart and the rest of the fetus: extracardiac anomalies); XB7 (laterality, not drafted) | XC8 drafted, unsigned, audited by ChatGPT | Covers extracardiac anomalies found with heart disease; the reverse (conditions that stress the heart, such as twins, growth restriction, tumours) is in XC5, XC6 (not drafted) and XB9. Heterotaxy has too few claims for a unit; a source search found open papers (ISUOG VISUOG page, a 2023 Frontiers paper) that still need harvesting and a second-model check |
+| 19 | Prevention and precaution | none; partly XC7 (referral for maternal conditions and drugs), Z1 (counselling) | Not drafted | The ledger has almost nothing on prevention: no claims on folic acid, pre-pregnancy diabetes control, vaccination, drug avoidance or lifestyle. It holds referral lists only. This chapter needs its own source search and harvest (and Dr Kunda should say whether it is a clinician chapter or a patient-facing one). I have written no prevention advice |
 
-Proposed after chapter 18: situs (D3), machine settings (D2), variants and pitfalls (D10), referral (D11), quality (D13), the complete fetal echocardiogram (XA5, XA6), the lesion atlas (XB1 to XB9), rhythm disease and the rest of XC (XC7 is chapter 16, XC8 chapter 18), counselling and decisions (Z).
+Proposed after chapter 19: situs (D3), machine settings (D2), variants and pitfalls (D10), referral (D11), quality (D13), the complete fetal echocardiogram (XA5, XA6), the lesion atlas (XB1 to XB9), rhythm disease and the rest of XC (XC7 is chapter 16, XC8 chapter 18), counselling and decisions (Z).
 
 ## Images: what is held, what is still needed
 
