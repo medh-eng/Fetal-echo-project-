@@ -1,6 +1,6 @@
 # Book outline (chapter order, status, images)
 
-Draft of 29 Nov 2026, from the project owner's chapter list. Chapters 1 to 12 are the owner's order (chapter 12 was typed as "1", read as 12); the rest is a proposal for Dr Kunda. Nothing here is a clinical claim; every statement in the chapters comes from the ledger.
+Draft of 29 Nov 2026, from the project owner's chapter list. Chapters 1 to 13 are the owner's order (chapter 12 was typed as "1", read as 12); the rest is a proposal for Dr Kunda. Nothing here is a clinical claim; every statement in the chapters comes from the ledger.
 
 | Ch | Topic | Unit | State | Main gap |
 |---|---|---|---|---|
@@ -16,8 +16,9 @@ Draft of 29 Nov 2026, from the project owner's chapter list. Chapters 1 to 12 ar
 | 10 | Ductal arch view | none yet; claims in D6, XA5, XB5 | No dedicated normal-arch unit | Can be drafted from checked claims (arch continuum, V shape, left of the trachea). The ledger says sagittal arch views are not part of routine screening; the chapter must say so |
 | 11 | Aortic arch view | none yet; claims in D6, XA5, XB5 | As above | Same; add the editor's decision that arch pulsed Doppler is taught as required in the complete examination (ED-001) |
 | 12 | Ductus venosus view | none yet | Not drafted | The ledger names the ductus venosus as a required pulsed-Doppler site; normal waveform teaching needs a source |
+| 13 | Colour flow mapping | D7 (signed) | Verified text | Colour figures; the machine settings that make colour fair belong here or in D2 |
 
-Proposed after chapter 9: situs (D3), machine settings (D2), colour Doppler (D7), rate and rhythm (D8, F2), variants and pitfalls (D10), referral (D11), quality (D13), the complete fetal echocardiogram (XA5, XA6), the lesion atlas (XB1 to XB9), function and rhythm disease (XC), counselling and decisions (Z).
+Proposed after chapter 13: situs (D3), machine settings (D2), rate and rhythm (D8, F2), variants and pitfalls (D10), referral (D11), quality (D13), the complete fetal echocardiogram (XA5, XA6), the lesion atlas (XB1 to XB9), function and rhythm disease (XC), counselling and decisions (Z).
 
 ## Images: what is held, what is still needed
 
@@ -35,6 +36,7 @@ Needed, per chapter. Every image: one normal heart, 2D and colour, still and sho
 - Ch 8: right outflow tract: 2D still, a clip showing the vessels crossing, and a colour still (held).
 - Ch 9: not known until the term is defined.
 - Ch 10 and 11: sagittal ductal arch and aortic arch, 2D and colour, still and clip (we hold one arch clip, FE-H4YNH4, view not yet confirmed); also the axial arch views from chapter 6.
+- Ch 13: colour flow: same view with colour off and on, one with the scale set too low or too high for the drills (we hold two colour outflow stills; scales were removed in anonymising, so the unit needs the scale values written as captions).
 - Ch 12: ductus venosus: sagittal 2D with colour showing the vessel, and a pulsed-Doppler trace with the sample volume placed correctly.
 
 Rule: images stay on the clinic computer and server; the repository holds only codes and captions.
