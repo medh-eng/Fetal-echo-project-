@@ -1,0 +1,145 @@
+# Evidence ledger: claims from HIKSPOORS-2022-HEART (Communications Biology 2022;5:226).
+# First harvest by Claude (Sonnet 5.5), 29 Nov 2026, through a web reader that returned a summary of the open-access PDF, not the page text. Page locators come from that summary.
+# Every claim is ai-extracted and needs a check against the PDF pages by a model other than Claude. Paraphrased; no figure or table reproduced.
+
+source: HIKSPOORS-2022-HEART
+claims:
+- id: HK22-001
+  statement: The paper dates embryonic heart events in days or weeks after fertilisation, not from the last menstrual period.
+  source: HIKSPOORS-2022-HEART
+  locator: Abstract; p. 2, Carnegie stage descriptions
+  status: ai-extracted
+  extracted_by: Claude (Sonnet 5.5), through a web reader summary of the open-access PDF, 29 Nov 2026
+  checked_by: null
+  verified_by: null
+  note: Locator and numbers not yet checked against the PDF pages.
+
+- id: HK22-002
+  statement: The heart first becomes morphologically identifiable at Carnegie stage 9, about 26 days after fertilisation.
+  source: HIKSPOORS-2022-HEART
+  locator: p. 2, Carnegie stage 9
+  status: ai-extracted
+  extracted_by: Claude (Sonnet 5.5), through a web reader summary of the open-access PDF, 29 Nov 2026
+  checked_by: null
+  verified_by: null
+  note: Locator and numbers not yet checked against the PDF pages.
+
+- id: HK22-003
+  statement: The heart starts beating at Carnegie stage 10, about 28 days after fertilisation.
+  source: HIKSPOORS-2022-HEART
+  locator: p. 2, Carnegie stage 10
+  status: ai-extracted
+  extracted_by: Claude (Sonnet 5.5), through a web reader summary of the open-access PDF, 29 Nov 2026
+  checked_by: null
+  verified_by: null
+  note: Locator and numbers not yet checked against the PDF pages.
+
+- id: HK22-004
+  statement: At Carnegie stage 10 the heart forms a single endocardial tube and cardiac looping begins, marked by the appearance of the transverse pericardial sinus.
+  source: HIKSPOORS-2022-HEART
+  locator: p. 3, Carnegie stage 10
+  status: ai-extracted
+  extracted_by: Claude (Sonnet 5.5), through a web reader summary of the open-access PDF, 29 Nov 2026
+  checked_by: null
+  verified_by: null
+  note: Locator and numbers not yet checked against the PDF pages.
+
+- id: HK22-005
+  statement: The atrioventricular canal becomes recognisable at Carnegie stage 12, about 30 days after fertilisation.
+  source: HIKSPOORS-2022-HEART
+  locator: p. 5, Carnegie stage 12
+  status: ai-extracted
+  extracted_by: Claude (Sonnet 5.5), through a web reader summary of the open-access PDF, 29 Nov 2026
+  checked_by: null
+  verified_by: null
+  note: Locator and numbers not yet checked against the PDF pages.
+
+- id: HK22-006
+  statement: By Carnegie stage 13, about 32 days after fertilisation, the systemic venous sinus drains only into the right atrium.
+  source: HIKSPOORS-2022-HEART
+  locator: p. 6, Carnegie stage 13
+  status: ai-extracted
+  extracted_by: Claude (Sonnet 5.5), through a web reader summary of the open-access PDF, 29 Nov 2026
+  checked_by: null
+  verified_by: null
+  note: Locator and numbers not yet checked against the PDF pages.
+
+- id: HK22-007
+  statement: At Carnegie stage 14, about 34 days after fertilisation, the muscular ventricular septum becomes recognisable, the atrioventricular cushions divide the canal into left and right passages, and the primary atrial septum begins to form.
+  source: HIKSPOORS-2022-HEART
+  locator: p. 6, Carnegie stage 14; p. 7, Septation
+  status: ai-extracted
+  extracted_by: Claude (Sonnet 5.5), through a web reader summary of the open-access PDF, 29 Nov 2026
+  checked_by: null
+  verified_by: null
+  note: Locator and numbers not yet checked against the PDF pages.
+
+- id: HK22-008
+  statement: Septation at the venous pole is completed at about 6 weeks of development.
+  source: HIKSPOORS-2022-HEART
+  locator: p. 1, Abstract
+  status: ai-extracted
+  extracted_by: Claude (Sonnet 5.5), through a web reader summary of the open-access PDF, 29 Nov 2026
+  checked_by: null
+  verified_by: null
+  note: Locator and numbers not yet checked against the PDF pages.
+
+- id: HK22-009
+  statement: The secondary atrial foramen forms at Carnegie stage 15, about 36 days after fertilisation.
+  source: HIKSPOORS-2022-HEART
+  locator: p. 9, Carnegie stage 15
+  status: ai-extracted
+  extracted_by: Claude (Sonnet 5.5), through a web reader summary of the open-access PDF, 29 Nov 2026
+  checked_by: null
+  verified_by: null
+  note: Locator and numbers not yet checked against the PDF pages.
+
+- id: HK22-010
+  statement: Outflow tract septation begins at Carnegie stage 14, with neural crest and ridges appearing, and the sites of the arterial valves become recognisable at Carnegie stage 15.
+  source: HIKSPOORS-2022-HEART
+  locator: pp. 7-8, Carnegie stage 14; p. 10, Carnegie stage 15
+  status: ai-extracted
+  extracted_by: Claude (Sonnet 5.5), through a web reader summary of the open-access PDF, 29 Nov 2026
+  checked_by: null
+  verified_by: null
+  note: Locator and numbers not yet checked against the PDF pages.
+
+- id: HK22-011
+  statement: At Carnegie stage 17, about 40 days after fertilisation, the atrioventricular cushions fuse and the primary atrial foramen closes.
+  source: HIKSPOORS-2022-HEART
+  locator: p. 12, Carnegie stage 17
+  status: ai-extracted
+  extracted_by: Claude (Sonnet 5.5), through a web reader summary of the open-access PDF, 29 Nov 2026
+  checked_by: null
+  verified_by: null
+  note: Locator and numbers not yet checked against the PDF pages.
+
+- id: HK22-012
+  statement: At Carnegie stage 18, about 43 days after fertilisation, the outflow tract ridges fuse along their full length and the arterial valve leaflets take cup shape. Outflow tract septation is complete at this stage.
+  source: HIKSPOORS-2022-HEART
+  locator: p. 13, Carnegie stage 18; p. 7, Figure 4 caption
+  status: ai-extracted
+  extracted_by: Claude (Sonnet 5.5), through a web reader summary of the open-access PDF, 29 Nov 2026
+  checked_by: null
+  verified_by: null
+  note: Locator and numbers not yet checked against the PDF pages.
+
+- id: HK22-013
+  statement: At Carnegie stage 20, about 49 days after fertilisation, the membranous septum closes the middle interventricular foramen. Remodelling of the interventricular foramen is complete at about 7 weeks.
+  source: HIKSPOORS-2022-HEART
+  locator: p. 14, Carnegie stage 20; p. 16, Coda; p. 1, Abstract
+  status: ai-extracted
+  extracted_by: Claude (Sonnet 5.5), through a web reader summary of the open-access PDF, 29 Nov 2026
+  checked_by: null
+  verified_by: null
+  note: Locator and numbers not yet checked against the PDF pages.
+
+- id: HK22-014
+  statement: At Carnegie stage 23, about 56 days after fertilisation, the atrioventricular valve leaflets are forming. This is the last stage reconstructed in the paper.
+  source: HIKSPOORS-2022-HEART
+  locator: p. 15, Carnegie stage 23
+  status: ai-extracted
+  extracted_by: Claude (Sonnet 5.5), through a web reader summary of the open-access PDF, 29 Nov 2026
+  checked_by: null
+  verified_by: null
+  note: Locator and numbers not yet checked against the PDF pages.

@@ -31,7 +31,7 @@ def model(u, claims, sources, unit_status, banner, cite):
     sections = []
     for s in u.get("sections", []):
         sections.append({"heading": s["heading"], "blocks": [
-            {"text": b["text"], "refs": refs(b.get("claims")), "table": b.get("table")}
+            {"text": b["text"], "refs": refs(b.get("claims")), "table": b.get("table"), "figure": b.get("figure")}
             for b in s.get("blocks", [])]})
     checklist = None
     if u.get("checklist"):
@@ -91,6 +91,8 @@ def md_unit(m):
     for s in m["sections"]:
         lines += ["", f"## {s['heading']}", ""]
         for b in s["blocks"]:
+            if b.get("figure"):
+                lines += [f"![{b['figure']['alt']}](figures/{b['figure']['file']})", ""]
             lines += [b["text"] + (f" [{', '.join(map(str, b['refs']))}]" if b["refs"] else ""), ""]
             if b["table"]:
                 t = b["table"]
@@ -116,6 +118,8 @@ def build_book(models):
              if worst == "draft" else "> All units verified."), "", "# Contents", ""]
     head += [f"- {m['id']} {m['title']} ({'verified' if m['status'] == 'expert-verified' else 'draft'})" for m in models]
     body = "\n\n\\newpage\n\n".join(md_unit(m).replace("\n# ", "\n# ", 1) for m in models)
+    if (ROOT / "content/figures").is_dir():
+        shutil.copytree(ROOT / "content/figures", out / "figures", dirs_exist_ok=True)
     (out / "book.md").write_text("\n".join(head) + "\n\n" + body, encoding="utf-8")
     if shutil.which("pandoc"):
         css = out / "book.css"
@@ -146,6 +150,9 @@ def web_page(m, fragment=False):
         parts.append(f"<h2>{e(s['heading'])}</h2>")
         for b in s["blocks"]:
             sup = f"<sup>{','.join(map(str, b['refs']))}</sup>" if b["refs"] else ""
+            if b.get("figure"):
+                svg = (ROOT / "content/figures" / b["figure"]["file"]).read_text(encoding="utf-8")
+                parts.append(f"<figure>{svg[svg.index('<svg'):]}</figure>")
             parts.append(f"<p>{e(b['text'])}{sup}</p>")
             if b["table"]:
                 t = b["table"]

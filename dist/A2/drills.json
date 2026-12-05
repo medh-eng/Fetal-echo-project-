@@ -1,0 +1,88 @@
+{
+  "unit": "A2",
+  "title": "Heart embryology and the timing of development",
+  "status": "ai-extracted",
+  "items": [
+    {
+      "id": "A2-Q01",
+      "question": "From what point are the ages in this chapter counted?",
+      "options": [
+        "Fertilisation",
+        "The last menstrual period",
+        "The date of the first scan",
+        "The date of birth"
+      ],
+      "answer": 0,
+      "explanation": "The source counts days and weeks after fertilisation, so they cannot be compared directly with a pregnancy dated from the last period.",
+      "claims": [
+        "HK22-001"
+      ],
+      "status": "ai-extracted"
+    },
+    {
+      "id": "A2-Q02",
+      "question": "At which Carnegie stage does the heart start to beat?",
+      "options": [
+        "Stage 10",
+        "Stage 9",
+        "Stage 14",
+        "Stage 18"
+      ],
+      "answer": 0,
+      "explanation": "The heart starts to beat at stage 10, about 28 days after fertilisation. It is first recognisable as a heart at stage 9.",
+      "claims": [
+        "HK22-002",
+        "HK22-003"
+      ],
+      "status": "ai-extracted"
+    },
+    {
+      "id": "A2-Q03",
+      "question": "What marks the start of cardiac looping at stage 10?",
+      "options": [
+        "The appearance of the transverse pericardial sinus",
+        "Closure of the primary atrial foramen",
+        "Fusion of the outflow tract ridges",
+        "Closure of the middle interventricular foramen"
+      ],
+      "answer": 0,
+      "explanation": "Looping begins at stage 10 and is marked by the transverse pericardial sinus.",
+      "claims": [
+        "HK22-004"
+      ],
+      "status": "ai-extracted"
+    },
+    {
+      "id": "A2-Q04",
+      "question": "Which event happens at stage 17, about 40 days after fertilisation?",
+      "options": [
+        "The atrioventricular cushions fuse and the primary atrial foramen closes",
+        "The heart starts to beat",
+        "The membranous septum closes the middle interventricular foramen",
+        "Outflow tract septation begins"
+      ],
+      "answer": 0,
+      "explanation": "Cushion fusion and closure of the primary atrial foramen are placed at stage 17.",
+      "claims": [
+        "HK22-011"
+      ],
+      "status": "ai-extracted"
+    },
+    {
+      "id": "A2-Q05",
+      "question": "When is outflow tract septation complete?",
+      "options": [
+        "At stage 18, about 43 days after fertilisation",
+        "At stage 10",
+        "At stage 15",
+        "At stage 23"
+      ],
+      "answer": 0,
+      "explanation": "The outflow tract ridges fuse along their full length at stage 18, and septation is complete then.",
+      "claims": [
+        "HK22-012"
+      ],
+      "status": "ai-extracted"
+    }
+  ]
+}

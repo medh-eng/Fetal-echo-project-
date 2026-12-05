@@ -1,0 +1,88 @@
+{
+  "unit": "A10",
+  "title": "The ductal arch view",
+  "status": "ai-cross-checked",
+  "items": [
+    {
+      "id": "A10-Q01",
+      "question": "In the normal three-vessel-and-trachea view, where do the ductus arteriosus and aortic arch run?",
+      "options": [
+        "Both to the left of the trachea, meeting in a V",
+        "Both to the right of the trachea",
+        "The ductus to the right and the aortic arch to the left",
+        "Both in front of the trachea, without meeting"
+      ],
+      "answer": 0,
+      "explanation": "Both arches normally run to the left of the trachea and meet at an acute angle, forming a V.",
+      "claims": [
+        "IS23-069"
+      ],
+      "status": "expert-verified"
+    },
+    {
+      "id": "A10-Q02",
+      "question": "Where is the sagittal plane that usually shows the long axis of the ductal arch?",
+      "options": [
+        "Just to the left of the fetal midline",
+        "Exactly at the fetal midline",
+        "Just to the right of the fetal midline",
+        "A plane through the four-chamber view"
+      ],
+      "answer": 0,
+      "explanation": "A sagittal plane just left of the midline usually shows the ductal arch in its long axis.",
+      "claims": [
+        "AS23-064"
+      ],
+      "status": "expert-verified"
+    },
+    {
+      "id": "A10-Q03",
+      "question": "Are the sagittal arch views part of the routine cardiac screening examination?",
+      "options": [
+        "No, they are not currently part of it",
+        "Yes, they are required in every screen",
+        "Only in the first trimester",
+        "Only for twin pregnancies"
+      ],
+      "answer": 0,
+      "explanation": "ISUOG says sagittal views of the arches and the neck vessels are not currently part of routine screening. They are part of the fetal echocardiogram.",
+      "claims": [
+        "IS23-061",
+        "AH14-006"
+      ],
+      "status": "ai-cross-checked"
+    },
+    {
+      "id": "A10-Q04",
+      "question": "How is ductal restriction assessed?",
+      "options": [
+        "Systolic and diastolic velocities at both the pulmonary and the aortic end, with colour or spectral Doppler or both",
+        "By measuring the ductus alone in the four-chamber view",
+        "By M-mode of the ductus",
+        "It cannot be assessed before birth"
+      ],
+      "answer": 0,
+      "explanation": "Velocities are assessed at both ends of the ductus in systole and in diastole.",
+      "claims": [
+        "AS23-065"
+      ],
+      "status": "expert-verified"
+    },
+    {
+      "id": "A10-Q05",
+      "question": "Why may it be hard to show both arches in one true axial plane?",
+      "options": [
+        "The aortic arch lies slightly nearer the head than the ductal arch",
+        "The ductal arch is absent in the third trimester",
+        "The trachea hides the ductus",
+        "The arches lie on opposite sides of the spine"
+      ],
+      "answer": 0,
+      "explanation": "The aortic arch is more cranial, so a small adjustment away from a true axial plane may be needed.",
+      "claims": [
+        "IS23-070"
+      ],
+      "status": "expert-verified"
+    }
+  ]
+}

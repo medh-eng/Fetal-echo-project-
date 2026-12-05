@@ -22,6 +22,8 @@ Assessment is likely to be more reliable live or on cine-loop than from still im
 
 Assess four things: the number of vessels, their size, their alignment and their arrangement. [2]
 
+![Schematic of the axial three-vessel view: pulmonary artery, aorta and superior vena cava from fetal left to right, decreasing in size](../figures/3vv-schematic.svg)
+
 From left to right the vessels are the pulmonary artery, the aorta and the right superior vena cava. The pulmonary artery is the most anterior and the vena cava the most posterior. The diameters decrease from left to right. [2]
 
 | Vessel | Side | Front to back | Size |

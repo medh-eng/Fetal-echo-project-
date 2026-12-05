@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" role="img" aria-label="Schematic of the axial three-vessel view" font-family="Arial, sans-serif" font-size="13">
+<rect x="1" y="1" width="638" height="378" fill="#fbfcfd" stroke="#c9d1da"/>
+<text x="320" y="22" text-anchor="middle" font-weight="bold">Three-vessel view (schematic, axial plane)</text>
+<text x="320" y="44" text-anchor="middle" fill="#5d6b7a">Anterior (front)</text>
+<text x="320" y="368" text-anchor="middle" fill="#5d6b7a">Posterior (spine side)</text>
+<text x="14" y="200" fill="#5d6b7a">Fetal left</text>
+<text x="626" y="200" text-anchor="end" fill="#5d6b7a">Fetal right</text>
+<circle cx="190" cy="140" r="52" fill="#2f6fb0" opacity=".85"/>
+<circle cx="320" cy="190" r="38" fill="#c0392b" opacity=".85"/>
+<circle cx="440" cy="238" r="24" fill="#6a5acd" opacity=".85"/>
+<path d="M190 205 L320 215" stroke="none"/>
+<text x="190" y="218" text-anchor="middle" font-weight="bold" fill="#2f6fb0">Pulmonary artery</text>
+<text x="190" y="234" text-anchor="middle" fill="#2f6fb0">largest, most anterior</text>
+<text x="320" y="256" text-anchor="middle" font-weight="bold" fill="#c0392b">Aorta</text>
+<text x="320" y="272" text-anchor="middle" fill="#c0392b">middle</text>
+<text x="440" y="282" text-anchor="middle" font-weight="bold" fill="#6a5acd">Superior vena cava</text>
+<text x="440" y="298" text-anchor="middle" fill="#6a5acd">smallest, most posterior</text>
+<circle cx="560" cy="318" r="0" fill="none"/>
+<text x="320" y="334" text-anchor="middle" fill="#5d6b7a" font-size="12">Drawn by the project from IS23-066. Sizes are schematic, not to scale.</text>
+</svg>

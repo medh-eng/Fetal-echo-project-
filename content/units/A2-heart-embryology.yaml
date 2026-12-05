@@ -1,0 +1,123 @@
+id: A2
+title: Heart embryology and the timing of development
+tier: Diagnose
+version: 0.1
+summary: Chapter 2. The order in which the human heart forms between the first beating and the end of the embryonic period, and what each stage builds. The link from each stage to a particular defect still needs a second source.
+drafted_by: Claude (Sonnet 5.5), 29 Nov 2026, from the Hikspoors 2022 harvest (ai-extracted, not yet checked against the PDF)
+objectives:
+  - Put the main events of heart development in order, from the heart tube to the valves.
+  - Say which ages are counted from fertilisation, and why a clinician must convert them before comparing with a pregnancy dated from the last period.
+  - Name the structures that form at each stage, so the defects of chapters 1 to 25 of Volume 2 can be placed against them.
+sections:
+  - heading: A warning about dates
+    blocks:
+      - kind: framing
+        text: "Embryology papers count age from fertilisation. Pregnancy is usually dated from the last menstrual period, which is earlier. A week number in this chapter is therefore not the same as a pregnancy week number. How many weeks to add is not in the ledger yet, and it is listed under missing claims. Until it is, do not compare the two without checking."
+      - text: "The source used in this chapter dates events in days or weeks after fertilisation, not from the last menstrual period."
+        claims: [HK22-001]
+  - heading: The tube and its first turns
+    blocks:
+      - text: "The heart first becomes recognisable as a heart at Carnegie stage 9, about 26 days after fertilisation. It starts to beat at stage 10, about 28 days after fertilisation."
+        claims: [HK22-002, HK22-003]
+        figure:
+          file: heart-development-timeline.svg
+          alt: "Timeline of heart development in days after fertilisation, from the first recognisable heart to the atrioventricular valve leaflets"
+      - text: "At stage 10 the heart is a single tube lined by endocardium, and looping begins, marked by the appearance of the transverse pericardial sinus."
+        claims: [HK22-004]
+  - heading: Chambers and canal
+    blocks:
+      - text: "The atrioventricular canal becomes recognisable at stage 12, about 30 days after fertilisation."
+        claims: [HK22-005]
+      - text: "By stage 13, about 32 days after fertilisation, the systemic venous sinus drains only into the right atrium."
+        claims: [HK22-006]
+      - text: "At stage 14, about 34 days after fertilisation, the muscular ventricular septum becomes recognisable. The atrioventricular cushions divide the canal into left and right passages, and the primary atrial septum begins to form."
+        claims: [HK22-007]
+  - heading: Septation
+    blocks:
+      - text: "The secondary atrial foramen forms at stage 15, about 36 days after fertilisation."
+        claims: [HK22-009]
+      - text: "At stage 17, about 40 days after fertilisation, the atrioventricular cushions fuse and the primary atrial foramen closes."
+        claims: [HK22-011]
+      - text: "Septation at the venous pole is completed at about 6 weeks."
+        claims: [HK22-008]
+      - text: "At stage 20, about 49 days after fertilisation, the membranous septum closes the middle interventricular foramen. Remodelling of that foramen is complete at about 7 weeks."
+        claims: [HK22-013]
+  - heading: The outflow tract and the valves
+    blocks:
+      - text: "Outflow tract septation begins at stage 14, with neural crest and ridges appearing. The sites of the arterial valves become recognisable at stage 15."
+        claims: [HK22-010]
+      - text: "At stage 18, about 43 days after fertilisation, the outflow tract ridges fuse along their full length and the arterial valve leaflets take cup shape. Outflow tract septation is complete at this stage."
+        claims: [HK22-012]
+      - text: "At stage 23, about 56 days after fertilisation, the atrioventricular valve leaflets are forming. This is the last stage reconstructed in the source."
+        claims: [HK22-014]
+  - heading: Where the defects of Volume 2 fit
+    blocks:
+      - kind: framing
+        text: "A structure can only be disturbed while it is forming. The structures above map onto the lesion chapters of Volume 2: venous return and the atria (chapters 4 and 12), the atrioventricular canal and septa (chapters 13, 14 and 22), and the outflow tract and arterial valves (chapters 3, 15, 16, 19 and 20). The source dates the structures. It does not say which defect results from a disturbance at which stage, and this book does not claim it."
+missing_claims:
+  - "The link between a stage of heart development and the defect that follows from a disturbance at that stage, week by week. Needs a second source (a developmental review that ties malformations to stages), harvested and checked by a model other than Claude."
+  - "How to convert weeks after fertilisation to weeks from the last menstrual period, and the span of the embryonic period in pregnancy weeks. Needs a source; the book must state it plainly."
+  - "Heart tube formation from the heart fields before stage 9 (stage 8 and earlier), and the origin of the second heart field. The first harvest started at the beating heart."
+  - "Development of the aortic arches and the great veins (the arch artery system, the cardinal veins), which chapters 10, 11 and 12 and the arch chapters of Volume 2 depend on."
+  - "Normal changes after the embryonic period: valve maturation, the foramen ovale, the ductus arteriosus, and the move to the fetal circulation."
+  - "Why genes and exposures disturb these stages, including the neural crest. This sits with chapters 16 and 17."
+drills:
+  - id: A2-Q01
+    question: From what point are the ages in this chapter counted?
+    options:
+      - Fertilisation
+      - The last menstrual period
+      - The date of the first scan
+      - The date of birth
+    answer: 0
+    explanation: The source counts days and weeks after fertilisation, so they cannot be compared directly with a pregnancy dated from the last period.
+    claims: [HK22-001]
+  - id: A2-Q02
+    question: At which Carnegie stage does the heart start to beat?
+    options:
+      - Stage 10
+      - Stage 9
+      - Stage 14
+      - Stage 18
+    answer: 0
+    explanation: The heart starts to beat at stage 10, about 28 days after fertilisation. It is first recognisable as a heart at stage 9.
+    claims: [HK22-002, HK22-003]
+  - id: A2-Q03
+    question: What marks the start of cardiac looping at stage 10?
+    options:
+      - The appearance of the transverse pericardial sinus
+      - Closure of the primary atrial foramen
+      - Fusion of the outflow tract ridges
+      - Closure of the middle interventricular foramen
+    answer: 0
+    explanation: Looping begins at stage 10 and is marked by the transverse pericardial sinus.
+    claims: [HK22-004]
+  - id: A2-Q04
+    question: Which event happens at stage 17, about 40 days after fertilisation?
+    options:
+      - The atrioventricular cushions fuse and the primary atrial foramen closes
+      - The heart starts to beat
+      - The membranous septum closes the middle interventricular foramen
+      - Outflow tract septation begins
+    answer: 0
+    explanation: Cushion fusion and closure of the primary atrial foramen are placed at stage 17.
+    claims: [HK22-011]
+  - id: A2-Q05
+    question: When is outflow tract septation complete?
+    options:
+      - At stage 18, about 43 days after fertilisation
+      - At stage 10
+      - At stage 15
+      - At stage 23
+    answer: 0
+    explanation: The outflow tract ridges fuse along their full length at stage 18, and septation is complete then.
+    claims: [HK22-012]
+checklist:
+  title: Before you use an embryology date in counselling
+  items:
+    - text: Say which clock the date is on, fertilisation or last menstrual period
+      claims: [HK22-001]
+    - text: Place the structure in the right stage before saying it can be affected
+      claims: [HK22-007, HK22-012, HK22-013]
+    - text: Do not state which defect follows from which stage until a source for that link is in the ledger
+      claims: [HK22-001]

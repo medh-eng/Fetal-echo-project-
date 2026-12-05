@@ -1,0 +1,128 @@
+id: A10
+title: The ductal arch view
+tier: Detect
+version: 0.1
+summary: Chapter 10. How the ductal arch is seen, in the axial three-vessel-and-trachea view and in the sagittal long-axis view, what normal looks like, and what the sagittal view adds to screening.
+drafted_by: Claude (Sonnet 5.5), 29 Nov 2026, from claims already cross-checked or verified in the ledger
+objectives:
+  - Find the ductal arch in the axial three-vessel-and-trachea view and say where it lies against the aortic arch and the trachea.
+  - Find the ductal arch in the sagittal long-axis view.
+  - Say why the sagittal arch views are not part of routine screening but belong to the fetal echocardiogram.
+  - Say what to record about the ductus, and which findings should prompt further assessment.
+sections:
+  - heading: What the ductal arch is
+    blocks:
+      - kind: framing
+        text: "The ductal arch is the pulmonary trunk continuing into the ductus arteriosus and on to the descending aorta. This chapter is about how to see it. The structure of the right outflow tract is in chapter 8, and the aortic arch is in chapter 11."
+      - text: "In the three-vessel-and-trachea view the main pulmonary artery is seen continuing into the ductus arteriosus. The transverse aortic arch lies just to its right."
+        claims: [IS23-068]
+  - heading: The axial view
+    blocks:
+      - text: "The three-vessel-and-trachea view is a slightly oblique transverse plane, towards the head from the three-vessel view. The trachea is a bright ring around a small fluid-filled space."
+        claims: [IS23-068]
+      - text: "Normally the ductus arteriosus and the aortic arch both run to the left of the trachea and meet at an acute angle, forming a V."
+        claims: [IS23-069]
+        figure:
+          file: 3vt-schematic.svg
+          alt: "Schematic of the axial three-vessel-and-trachea view: the ductus and aortic arch both to the left of the trachea, meeting in a V"
+      - text: "The aortic arch lies slightly nearer the head than the ductal arch. Showing both together may need a small adjustment away from a true axial plane."
+        claims: [IS23-070]
+      - text: "The screening checklist asks for the V-sign, with both arches to the left of the trachea, and for ductal and aortic arches of similar size."
+        claims: [IS23-096]
+      - text: "Colour helps to show the V-sign, and it can show flow going the wrong way in the ductus arteriosus or the aortic arch."
+        claims: [IS23-074]
+  - heading: The sagittal long-axis view
+    blocks:
+      - text: "A sagittal plane just to the left of the fetal midline usually shows the long axis of the ductal arch."
+        claims: [AS23-064]
+      - text: "Sagittal views of the aortic and ductal arches, and assessment of the neck vessels, are not currently part of the routine cardiac screening examination."
+        claims: [IS23-061]
+      - text: "They belong to the fetal echocardiogram. The AHA 2014 statement asks for still and cine images of the standard views, including the aortic and ductal arches."
+        claims: [AH14-006]
+      - text: "Axial, sagittal and parasagittal two-dimensional and colour imaging should trace the ductal and aortic arches and the origins of the head and neck vessels."
+        claims: [AS23-501]
+  - heading: Colour and Doppler of the ductus
+    blocks:
+      - text: "A fetal echocardiogram should include colour Doppler of the ductus arteriosus and the aortic arch."
+        claims: [AH14-008]
+      - text: "Pulsed-wave Doppler is required at the distal ductus arteriosus."
+        claims: [AS23-013]
+      - text: "To assess whether the ductus is restricted, evaluate systolic and diastolic velocities at both the pulmonary and the aortic end, with colour or spectral Doppler or both."
+        claims: [AS23-065]
+      - text: "Measuring the ductus is optional in the standard assessment of arch size and shape. When measured, the optional arch measurements are taken in systole from the long axis of the aortic arch or from the three-vessel-and-trachea view."
+        claims: [AS23-063, AS23-162]
+  - heading: When the ductus looks wrong
+    blocks:
+      - text: "A ductal aneurysm appears late in pregnancy as a pulsatile, tortuous duct on the three-vessel, three-vessel-and-trachea or sagittal arch views."
+        claims: [AS23-512]
+      - text: "Constriction of the ductus arteriosus can be lethal in critical heart disease, and transposition carries the higher risk."
+        claims: [AS23-332]
+      - kind: framing
+        text: "Ductal and arch abnormalities by lesion are in Volume 2: transposition in chapter 19, and the arch lesions in chapters 5, 17 and 18."
+missing_claims:
+  - "What the normal ductal arch looks like in the sagittal plane (its shape and how it differs from the aortic arch) and how to tell the two apart. The ledger holds where to find it, not how it looks."
+  - "The normal pulsed-Doppler waveform and the velocity ranges of the fetal ductus arteriosus. Velocity numbers must come from the ASE tables or a source checked against them."
+  - "Normal ductal diameter by gestational age, and how it compares with the aortic isthmus. Needs a source (planned for unit XA6)."
+  - "How the ductus changes through pregnancy and why it constricts, including drug exposures. Belongs with chapter 16 (teratogenicity) and needs a source."
+drills:
+  - id: A10-Q01
+    question: In the normal three-vessel-and-trachea view, where do the ductus arteriosus and aortic arch run?
+    options:
+      - Both to the left of the trachea, meeting in a V
+      - Both to the right of the trachea
+      - The ductus to the right and the aortic arch to the left
+      - Both in front of the trachea, without meeting
+    answer: 0
+    explanation: Both arches normally run to the left of the trachea and meet at an acute angle, forming a V.
+    claims: [IS23-069]
+  - id: A10-Q02
+    question: Where is the sagittal plane that usually shows the long axis of the ductal arch?
+    options:
+      - Just to the left of the fetal midline
+      - Exactly at the fetal midline
+      - Just to the right of the fetal midline
+      - A plane through the four-chamber view
+    answer: 0
+    explanation: A sagittal plane just left of the midline usually shows the ductal arch in its long axis.
+    claims: [AS23-064]
+  - id: A10-Q03
+    question: Are the sagittal arch views part of the routine cardiac screening examination?
+    options:
+      - No, they are not currently part of it
+      - Yes, they are required in every screen
+      - Only in the first trimester
+      - Only for twin pregnancies
+    answer: 0
+    explanation: ISUOG says sagittal views of the arches and the neck vessels are not currently part of routine screening. They are part of the fetal echocardiogram.
+    claims: [IS23-061, AH14-006]
+  - id: A10-Q04
+    question: How is ductal restriction assessed?
+    options:
+      - Systolic and diastolic velocities at both the pulmonary and the aortic end, with colour or spectral Doppler or both
+      - By measuring the ductus alone in the four-chamber view
+      - By M-mode of the ductus
+      - It cannot be assessed before birth
+    answer: 0
+    explanation: Velocities are assessed at both ends of the ductus in systole and in diastole.
+    claims: [AS23-065]
+  - id: A10-Q05
+    question: Why may it be hard to show both arches in one true axial plane?
+    options:
+      - The aortic arch lies slightly nearer the head than the ductal arch
+      - The ductal arch is absent in the third trimester
+      - The trachea hides the ductus
+      - The arches lie on opposite sides of the spine
+    answer: 0
+    explanation: The aortic arch is more cranial, so a small adjustment away from a true axial plane may be needed.
+    claims: [IS23-070]
+checklist:
+  title: Before you report the ductal arch
+  items:
+    - text: Axial view shows the V-sign, with both arches to the left of the trachea
+      claims: [IS23-069, IS23-096]
+    - text: Ductal and aortic arches look similar in size
+      claims: [IS23-096]
+    - text: Colour shows the direction of flow in the ductus and the arch
+      claims: [IS23-074, AH14-008]
+    - text: If a fetal echocardiogram is being done, the sagittal ductal arch is imaged and the distal ductus is sampled with pulsed Doppler
+      claims: [AS23-064, AS23-013]

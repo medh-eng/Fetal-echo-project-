@@ -5,6 +5,9 @@ Needs: C = cardiology review (no co-editor; Dr Kunda decides), S = other special
 
 | Unit | Title | Tier | Source held | Harvested | Cross-checked | Drafted | Audited | Signed | Detail | Next step |
 |---|---|---|---|---|---|---|---|---|---|---|
+| A1 | What fetal echocardiography is, who should perform it, and why it is needed | Detect | yes | yes | yes | yes | - | - | 17/20 claims verified | Audit by a non-Claude model |
+| A10 | The ductal arch view | Detect | yes | yes | yes | yes | - | - | 10/16 claims verified | Audit by a non-Claude model |
+| A11 | The aortic arch view | Detect | yes | yes | yes | yes | - | - | 14/23 claims verified | Audit by a non-Claude model |
 | D0 | Why hearts are missed | Detect | yes | yes | yes | yes | yes | yes | 19/19 claims verified | Release |
 | D1 | The normal heart in five views | Detect | yes | yes | yes | yes | yes | yes | 62/62 claims verified | Release |
 | D2 | Setting up the machine for the heart | Detect | yes | yes | - | yes | yes | - | 17/18 claims verified | Cross-check 1 claim(s) |
@@ -22,6 +25,7 @@ Needs: C = cardiology review (no co-editor; Dr Kunda decides), S = other special
 | D14 | Scanning with limited equipment | Detect | - | - | - | - | - | - | TO FIND · needs K | Source search; Dr Kunda's practical teaching (gemini task S1) |
 | F1 | Ultrasound modes used in fetal echocardiography | Foundation | yes | yes | - | yes | yes | - | 35/36 claims verified | Cross-check 1 claim(s) |
 | F2 | Fetal rhythm: tools and mechanisms | Foundation | yes | yes | - | yes | yes | - | 27/29 claims verified | Cross-check 2 claim(s) |
+| A2 | Heart embryology and the timing of development | Diagnose | yes | yes | - | yes | - | - | 0/14 claims verified | Cross-check 14 claim(s); audit |
 | XA1 | Cardiac embryology: what breaks when | Diagnose | - | - | - | - | - | - | TO FIND · needs C | Source search for an open-access embryology review (gemini task S1) |
 | XA2 | Genetics of congenital heart disease and the work-up after diagnosis | Diagnose | yes | yes | yes | yes | yes | - | 0/20 claims verified | Editor sign-off |
 | XA3 | Fetal circulation and the transition at birth | Diagnose | - | - | - | - | - | - | TO FIND · needs C | Source search (gemini task S1) |
@@ -57,4 +61,4 @@ Needs: C = cardiology review (no co-editor; Dr Kunda decides), S = other special
 | Z8 | Palliative care and bereavement | Decide | - | - | - | - | - | - | TO FIND · needs S | Source search (gemini task S1) |
 | Z9 | Building a fetal cardiac service and referral network | Decide | - | - | - | - | - | - | TO FIND · needs K | Dr Kunda's own experience recorded as claims (editor) |
 
-**51 units.** Source held: 33; Harvested: 33; Cross-checked: 22; Drafted: 33; Audited: 29; Signed: 6.
+**55 units.** Source held: 37; Harvested: 37; Cross-checked: 25; Drafted: 37; Audited: 29; Signed: 6.

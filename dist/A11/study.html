@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The aortic arch view</title>
+<style>
+:root{--ink:#1c2430;--mute:#5d6b7a;--line:#d9dee5;--bg:#f6f4ef;--card:#fff;--accent:#9b2c3f;--ok:#1f6f4a;--bad:#a23b2a}
+*{box-sizing:border-box}body{margin:0;font:17px/1.55 Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg)}
+main{max-width:720px;margin:0 auto;padding:20px 18px 80px}
+h1{font-size:1.7rem;line-height:1.2;margin:.4em 0 .2em}h2{font-size:1.15rem;margin:1.6em 0 .4em}
+.meta,.small{font:13px/1.4 system-ui,sans-serif;color:var(--mute)}
+.banner{font:14px/1.4 system-ui,sans-serif;background:#fff3cd;border:1px solid #e0c97a;padding:10px 12px;border-radius:6px;margin:12px 0}
+.banner.ok{background:#e3f3ea;border-color:#9ccdb3}
+nav{display:flex;gap:8px;margin:16px 0;border-bottom:1px solid var(--line)}
+nav button{font:15px system-ui,sans-serif;background:none;border:0;border-bottom:3px solid transparent;padding:8px 4px;margin-right:12px;cursor:pointer;color:var(--mute)}
+nav button[aria-selected=true]{color:var(--ink);border-color:var(--accent);font-weight:600}
+sup{font:11px system-ui,sans-serif;color:var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px;margin:14px 0}
+.opt{display:block;width:100%;text-align:left;font:16px/1.4 system-ui,sans-serif;background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px;margin:8px 0;cursor:pointer;color:var(--ink)}
+.opt:hover:not(:disabled){border-color:var(--ink)}.opt.right{border-color:var(--ok);background:#e3f3ea}.opt.wrong{border-color:var(--bad);background:#f7e4e0}
+.next{font:15px system-ui,sans-serif;background:var(--ink);color:#fff;border:0;border-radius:8px;padding:10px 18px;cursor:pointer;margin-top:8px}
+ol.refs{font:14px/1.45 system-ui,sans-serif;color:var(--mute);padding-left:22px}
+ul{padding-left:22px}[hidden]{display:none}table{border-collapse:collapse;width:100%;font:14px/1.4 system-ui,sans-serif;margin:10px 0}th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}th{background:#eee}
+</style></head><body><main>
+<div class="meta">Fetal Echo Project &middot; Unit A11 &middot; Detect tier &middot; v0.1</div>
+<h1>The aortic arch view</h1>
+<div class="banner ">DRAFT - NOT FOR CLINICAL USE. Contains claims with status &#x27;ai-cross-checked&#x27; that no clinician has verified.</div>
+<nav role="tablist"><button id="t-read" aria-selected="true">Read</button><button id="t-drill" aria-selected="false">Drill</button></nav>
+<section id="read"><h2>You will be able to</h2><ul><li>Find the aortic arch in the axial three-vessel-and-trachea view and say on which side of the trachea it normally lies.</li><li>Find the aortic arch in the sagittal long-axis view and say what the view must establish.</li><li>State which pulsed-Doppler sites of the arch this course requires, and why.</li><li>Say which arch findings should prompt a search for coarctation, a right arch or a ring.</li></ul>
+<h2>What the aortic arch view is for</h2>
+<p>The aortic arch is the continuation of the ascending aorta over to the descending aorta. This chapter is about how to see it and what to record. Arch lesions are in Volume 2. The ductal arch is in chapter 10.</p>
+<p>The arch joins the descending aorta on the left of the trachea in the normal three-vessel-and-trachea view.<sup>1</sup></p>
+<h2>The axial view</h2>
+<p>In the three-vessel-and-trachea view the transverse aortic arch lies just to the right of the pulmonary trunk as it continues into the ductus.<sup>2</sup></p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" role="img" aria-label="Schematic of the axial three-vessel-and-trachea view" font-family="Arial, sans-serif" font-size="13">
+<rect x="1" y="1" width="638" height="378" fill="#fbfcfd" stroke="#c9d1da"/>
+<text x="320" y="22" text-anchor="middle" font-weight="bold">Three-vessel-and-trachea view (schematic, axial plane)</text>
+<text x="320" y="44" text-anchor="middle" fill="#5d6b7a">Anterior (front)</text>
+<text x="320" y="372" text-anchor="middle" fill="#5d6b7a">Posterior (spine side)</text>
+<text x="14" y="250" fill="#5d6b7a">Fetal left</text>
+<text x="626" y="250" text-anchor="end" fill="#5d6b7a">Fetal right</text>
+<!-- ductal arch: from pulmonary trunk (front-left) to descending aorta -->
+<path d="M150 95 C165 190 230 250 300 262" fill="none" stroke="#2f6fb0" stroke-width="30" stroke-linecap="round" opacity=".85"/>
+<!-- aortic arch: from ascending aorta (front, right of pulmonary trunk) to descending aorta -->
+<path d="M350 100 C345 190 320 245 300 262" fill="none" stroke="#c0392b" stroke-width="24" stroke-linecap="round" opacity=".85"/>
+<circle cx="300" cy="268" r="19" fill="#c0392b" opacity=".9"/>
+<!-- trachea -->
+<circle cx="415" cy="248" r="24" fill="#ffffff" stroke="#444" stroke-width="5"/>
+<circle cx="415" cy="248" r="8" fill="#9ec9e8"/>
+<!-- SVC -->
+<circle cx="530" cy="150" r="22" fill="#6a5acd" opacity=".8"/>
+<!-- thymus -->
+<path d="M170 62 Q300 40 430 62" fill="none" stroke="#999" stroke-width="2" stroke-dasharray="5 5"/>
+<!-- spine -->
+<circle cx="320" cy="322" r="18" fill="#e6e0d4" stroke="#8a8272" stroke-width="2"/>
+<text x="40" y="76" font-weight="bold" fill="#2f6fb0">Pulmonary trunk</text>
+<text x="40" y="92" fill="#2f6fb0">into the ductus</text>
+<text x="355" y="82" text-anchor="middle" font-weight="bold" fill="#c0392b">Aortic arch</text>
+<text x="250" y="296" text-anchor="middle" font-weight="bold" fill="#c0392b">Descending aorta</text>
+<text x="415" y="294" text-anchor="middle">Trachea</text>
+<text x="530" y="188" text-anchor="middle" fill="#6a5acd" font-weight="bold">Superior vena cava</text>
+<text x="320" y="326" text-anchor="middle" fill="#6b6354" font-size="11">Spine</text>
+<text x="320" y="352" text-anchor="middle" fill="#5d6b7a" font-size="12">Both arches pass left of the trachea and meet in a V (IS23-069). Schematic, not to scale.</text>
+<text x="445" y="66" fill="#777">thymus lies in front</text>
+<text x="320" y="108" text-anchor="middle" fill="#1c2430" opacity="0"> </text>
+</svg>
+</figure>
+<p>Normally the aortic arch and the ductus both run to the left of the trachea and meet at an acute angle, forming a V.<sup>3</sup></p>
+<p>The aortic arch is slightly more cranial than the ductal arch.<sup>4</sup></p>
+<p>Colour Doppler should show that the arch is patent and which way it flows.<sup>5</sup></p>
+<p>ISUOG says this view is likely to enable detection of coarctation, right aortic arch and double aortic arch. It is particularly useful for coarctation, vascular rings and an aberrant right subclavian artery.<sup>6,7</sup></p>
+<h2>The sagittal long-axis view</h2>
+<p>The parasagittal aortic arch view should establish continuity from the ascending to the descending aorta.<sup>8</sup></p>
+<p>The examiner should assess the ascending aorta, transverse arch and isthmus for hypoplasia.<sup>9</sup></p>
+<p>Sagittal views of the arches and assessment of the neck vessels are not currently part of the routine cardiac screening examination. They belong to the fetal echocardiogram.<sup>10,11</sup></p>
+<p>Imaging should trace the ductal and aortic arches and the origins of the head and neck vessels, in axial, sagittal and parasagittal planes, with two-dimensional and colour imaging.<sup>12</sup></p>
+<h2>Sidedness and branching</h2>
+<p>Aortic arch sidedness must be documented at least once in pregnancy, and an attempt made to define the branching pattern. This matters most when the aortic and ductal arches lie on opposite sides of the trachea.<sup>13</sup></p>
+<h2>Doppler of the arch in this course</h2>
+<p>The ASE&#x27;s Table 6 lists the pulsed-wave sites that are required in a fetal echocardiogram. It names the aortic outflow and the distal ductus. It marks a great-artery and arch row, naming the transverse aortic segment and the isthmus, as optional.<sup>14,15</sup></p>
+<p>In this course, pulsed-wave Doppler of the transverse aortic arch and the aortic isthmus is taught as required in the complete fetal echocardiogram. This follows the text of the ASE guideline, which includes the arches in the minimum pulsed-wave assessment, and not its Table 6.<sup>16</sup></p>
+<p>The AHA 2014 statement says it is reasonable to include pulsed Doppler of the aortic and ductal arches.<sup>17</sup></p>
+<p>Measuring the aortic isthmus is optional. Optional arch measurements are taken in systole from the long axis of the aortic arch or from the three-vessel-and-trachea view. They compare the transverse aortic arch with the ductal arch, and the isthmus with the distal ductus.<sup>18,19</sup></p>
+<h2>When the arch looks wrong</h2>
+<p>Coarctation is suggested by a right ventricle larger than the left, an ascending aorta smaller than the superior vena cava, and a small transverse arch and isthmus.<sup>20</sup></p>
+<p>Isolated coarctation is suspected when the transverse aorta is smaller than the ductal arch.<sup>21</sup></p>
+<p>The aortic arch is at risk in any lesion with subaortic obstruction or a subpulmonary ventricular septal defect, and should be imaged in axial and sagittal planes.<sup>22</sup></p>
+<p>In aortic stenosis, reversed flow in the transverse arch predicts severe obstruction.<sup>23</sup></p>
+<p>Arch lesions are covered in Volume 2: coarctation and interruption in chapter 5, double aortic arch in chapter 17 and right aortic arch in chapter 18.</p>
+<h2>Before you report the aortic arch</h2><ul><li>Axial view shows the arch to the left of the trachea, meeting the ductus in a V<sup>3,1</sup></li><li>Colour shows the arch is patent and the direction of flow<sup>5</sup></li><li>Arch sidedness is written down, and the branching defined where possible<sup>13</sup></li><li>In a fetal echocardiogram, the sagittal arch shows continuity, with the ascending aorta, transverse arch and isthmus checked for hypoplasia<sup>8,9</sup></li><li>Pulsed Doppler of the transverse arch and isthmus is recorded, as this course requires<sup>16</sup></li></ul>
+<h2>Still to be written</h2><ul class='small'><li>What the normal aortic arch looks like in the sagittal plane (its shape and branches) and how to tell it from the ductal arch. The ledger holds what the view must establish, not how it looks.</li><li>The normal pulsed-Doppler waveform of the aortic arch and isthmus, and the velocity ranges by gestational age. Numbers must come from the ASE tables or a source checked against them.</li><li>Normal arch and isthmus diameters and Z-scores by gestational age. Needs a source (planned for unit XA6).</li><li>The usual branching pattern of the head and neck vessels and how to show it. The ledger says to attempt it, not how.</li></ul>
+<h2>References</h2><ol class='refs'>
+<li>Moon-Grady AJ, Donofrio MT, Gelehrter S, Hornberger L, Kreeger J, Lee W, et al.. Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update from the American Society of Echocardiography. J Am Soc Echocardiogr. 2023 36(7):679-723. doi:10.1016/j.echo.2023.04.014 &ndash; III.E. Standard Views and Imaging Planes, Three-vessel-and-trachea view, p. 689; Figure 6, p. 687. <em>AS23-057, expert-verified</em></li>
+<li>Carvalho JS, Axt-Fliedner R, Chaoui R, Copel JA, Cuneo BF, Goff D, et al.. ISUOG Practice Guidelines (updated): fetal cardiac screening. Ultrasound Obstet Gynecol. 2023 61:788-803. doi:10.1002/uog.26224 &ndash; RVOT view, 3VV and 3VTV, last paragraph of p. 794 continuing on p. 796; Figure 9, p. 796. <em>IS23-068, expert-verified</em></li>
+<li>Carvalho JS, Axt-Fliedner R, Chaoui R, Copel JA, Cuneo BF, Goff D, et al.. ISUOG Practice Guidelines (updated): fetal cardiac screening. Ultrasound Obstet Gynecol. 2023 61:788-803. doi:10.1002/uog.26224 &ndash; RVOT view, 3VV and 3VTV, p. 796; Figure 9; Appendix 1. <em>IS23-069, expert-verified</em></li>
+<li>Carvalho JS, Axt-Fliedner R, Chaoui R, Copel JA, Cuneo BF, Goff D, et al.. ISUOG Practice Guidelines (updated): fetal cardiac screening. Ultrasound Obstet Gynecol. 2023 61:788-803. doi:10.1002/uog.26224 &ndash; RVOT view, 3VV and 3VTV, p. 796. <em>IS23-070, expert-verified</em></li>
+<li>Moon-Grady AJ, Donofrio MT, Gelehrter S, Hornberger L, Kreeger J, Lee W, et al.. Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update from the American Society of Echocardiography. J Am Soc Echocardiogr. 2023 36(7):679-723. doi:10.1016/j.echo.2023.04.014 &ndash; III.E. Standard Views and Imaging Planes, Three-vessel-and-trachea view, p. 689. <em>AS23-058, expert-verified</em></li>
+<li>Carvalho JS, Axt-Fliedner R, Chaoui R, Copel JA, Cuneo BF, Goff D, et al.. ISUOG Practice Guidelines (updated): fetal cardiac screening. Ultrasound Obstet Gynecol. 2023 61:788-803. doi:10.1002/uog.26224 &ndash; RVOT view, 3VV and 3VTV, p. 796. <em>IS23-071, expert-verified</em></li>
+<li>Carvalho JS, Axt-Fliedner R, Chaoui R, Copel JA, Cuneo BF, Goff D, et al.. ISUOG Practice Guidelines (updated): fetal cardiac screening. Ultrasound Obstet Gynecol. 2023 61:788-803. doi:10.1002/uog.26224 &ndash; Outflow-tract, three-vessel and three-vessel-and-trachea views, p. 793. <em>IS23-054, expert-verified</em></li>
+<li>Moon-Grady AJ, Donofrio MT, Gelehrter S, Hornberger L, Kreeger J, Lee W, et al.. Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update from the American Society of Echocardiography. J Am Soc Echocardiogr. 2023 36(7):679-723. doi:10.1016/j.echo.2023.04.014 &ndash; III.E. Standard Views and Imaging Planes, Long-axis view of the aortic arch, p. 689; Figure 8B, p. 688. <em>AS23-061, expert-verified</em></li>
+<li>Moon-Grady AJ, Donofrio MT, Gelehrter S, Hornberger L, Kreeger J, Lee W, et al.. Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update from the American Society of Echocardiography. J Am Soc Echocardiogr. 2023 36(7):679-723. doi:10.1016/j.echo.2023.04.014 &ndash; III.E. Standard Views and Imaging Planes, Long-axis view of the aortic arch, p. 689. <em>AS23-062, expert-verified</em></li>
+<li>Carvalho JS, Axt-Fliedner R, Chaoui R, Copel JA, Cuneo BF, Goff D, et al.. ISUOG Practice Guidelines (updated): fetal cardiac screening. Ultrasound Obstet Gynecol. 2023 61:788-803. doi:10.1002/uog.26224 &ndash; LVOT view, p. 794. <em>IS23-061, expert-verified</em></li>
+<li>Donofrio MT, Moon-Grady AJ, Hornberger LK, Copel JA, Sklansky MS, Abuhamad A, et al.. Diagnosis and Treatment of Fetal Cardiac Disease: A Scientific Statement From the American Heart Association. Circulation. 2014 129(21):2183-2242. doi:10.1161/01.cir.0000437597.44550.5d &ndash; Recommendations, Fetal Echocardiogram, p. 2226, recommendation 6. <em>AH14-006, ai-cross-checked</em></li>
+<li>Moon-Grady AJ, Donofrio MT, Gelehrter S, Hornberger L, Kreeger J, Lee W, et al.. Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update from the American Society of Echocardiography. J Am Soc Echocardiogr. 2023 36(7):679-723. doi:10.1016/j.echo.2023.04.014 &ndash; IV.C.v Isolated Arch Abnormalities, p. 717. <em>AS23-501, ai-cross-checked</em></li>
+<li>Moon-Grady AJ, Donofrio MT, Gelehrter S, Hornberger L, Kreeger J, Lee W, et al.. Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update from the American Society of Echocardiography. J Am Soc Echocardiogr. 2023 36(7):679-723. doi:10.1016/j.echo.2023.04.014 &ndash; IV.C.iii Key Points, p. 715. <em>AS23-307, ai-cross-checked</em></li>
+<li>Moon-Grady AJ, Donofrio MT, Gelehrter S, Hornberger L, Kreeger J, Lee W, et al.. Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update from the American Society of Echocardiography. J Am Soc Echocardiogr. 2023 36(7):679-723. doi:10.1016/j.echo.2023.04.014 &ndash; Table 6, p. 693. <em>AS23-013, expert-verified</em></li>
+<li>Moon-Grady AJ, Donofrio MT, Gelehrter S, Hornberger L, Kreeger J, Lee W, et al.. Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update from the American Society of Echocardiography. J Am Soc Echocardiogr. 2023 36(7):679-723. doi:10.1016/j.echo.2023.04.014 &ndash; Table 6, p. 693. <em>AS23-014, expert-verified</em></li>
+<li>Shahane K. Teaching decisions of the editor-in-chief, Dr Kunda Shahane (MBBS, MS ObGy, FIFM), Mayflower Clinic, Nagpur. 2026 &ndash; Editor&#x27;s decision on question Q1, 21 Nov 2026 (ASE 2023 text p. 689 against Table 6 p. 693). <em>ED-001, expert-verified</em></li>
+<li>Donofrio MT, Moon-Grady AJ, Hornberger LK, Copel JA, Sklansky MS, Abuhamad A, et al.. Diagnosis and Treatment of Fetal Cardiac Disease: A Scientific Statement From the American Heart Association. Circulation. 2014 129(21):2183-2242. doi:10.1161/01.cir.0000437597.44550.5d &ndash; Recommendations, Fetal Echocardiogram, p. 2226, recommendation 11. <em>AH14-011, ai-cross-checked</em></li>
+<li>Moon-Grady AJ, Donofrio MT, Gelehrter S, Hornberger L, Kreeger J, Lee W, et al.. Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update from the American Society of Echocardiography. J Am Soc Echocardiogr. 2023 36(7):679-723. doi:10.1016/j.echo.2023.04.014 &ndash; III.E. Standard Views and Imaging Planes, Table 3, aortic and ductal arch morphology row, p. 686. <em>AS23-063, expert-verified</em></li>
+<li>Moon-Grady AJ, Donofrio MT, Gelehrter S, Hornberger L, Kreeger J, Lee W, et al.. Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update from the American Society of Echocardiography. J Am Soc Echocardiogr. 2023 36(7):679-723. doi:10.1016/j.echo.2023.04.014 &ndash; Table 4 (measurements), p. 691. <em>AS23-162, ai-cross-checked</em></li>
+<li>Moon-Grady AJ, Donofrio MT, Gelehrter S, Hornberger L, Kreeger J, Lee W, et al.. Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update from the American Society of Echocardiography. J Am Soc Echocardiogr. 2023 36(7):679-723. doi:10.1016/j.echo.2023.04.014 &ndash; Table 13 (lesion-specific evaluation), p. 709. <em>AS23-443, ai-cross-checked</em></li>
+<li>Moon-Grady AJ, Donofrio MT, Gelehrter S, Hornberger L, Kreeger J, Lee W, et al.. Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update from the American Society of Echocardiography. J Am Soc Echocardiogr. 2023 36(7):679-723. doi:10.1016/j.echo.2023.04.014 &ndash; Figure 30D caption, p. 718. <em>AS23-446, ai-cross-checked</em></li>
+<li>Moon-Grady AJ, Donofrio MT, Gelehrter S, Hornberger L, Kreeger J, Lee W, et al.. Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update from the American Society of Echocardiography. J Am Soc Echocardiogr. 2023 36(7):679-723. doi:10.1016/j.echo.2023.04.014 &ndash; IV.C.iii Key Points, p. 715. <em>AS23-308, ai-cross-checked</em></li>
+<li>Moon-Grady AJ, Donofrio MT, Gelehrter S, Hornberger L, Kreeger J, Lee W, et al.. Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update from the American Society of Echocardiography. J Am Soc Echocardiogr. 2023 36(7):679-723. doi:10.1016/j.echo.2023.04.014 &ndash; Table 13 (lesion-specific evaluation), p. 708. <em>AS23-413, ai-cross-checked</em></li>
+</ol></section>
+<section id="drill" hidden><div id="quiz"></div></section>
+</main>
+<script>
+const DATA = {"unit": "A11", "title": "The aortic arch view", "status": "ai-cross-checked", "items": [{"id": "A11-Q01", "question": "What must the parasagittal aortic arch view establish?", "options": ["Continuity from the ascending to the descending aorta", "The size of the left atrium", "The position of the stomach", "The rate of the heart"], "answer": 0, "explanation": "The view should establish continuity of the aorta, and the arch parts should be assessed for hypoplasia.", "claims": ["AS23-061", "AS23-062"], "status": "expert-verified"}, {"id": "A11-Q02", "question": "In the normal three-vessel-and-trachea view, on which side of the trachea does the aortic arch run?", "options": ["The left", "The right", "Both sides", "In front of it, with no side"], "answer": 0, "explanation": "Normally the aortic arch and the ductus both run to the left of the trachea and meet in a V.", "claims": ["IS23-069", "AS23-057"], "status": "expert-verified"}, {"id": "A11-Q03", "question": "How does this course treat pulsed-wave Doppler of the transverse aortic arch and the isthmus?", "options": ["As required in the complete fetal echocardiogram", "As optional, as in the ASE's Table 6", "As needed only in the third trimester", "As a screening requirement"], "answer": 0, "explanation": "The editor's decision follows the ASE text rather than its Table 6, and makes the arch Doppler required in the complete examination.", "claims": ["ED-001", "AS23-014"], "status": "expert-verified"}, {"id": "A11-Q04", "question": "What should be documented at least once in every pregnancy?", "options": ["The side of the aortic arch, and an attempt to define its branching", "The weight of the fetus", "The velocity of the umbilical vein", "The colour of the Doppler scale"], "answer": 0, "explanation": "Arch sidedness must be documented at least once, with an attempt to define the branching, especially when the two arches lie on opposite sides of the trachea.", "claims": ["AS23-307"], "status": "ai-cross-checked"}, {"id": "A11-Q05", "question": "Which finding suggests isolated coarctation?", "options": ["A transverse aorta smaller than the ductal arch", "An aortic arch larger than the ductal arch", "A double V-sign", "A normal isthmus with reversed flow in the vein"], "answer": 0, "explanation": "Isolated coarctation is suspected when the transverse aorta is smaller than the ductal arch.", "claims": ["AS23-446"], "status": "ai-cross-checked"}]};
+const $ = s => document.querySelector(s);
+function tab(which){
+  $('#read').hidden = which !== 'read'; $('#drill').hidden = which !== 'drill';
+  $('#t-read').setAttribute('aria-selected', which === 'read');
+  $('#t-drill').setAttribute('aria-selected', which === 'drill');
+}
+$('#t-read').onclick = () => tab('read');
+$('#t-drill').onclick = () => { tab('drill'); if (!started) start(); };
+function shuffle(a){ a = a.slice(); for (let i = a.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function esc(s){ const d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
+let started = false, queue = [], pos = 0, score = 0;
+function start(){ started = true; queue = shuffle(DATA.items); pos = 0; score = 0; show(); }
+function show(){
+  const q = $('#quiz');
+  if (pos >= queue.length){
+    q.innerHTML = '<div class="card"><h2 style="margin-top:0">' + score + ' of ' + queue.length + ' correct</h2><p class="small">Missed items come back first next time once scheduling is added.</p><button class="next" id="again">Go again</button></div>';
+    $('#again').onclick = start; return;
+  }
+  const it = queue[pos];
+  const opts = shuffle(it.options.map((text, i) => ({ text, correct: i === it.answer })));
+  q.innerHTML = '<div class="card"><div class="small">Question ' + (pos + 1) + ' of ' + queue.length + '</div><p><strong>' + esc(it.question) + '</strong></p><div id="opts"></div><div id="fb"></div></div>';
+  opts.forEach(o => {
+    const b = document.createElement('button'); b.className = 'opt'; b.textContent = o.text;
+    b.onclick = () => {
+      document.querySelectorAll('.opt').forEach((x, k) => { x.disabled = true; if (opts[k].correct) x.classList.add('right'); });
+      if (o.correct) score++; else b.classList.add('wrong');
+      $('#fb').innerHTML = '<p>' + esc(it.explanation) + '</p><div class="small">Rests on ' + it.claims.join(', ') + ' (' + it.status + ')</div><button class="next" id="nx">Next</button>';
+      $('#nx').onclick = () => { pos++; show(); };
+    };
+    $('#opts').appendChild(b);
+  });
+}
+</script></body></html>

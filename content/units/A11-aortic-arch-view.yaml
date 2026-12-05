@@ -1,0 +1,138 @@
+id: A11
+title: The aortic arch view
+tier: Detect
+version: 0.1
+summary: Chapter 11. How the aortic arch is seen, in the axial three-vessel-and-trachea view and in the sagittal long-axis view, what to check, and which Doppler this course requires.
+drafted_by: Claude (Sonnet 5.5), 29 Nov 2026, from claims already cross-checked or verified in the ledger
+objectives:
+  - Find the aortic arch in the axial three-vessel-and-trachea view and say on which side of the trachea it normally lies.
+  - Find the aortic arch in the sagittal long-axis view and say what the view must establish.
+  - State which pulsed-Doppler sites of the arch this course requires, and why.
+  - Say which arch findings should prompt a search for coarctation, a right arch or a ring.
+sections:
+  - heading: What the aortic arch view is for
+    blocks:
+      - kind: framing
+        text: "The aortic arch is the continuation of the ascending aorta over to the descending aorta. This chapter is about how to see it and what to record. Arch lesions are in Volume 2. The ductal arch is in chapter 10."
+      - text: "The arch joins the descending aorta on the left of the trachea in the normal three-vessel-and-trachea view."
+        claims: [AS23-057]
+  - heading: The axial view
+    blocks:
+      - text: "In the three-vessel-and-trachea view the transverse aortic arch lies just to the right of the pulmonary trunk as it continues into the ductus."
+        claims: [IS23-068]
+      - text: "Normally the aortic arch and the ductus both run to the left of the trachea and meet at an acute angle, forming a V."
+        claims: [IS23-069]
+        figure:
+          file: 3vt-schematic.svg
+          alt: "Schematic of the axial three-vessel-and-trachea view: the ductus and aortic arch both to the left of the trachea, meeting in a V"
+      - text: "The aortic arch is slightly more cranial than the ductal arch."
+        claims: [IS23-070]
+      - text: "Colour Doppler should show that the arch is patent and which way it flows."
+        claims: [AS23-058]
+      - text: "ISUOG says this view is likely to enable detection of coarctation, right aortic arch and double aortic arch. It is particularly useful for coarctation, vascular rings and an aberrant right subclavian artery."
+        claims: [IS23-071, IS23-054]
+  - heading: The sagittal long-axis view
+    blocks:
+      - text: "The parasagittal aortic arch view should establish continuity from the ascending to the descending aorta."
+        claims: [AS23-061]
+      - text: "The examiner should assess the ascending aorta, transverse arch and isthmus for hypoplasia."
+        claims: [AS23-062]
+      - text: "Sagittal views of the arches and assessment of the neck vessels are not currently part of the routine cardiac screening examination. They belong to the fetal echocardiogram."
+        claims: [IS23-061, AH14-006]
+      - text: "Imaging should trace the ductal and aortic arches and the origins of the head and neck vessels, in axial, sagittal and parasagittal planes, with two-dimensional and colour imaging."
+        claims: [AS23-501]
+  - heading: Sidedness and branching
+    blocks:
+      - text: "Aortic arch sidedness must be documented at least once in pregnancy, and an attempt made to define the branching pattern. This matters most when the aortic and ductal arches lie on opposite sides of the trachea."
+        claims: [AS23-307]
+  - heading: Doppler of the arch in this course
+    blocks:
+      - text: "The ASE's Table 6 lists the pulsed-wave sites that are required in a fetal echocardiogram. It names the aortic outflow and the distal ductus. It marks a great-artery and arch row, naming the transverse aortic segment and the isthmus, as optional."
+        claims: [AS23-013, AS23-014]
+      - text: "In this course, pulsed-wave Doppler of the transverse aortic arch and the aortic isthmus is taught as required in the complete fetal echocardiogram. This follows the text of the ASE guideline, which includes the arches in the minimum pulsed-wave assessment, and not its Table 6."
+        claims: [ED-001]
+      - text: "The AHA 2014 statement says it is reasonable to include pulsed Doppler of the aortic and ductal arches."
+        claims: [AH14-011]
+      - text: "Measuring the aortic isthmus is optional. Optional arch measurements are taken in systole from the long axis of the aortic arch or from the three-vessel-and-trachea view. They compare the transverse aortic arch with the ductal arch, and the isthmus with the distal ductus."
+        claims: [AS23-063, AS23-162]
+  - heading: When the arch looks wrong
+    blocks:
+      - text: "Coarctation is suggested by a right ventricle larger than the left, an ascending aorta smaller than the superior vena cava, and a small transverse arch and isthmus."
+        claims: [AS23-443]
+      - text: "Isolated coarctation is suspected when the transverse aorta is smaller than the ductal arch."
+        claims: [AS23-446]
+      - text: "The aortic arch is at risk in any lesion with subaortic obstruction or a subpulmonary ventricular septal defect, and should be imaged in axial and sagittal planes."
+        claims: [AS23-308]
+      - text: "In aortic stenosis, reversed flow in the transverse arch predicts severe obstruction."
+        claims: [AS23-413]
+      - kind: framing
+        text: "Arch lesions are covered in Volume 2: coarctation and interruption in chapter 5, double aortic arch in chapter 17 and right aortic arch in chapter 18."
+missing_claims:
+  - "What the normal aortic arch looks like in the sagittal plane (its shape and branches) and how to tell it from the ductal arch. The ledger holds what the view must establish, not how it looks."
+  - "The normal pulsed-Doppler waveform of the aortic arch and isthmus, and the velocity ranges by gestational age. Numbers must come from the ASE tables or a source checked against them."
+  - "Normal arch and isthmus diameters and Z-scores by gestational age. Needs a source (planned for unit XA6)."
+  - "The usual branching pattern of the head and neck vessels and how to show it. The ledger says to attempt it, not how."
+drills:
+  - id: A11-Q01
+    question: What must the parasagittal aortic arch view establish?
+    options:
+      - Continuity from the ascending to the descending aorta
+      - The size of the left atrium
+      - The position of the stomach
+      - The rate of the heart
+    answer: 0
+    explanation: The view should establish continuity of the aorta, and the arch parts should be assessed for hypoplasia.
+    claims: [AS23-061, AS23-062]
+  - id: A11-Q02
+    question: In the normal three-vessel-and-trachea view, on which side of the trachea does the aortic arch run?
+    options:
+      - The left
+      - The right
+      - Both sides
+      - In front of it, with no side
+    answer: 0
+    explanation: Normally the aortic arch and the ductus both run to the left of the trachea and meet in a V.
+    claims: [IS23-069, AS23-057]
+  - id: A11-Q03
+    question: How does this course treat pulsed-wave Doppler of the transverse aortic arch and the isthmus?
+    options:
+      - As required in the complete fetal echocardiogram
+      - As optional, as in the ASE's Table 6
+      - As needed only in the third trimester
+      - As a screening requirement
+    answer: 0
+    explanation: The editor's decision follows the ASE text rather than its Table 6, and makes the arch Doppler required in the complete examination.
+    claims: [ED-001, AS23-014]
+  - id: A11-Q04
+    question: What should be documented at least once in every pregnancy?
+    options:
+      - The side of the aortic arch, and an attempt to define its branching
+      - The weight of the fetus
+      - The velocity of the umbilical vein
+      - The colour of the Doppler scale
+    answer: 0
+    explanation: Arch sidedness must be documented at least once, with an attempt to define the branching, especially when the two arches lie on opposite sides of the trachea.
+    claims: [AS23-307]
+  - id: A11-Q05
+    question: Which finding suggests isolated coarctation?
+    options:
+      - A transverse aorta smaller than the ductal arch
+      - An aortic arch larger than the ductal arch
+      - A double V-sign
+      - A normal isthmus with reversed flow in the vein
+    answer: 0
+    explanation: Isolated coarctation is suspected when the transverse aorta is smaller than the ductal arch.
+    claims: [AS23-446]
+checklist:
+  title: Before you report the aortic arch
+  items:
+    - text: Axial view shows the arch to the left of the trachea, meeting the ductus in a V
+      claims: [IS23-069, AS23-057]
+    - text: Colour shows the arch is patent and the direction of flow
+      claims: [AS23-058]
+    - text: Arch sidedness is written down, and the branching defined where possible
+      claims: [AS23-307]
+    - text: In a fetal echocardiogram, the sagittal arch shows continuity, with the ascending aorta, transverse arch and isthmus checked for hypoplasia
+      claims: [AS23-061, AS23-062]
+    - text: Pulsed Doppler of the transverse arch and isthmus is recorded, as this course requires
+      claims: [ED-001]
